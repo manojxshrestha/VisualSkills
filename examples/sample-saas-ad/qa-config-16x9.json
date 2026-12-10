@@ -1,0 +1,18 @@
+{
+  "videoPath": "out/16x9.mp4",
+  "deliveryProfileId": "social-landscape-1080p",
+  "expectedDurationSeconds": 30,
+  "durationToleranceSeconds": 0.5,
+  "productionSpecPath": "src/production-spec.json",
+  "audioCataloguePath": "src/audio-catalog.json",
+  "visualProvenancePath": "src/asset-provenance.json",
+  "requiredPermittedUses": ["commercial-advertising", "paid-social-advertising"],
+  "allowedSelectionStatuses": ["approved"],
+  "deliveryMode": "preview",
+  "developmentOverride": false,
+  "claimRegistryPath": "src/claim-registry.json",
+  "storyboardPath": "src/storyboard.json",
+  "allowSampleClaims": true,
+  "requireSampleProjectConfirmation": true,
+  "trustedSampleRegistryPath": "src/claim-registry.json"
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0",
+  "note": "Aspect ratio definitions. IDs are stable references used in profiles and delivery configs. Width:height ratios are canonical; pixel dimensions are reference implementations at common resolutions. Remotion handles composition rendering; these are production planning data only.",
+  "aspects": [
+    {
+      "id": "16:9",
+      "name": "Landscape 16:9",
+      "description": "Standard widescreen landscape. Default for YouTube, web video, broadcast, presentations.",
+      "ratio": "16:9",
+      "referenceResolutions": [
+        { "width": 1920, "height": 1080, "label": "Full HD" },
+        { "width": 2560, "height": 1440, "label": "QHD" },
+        { "width": 3840, "height": 2160, "label": "4K UHD" },
+        { "width": 1280, "height": 720, "label": "HD" }
+      ],
+      "commonUseCases": ["web-video", "youtube", "broadcast", "presentation", "linkedin", "website-embed"],
+      "safeZones": {
+        "titleSafePercent": 90,
+        "actionSafePercent": 95
+      }
+    },
+    {
+      "id": "9:16",
+      "name": "Vertical 9:16",
+      "description": "Standard vertical portrait. Default for TikTok, Reels, Shorts, Stories.",
+      "ratio": "9:16",
+      "referenceResolutions": [
+        { "width": 1080, "height": 1920, "label": "Full HD Vertical" },
+        { "width": 720, "height": 1280, "label": "HD Vertical" },
+        { "width": 1440, "height": 2560, "label": "QHD Vertical" },
+        { "width": 2160, "height": 3840, "label": "4K Vertical" }
+      ],
+      "commonUseCases": ["tiktok", "instagram-reels", "youtube-shorts", "instagram-stories", "snapchat", "mobile-first"],
+      "safeZones": {
+        "titleSafePercent": 85,
+        "actionSafePercent": 90
+      }
+    },
+    {
+      "id": "1:1",
+      "name": "Square 1:1",
+      "description": "Square format. Common for Instagram feed posts, carousel ads, LinkedIn square video.",
+      "ratio": "1:1",
+      "referenceResolutions": [
+        { "width": 1080, "height": 1080, "label": "Standard Square" },
+        { "width": 720, "height": 720, "label": "HD Square" },
+        { "width": 1440, "height": 1440, "label": "High-Res Square" }
+      ],
+      "commonUseCases": ["instagram-feed", "facebook-feed", "linkedin-square", "carousel-ads", "thumbnail"],
+      "safeZones": {
+        "titleSafePercent": 90,
+        "actionSafePercent": 95
+      }
+    },
+    {
+      "id": "4:5",
+      "name": "Portrait 4:5",
+      "description": "Tall portrait format. Instagram feed portrait, some ad placements.",
+      "ratio": "4:5",
+      "referenceResolutions": [
+        { "width": 1080, "height": 1350, "label": "Instagram Portrait" },
+        { "width": 720, "height": 900, "label": "HD Portrait" }
+      ],
+      "commonUseCases": ["instagram-feed-portrait", "facebook-portrait", "pinterest"],
+      "safeZones": {
+        "titleSafePercent": 88,
+        "actionSafePercent": 93
+      }
+    },
+    {
+      "id": "21:9",
+      "name": "Ultrawide 21:9",
+      "description": "Cinematic ultrawide. Brand films, cinematic trailers, premium landing pages.",
+      "ratio": "21:9",
+      "referenceResolutions": [
+        { "width": 2560, "height": 1080, "label": "Ultrawide HD" },
+        { "width": 3440, "height": 1440, "label": "Ultrawide QHD" },
+        { "width": 3840, "height": 1636, "label": "4K Scope" }
+      ],
+      "commonUseCases": ["brand-film", "cinematic-trailer", "premium-landing-page", "automotive"],
+      "safeZones": {
+        "titleSafePercent": 90,
+        "actionSafePercent": 95
+      }
+    },
+    {
+      "id": "4:3",
+      "name": "Standard 4:3",
+      "description": "Legacy/academic format. Some presentation, educational, archival contexts.",
+      "ratio": "4:3",
+      "referenceResolutions": [
+        { "width": 1440, "height": 1080, "label": "HD 4:3" },
+        { "width": 1024, "height": 768, "label": "XGA" },
+        { "width": 2048, "height": 1536, "label": "QXGA" }
+      ],
+      "commonUseCases": ["presentation", "educational", "archival", "ipad-app-demo"],
+      "safeZones": {
+        "titleSafePercent": 90,
+        "actionSafePercent": 95
+      }
+    }
+  ]
+}

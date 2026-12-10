@@ -1,0 +1,176 @@
+{
+  "catalogSchemaVersion": "1.0",
+  "assetCount": 9,
+  "sourceIds": ["sample"],
+  "assets": [
+    {
+      "assetId": "vsa-music-bed",
+      "sourceId": "sample",
+      "relativePath": "music-bed.wav",
+      "fileName": "music-bed.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "music", "category": "ambient-bed", "subcategory": "corporate", "tags": ["ambient", "corporate", "background"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    },
+    {
+      "assetId": "vsa-terminal-error",
+      "sourceId": "sample",
+      "relativePath": "terminal-error.wav",
+      "fileName": "terminal-error.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "sfx", "category": "interface", "subcategory": "error", "tags": ["error", "alert"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    },
+    {
+      "assetId": "vsa-click",
+      "sourceId": "sample",
+      "relativePath": "click.wav",
+      "fileName": "click.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "sfx", "category": "interface", "subcategory": "click", "tags": ["click", "ui"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    },
+    {
+      "assetId": "vsa-hit",
+      "sourceId": "sample",
+      "relativePath": "hit.wav",
+      "fileName": "hit.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "sfx", "category": "impact", "subcategory": "hit", "tags": ["hit", "impact"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    },
+    {
+      "assetId": "vsa-transition",
+      "sourceId": "sample",
+      "relativePath": "transition.wav",
+      "fileName": "transition.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "sfx", "category": "transition", "subcategory": "whoosh", "tags": ["whoosh", "transition"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    },
+    {
+      "assetId": "vsa-keystroke",
+      "sourceId": "sample",
+      "relativePath": "keystroke.wav",
+      "fileName": "keystroke.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "sfx", "category": "interface", "subcategory": "keystroke", "tags": ["keystroke", "typing"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    },
+    {
+      "assetId": "vsa-success",
+      "sourceId": "sample",
+      "relativePath": "success.wav",
+      "fileName": "success.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "sfx", "category": "interface", "subcategory": "success", "tags": ["success", "confirmation"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    },
+    {
+      "assetId": "vsa-counter",
+      "sourceId": "sample",
+      "relativePath": "counter.wav",
+      "fileName": "counter.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "sfx", "category": "interface", "subcategory": "counter", "tags": ["counter", "tick"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    },
+    {
+      "assetId": "vsa-closing",
+      "sourceId": "sample",
+      "relativePath": "closing.wav",
+      "fileName": "closing.wav",
+      "extension": "wav",
+      "fileSizeBytes": 5292078,
+      "sha256": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "classification": { "kind": "sfx", "category": "transition", "subcategory": "resolve", "tags": ["resolve", "ending"], "method": "manual" },
+      "selectionStatus": "approved",
+      "rightsStatus": "verified",
+      "permittedUses": ["commercial-advertising", "paid-social-advertising", "client-work", "redistribution", "modification"],
+      "rightsResolution": { "evaluated": true, "declarationIds": ["sample-declaration"], "verificationBasis": "user-declaration" },
+      "productionEligibility": {
+        "commercial-advertising": { "eligible": true, "reasons": [] },
+        "paid-social-advertising": { "eligible": true, "reasons": [] }
+      }
+    }
+  ],
+  "duplicateGroups": [
+    {
+      "hash": "b6ba239ee81f21be3fe05af30b691807be3a33e2aac468a4307b71845251885a",
+      "assetIds": ["vsa-music-bed", "vsa-terminal-error", "vsa-click", "vsa-hit", "vsa-transition", "vsa-keystroke", "vsa-success", "vsa-counter", "vsa-closing"],
+      "note": "All sample audio files are identical silent WAV placeholders"
+    }
+  ]
+}

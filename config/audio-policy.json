@@ -1,0 +1,792 @@
+{
+  "schemaVersion": "1.9",
+
+  "concepts": {
+    "classification": "Describes what an asset is: kind, category, subcategory, tags, mood and intensity. Never implies approval, legal clearance or usage permission.",
+    "selectionStatus": "Describes workflow eligibility only. Never a licensing status.",
+    "rightsStatus": "Describes the state of rights resolution from applicable rights declarations. Never inferred from filenames, folder names, classification, source or selectionStatus.",
+    "permittedUses": "Explicit list of uses granted by valid covering rights declarations. Effective permittedUses is the exact intersection across all valid covering declarations. An empty list means no permission."
+  },
+
+  "declarationClasses": {
+    "purpose": "Every declaration applicable to an asset falls into exactly one of these classes. The class determines whether the declaration contributes permissions and ordinary limitations, whether it can force review, and how it is reported.",
+    "valid-covering": "The declaration passes every validation rule for its scope and verificationBasis, and coverage of this asset is established: for asset scope its scopeReference equals the asset's normalised hash; for source or assetGroup scope its inventorySnapshot is itself valid and contains the asset's normalised hash. Only this class contributes permittedUses and ordinary limitations.",
+    "valid-non-covering": "The declaration passes every validation rule, including a valid inventorySnapshot, but that snapshot does not contain this asset's normalised hash, so the declaration provably does not cover the asset. It grants no permission and imposes no ordinary limitation on this asset. Its explicit restrictions and exclusions still apply, because those are evaluated independently of coverage.",
+    "invalid-coverage-uncertain": "The declaration fails one or more validation rules in a way that leaves coverage of this asset undetermined, for example a malformed or missing inventorySnapshot on a source or assetGroup declaration, a malformed scopeReference, or an invalid required field that prevents the declaration from being read reliably. Coverage cannot be ruled in or out, so the asset resolves to review. The declaration never grants a permission.",
+    "invalid-non-covering": "The declaration fails validation for a reason unrelated to coverage, while coverage can still be determined reliably and shows the asset is not covered, for example a valid inventorySnapshot that omits this asset's hash combined with an invalid attributionMatch value. It grants nothing, imposes no ordinary limitation and does not place this asset at review. Its explicit restrictions and valid exclusions still apply."
+  },
+
+  "rightsStatusDefinitions": {
+    "unknown": "No declaration covers this asset and none leaves coverage uncertain. Either no declaration targets the asset at all, or every applicable declaration is valid-non-covering or invalid-non-covering, meaning each has a determinable coverage result that excludes this asset. The asset is not eligible for any use requiring verification and its effective permittedUses must be empty.",
+    "review": "Rights cannot be resolved. This occurs when at least one applicable declaration is invalid-coverage-uncertain, so it is impossible to establish whether that declaration covers the asset, or when two or more valid-covering declarations assert genuinely contradictory material rights facts that cannot be reconciled by permission intersection or deterministic constraint evaluation. Different permittedUses lists alone are not a conflict, and restrictions that can be enforced together are not a conflict. review never represents provisional permission and effective permittedUses must be empty.",
+    "restricted": "At least one applicable declaration sets restricted to true, or contains this asset's normalised SHA-256 hash in a structurally valid exclusions array. Explicit restrictions and valid exclusion matches are evaluated independently of coverage and of the rest of the declaration's validity, so this state takes precedence over every other class, including invalid-coverage-uncertain. Effective permittedUses must be empty.",
+    "verified": "At least one valid-covering declaration exists for this asset, no applicable declaration restricts or excludes it, no applicable declaration is invalid-coverage-uncertain, and no genuinely contradictory material rights fact remains unresolved among the valid-covering declarations. Effective permittedUses is the exact intersection of permittedUses across the valid-covering declarations only. Valid-non-covering and invalid-non-covering declarations contribute nothing to this calculation. verified means the declaration requirements were satisfied; it does not mean independently reviewed unless verificationBasis is independent-review. An asset may be verified and still ineligible for a specific production because of limitations."
+  },
+
+  "verificationBasisDefinitions": {
+    "user-declaration": "The rights holder or authorised user has attested to the permissions. No external licence, receipt or independent review is implied. Reports must describe this as user-attested and never as independently verified.",
+    "documented-licence-evidence": "A specific licence document, receipt, terms page or written permission was examined and supports the recorded permittedUses. Reports must identify the evidenceReference.",
+    "independent-review": "A reviewer who is independent of the declarer examined the referenced evidence and recorded their findings. Independence is established only when the reviewer's organisation differs from the declaring organisation AND the declaration carries an explicit reviewer independence attestation AND an explicit attestation that the referenced evidence was examined. A populated reviewer field alone never establishes independence."
+  },
+
+  "selectionStatusValues": ["approved", "candidate", "review", "blocked"],
+  "rightsStatusValues": ["verified", "review", "restricted", "unknown"],
+
+  "permittedUseValues": [
+    "internal-testing",
+    "development-preview",
+    "personal",
+    "editorial",
+    "organic-social",
+    "commercial-content",
+    "commercial-advertising",
+    "paid-social-advertising",
+    "broadcast-advertising",
+    "client-work",
+    "redistribution",
+    "modification",
+    "synchronisation"
+  ],
+
+  "permissionMatching": {
+    "mode": "exact",
+    "impliedUses": {},
+    "rules": [
+      "An asset is eligible for a use only when that exact value appears in its effective permittedUses.",
+      "impliedUses is intentionally empty. No permitted use implies any other.",
+      "Broader commercial, advertising, client-work, broadcast or redistribution rights must never be inferred from narrower permissions.",
+      "When a production requires several uses, every required use must appear in effective permittedUses.",
+      "A permission that appears in effective permittedUses is still ineligible when an applicable limitation, constraint or attribution requirement is not satisfied."
+    ]
+  },
+
+  "hashValidation": {
+    "algorithm": "sha256",
+    "pattern": "^[A-Fa-f0-9]{64}$",
+    "normalForm": "lowercase",
+    "rules": [
+      "Every SHA-256 value must contain exactly 64 hexadecimal characters, uppercase or lowercase.",
+      "Values are normalised to lowercase before comparison or storage.",
+      "Asset-scope scopeReference must be a single valid SHA-256 value.",
+      "Every inventorySnapshot entry must be a valid SHA-256 value.",
+      "Every exclusions entry must be a valid SHA-256 value.",
+      "An invalid hash never covers, excludes or identifies an asset and never grants permission.",
+      "A declaration whose inventorySnapshot or asset-scope scopeReference contains an invalid hash cannot establish coverage and is classified invalid-coverage-uncertain.",
+      "An invalid hash inside exclusions is ignored for matching purposes and makes the declaration invalid, but it never produces a restriction by itself."
+    ]
+  },
+
+  "productionContext": {
+    "purpose": "Fields the eligibility evaluator receives at production time. When a valid covering declaration carries a limitation whose contextField is absent or null in the production context, evaluation fails closed for every affected use.",
+    "fields": {
+      "requestedUses": {
+        "type": "array of permittedUseValues",
+        "required": true,
+        "description": "The complete set of uses the production intends to exercise."
+      },
+      "clientId": {
+        "type": "string or null",
+        "required": false,
+        "description": "Stable identifier for the client or account on whose behalf the production is made. Required when any valid covering declaration carries a client limitation or clientRestrictions alias."
+      },
+      "territories": {
+        "type": "array of ISO 3166-1 alpha-2 strings, or the single value WORLDWIDE",
+        "required": false,
+        "description": "Intended distribution territories. Required when any valid covering declaration carries a territory limitation or territory alias."
+      },
+      "platforms": {
+        "type": "array of strings",
+        "required": false,
+        "description": "Distribution platforms, for example instagram, youtube, broadcast-tv, cinema. Required when any valid covering declaration carries a platform limitation."
+      },
+      "distributionChannels": {
+        "type": "array of strings",
+        "required": false,
+        "description": "Distribution channels or mediums, for example paid-social, organic-social, broadcast, web-embed. Required when any valid covering declaration carries a distribution-channel limitation."
+      },
+      "productionDate": {
+        "type": "ISO 8601 full-date YYYY-MM-DD or null",
+        "required": false,
+        "description": "Date the production asset is created or finalised. Required when a term-production limitation applies."
+      },
+      "distributionStartDate": {
+        "type": "ISO 8601 full-date YYYY-MM-DD or null",
+        "required": false,
+        "description": "Planned first distribution date. Required when a term-distribution-start limitation applies."
+      },
+      "distributionEndDate": {
+        "type": "ISO 8601 full-date YYYY-MM-DD or null",
+        "required": false,
+        "description": "Planned last distribution date or licence expiry. Required when a term-distribution-end limitation applies."
+      },
+      "attributionConfirmed": {
+        "type": "boolean or null",
+        "required": false,
+        "description": "Whether the production confirms the required attribution will be included. Must be true when a valid covering declaration carries an attribution limitation. null or false fails closed."
+      },
+      "attributionText": {
+        "type": "string or null",
+        "required": false,
+        "description": "The exact attribution text the production will include. Compared against the attribution limitation's values[0] using the declaration's attributionMatch rule."
+      }
+    }
+  },
+
+  "limitationOperators": {
+    "allow-only": {
+      "allowedTypes": ["client", "territory", "platform", "distribution-channel"],
+      "contextFieldByType": {
+        "client": "productionContext.clientId",
+        "territory": "productionContext.territories",
+        "platform": "productionContext.platforms",
+        "distribution-channel": "productionContext.distributionChannels"
+      },
+      "valuesInterpretation": "An explicit allow list. Every production-context value for the mapped field must appear in values. For client the single clientId string is compared; for the array fields every element is compared.",
+      "pass": "The mapped context field is present and non-empty, and every one of its values appears in the limitation's values array. For territory, an allow list whose sole value is WORLDWIDE passes for any non-empty territories array.",
+      "fail": "Any production-context value for the mapped field is absent from values.",
+      "missingContext": "If the mapped context field is null, absent or an empty array, the limitation fails closed for every affected use and is reported as limitation-not-evaluable.",
+      "affectedUses": "The uses listed in appliesToUses, or all effective permittedUses when appliesToUses is empty."
+    },
+    "deny": {
+      "allowedTypes": ["client", "territory", "platform", "distribution-channel"],
+      "contextFieldByType": {
+        "client": "productionContext.clientId",
+        "territory": "productionContext.territories",
+        "platform": "productionContext.platforms",
+        "distribution-channel": "productionContext.distributionChannels"
+      },
+      "valuesInterpretation": "An explicit deny list. No production-context value for the mapped field may appear in values.",
+      "pass": "The mapped context field is present and non-empty, and none of its values appears in the limitation's values array.",
+      "fail": "Any production-context value for the mapped field appears in values.",
+      "missingContext": "If the mapped context field is null, absent or an empty array, the limitation fails closed for every affected use and is reported as limitation-not-evaluable. A deny limitation is never treated as satisfied by missing context.",
+      "affectedUses": "The uses listed in appliesToUses, or all effective permittedUses when appliesToUses is empty."
+    },
+    "required": {
+      "allowedTypes": ["attribution"],
+      "contextFieldByType": {
+        "attribution": "productionContext.attributionConfirmed and productionContext.attributionText"
+      },
+      "valuesInterpretation": "values must contain exactly one non-empty string: the required attribution text.",
+      "pass": "attributionConfirmed is strictly true, attributionText is a non-empty string, and attributionText matches values[0] under the declaration's attributionMatch rule.",
+      "fail": "attributionConfirmed is false, attributionText is empty, or attributionText does not match values[0] under the declaration's attributionMatch rule.",
+      "missingContext": "If attributionConfirmed or attributionText is null or absent, the limitation fails closed for every affected use and is reported as limitation-not-evaluable.",
+      "affectedUses": "The uses listed in appliesToUses, or all effective permittedUses when appliesToUses is empty.",
+      "note": "required has no generic fallback. It is defined for the attribution type only. Any other type declaring required is an invalid limitation and makes the declaration invalid."
+    },
+    "starts-on-or-after": {
+      "allowedTypes": ["term-production", "term-distribution-start"],
+      "contextFieldByType": {
+        "term-production": "productionContext.productionDate",
+        "term-distribution-start": "productionContext.distributionStartDate"
+      },
+      "valuesInterpretation": "values must contain exactly one ISO 8601 full-date string in YYYY-MM-DD form.",
+      "pass": "The mapped date field is present and its value is on or after values[0], compared as calendar dates.",
+      "fail": "The mapped date field is present and its value is before values[0].",
+      "missingContext": "If the mapped date field is null or absent, the limitation fails closed for every affected use and is reported as limitation-not-evaluable.",
+      "affectedUses": "The uses listed in appliesToUses, or all effective permittedUses when appliesToUses is empty."
+    },
+    "ends-on-or-before": {
+      "allowedTypes": ["term-distribution-end"],
+      "contextFieldByType": {
+        "term-distribution-end": "productionContext.distributionEndDate"
+      },
+      "valuesInterpretation": "values must contain exactly one ISO 8601 full-date string in YYYY-MM-DD form.",
+      "pass": "distributionEndDate is present and its value is on or before values[0], compared as calendar dates.",
+      "fail": "distributionEndDate is present and its value is after values[0].",
+      "missingContext": "If distributionEndDate is null or absent, the limitation fails closed for every affected use and is reported as limitation-not-evaluable.",
+      "affectedUses": "The uses listed in appliesToUses, or all effective permittedUses when appliesToUses is empty."
+    },
+    "manual-review": {
+      "allowedTypes": ["modification", "other"],
+      "contextFieldByType": {},
+      "valuesInterpretation": "values contains non-empty descriptive strings describing what a human must review. These strings are never compared against any production-context field and are never machine-interpreted as permissions.",
+      "pass": "Never passes automatically.",
+      "fail": "Always fails closed for every affected use until a human replaces this limitation with a structured, deterministically evaluable limitation.",
+      "missingContext": "Not applicable. manual-review always fails closed.",
+      "affectedUses": "The uses listed in appliesToUses, or all effective permittedUses when appliesToUses is empty."
+    }
+  },
+
+  "limitationTypes": {
+    "client": {
+      "operator": ["allow-only", "deny"],
+      "contextField": "productionContext.clientId",
+      "valuesType": "array of stable client identifier strings",
+      "incompatibleOperators": ["required", "starts-on-or-after", "ends-on-or-before", "manual-review"]
+    },
+    "territory": {
+      "operator": ["allow-only", "deny"],
+      "contextField": "productionContext.territories",
+      "valuesType": "array of ISO 3166-1 alpha-2 strings, or the single value WORLDWIDE in an allow-only list",
+      "incompatibleOperators": ["required", "starts-on-or-after", "ends-on-or-before", "manual-review"]
+    },
+    "platform": {
+      "operator": ["allow-only", "deny"],
+      "contextField": "productionContext.platforms",
+      "valuesType": "array of platform identifier strings",
+      "incompatibleOperators": ["required", "starts-on-or-after", "ends-on-or-before", "manual-review"]
+    },
+    "distribution-channel": {
+      "operator": ["allow-only", "deny"],
+      "contextField": "productionContext.distributionChannels",
+      "valuesType": "array of channel or medium identifier strings, for example paid-social, organic-social, broadcast, web-embed",
+      "incompatibleOperators": ["required", "starts-on-or-after", "ends-on-or-before", "manual-review"],
+      "note": "This is the only channel or medium restriction type. The earlier distribution type was removed in schemaVersion 1.7 because it mapped to the same production-context field and could not be given a distinct deterministic meaning."
+    },
+    "attribution": {
+      "operator": ["required"],
+      "contextField": "productionContext.attributionConfirmed and productionContext.attributionText",
+      "valuesType": "array containing exactly one non-empty required attribution text string",
+      "incompatibleOperators": ["allow-only", "deny", "starts-on-or-after", "ends-on-or-before", "manual-review"],
+      "note": "attributionText in the declaration is not informational when this limitation is present. The production must confirm attribution and supply matching text."
+    },
+    "term-production": {
+      "operator": ["starts-on-or-after"],
+      "contextField": "productionContext.productionDate",
+      "valuesType": "array containing exactly one ISO 8601 full-date string",
+      "incompatibleOperators": ["allow-only", "deny", "required", "ends-on-or-before", "manual-review"]
+    },
+    "term-distribution-start": {
+      "operator": ["starts-on-or-after"],
+      "contextField": "productionContext.distributionStartDate",
+      "valuesType": "array containing exactly one ISO 8601 full-date string",
+      "incompatibleOperators": ["allow-only", "deny", "required", "ends-on-or-before", "manual-review"]
+    },
+    "term-distribution-end": {
+      "operator": ["ends-on-or-before"],
+      "contextField": "productionContext.distributionEndDate",
+      "valuesType": "array containing exactly one ISO 8601 full-date string",
+      "incompatibleOperators": ["allow-only", "deny", "required", "starts-on-or-after", "manual-review"]
+    },
+    "modification": {
+      "operator": ["manual-review"],
+      "contextField": "None. Modification scope has no structured production-context representation in this schema version.",
+      "valuesType": "array of non-empty descriptive strings describing the modification scope a human must review",
+      "incompatibleOperators": ["allow-only", "deny", "required", "starts-on-or-after", "ends-on-or-before"],
+      "note": "Restricted to manual-review since schemaVersion 1.7. Earlier versions allowed descriptive modification strings to be compared against requestedUses, which mixed free text with permitted-use identifiers and could not be evaluated reliably. A deterministic modification-scope evaluation requires new structured production-context fields and must be approved before any other operator is permitted here."
+    },
+    "other": {
+      "operator": ["manual-review"],
+      "contextField": "None",
+      "valuesType": "array of non-empty descriptive strings",
+      "incompatibleOperators": ["allow-only", "deny", "required", "starts-on-or-after", "ends-on-or-before"],
+      "note": "Any restriction that cannot be represented by another type must use other with manual-review and always fails closed."
+    }
+  },
+
+  "limitationValueValidation": {
+    "purpose": "Deterministic validation rules for the values array of every limitation type. A limitation whose values fail these rules is invalid, which makes the whole declaration invalid. Descriptive text is never converted into a permission.",
+    "generalRules": [
+      "values must always be an array.",
+      "Every entry must be a string. Numbers, booleans, null and nested structures are invalid.",
+      "Empty strings and strings consisting only of whitespace are invalid for every type.",
+      "Leading and trailing whitespace is trimmed before validation, comparison and storage.",
+      "Duplicate values within one limitation are invalid. Duplication is assessed after trimming and after any type-specific normalisation, so that US and us in a territory list count as the same value.",
+      "Ordering of values is never significant."
+    ],
+    "byType": {
+      "client": {
+        "cardinality": "one or more",
+        "valueRule": "Non-empty stable client identifier strings. Comparison against productionContext.clientId is exact and case-sensitive after trimming.",
+        "normalisation": "trim only",
+        "invalidExamples": ["empty string", "whitespace-only string", "duplicate identifier after trimming"]
+      },
+      "territory": {
+        "cardinality": "one or more",
+        "valueRule": "Each value must be a valid ISO 3166-1 alpha-2 country code of exactly two ASCII letters, or the exact token WORLDWIDE. WORLDWIDE is permitted only when the operator is allow-only and it is the sole value. WORLDWIDE must never appear in a deny list and must never be mixed with country codes in either operator.",
+        "normalisation": "trim, then uppercase; WORLDWIDE is compared as uppercase",
+        "invalidExamples": [
+          "WORLDWIDE in a deny list",
+          "WORLDWIDE combined with GB in an allow-only list",
+          "three-letter codes such as USA",
+          "country names such as Germany",
+          "duplicate codes after uppercasing"
+        ]
+      },
+      "platform": {
+        "cardinality": "one or more",
+        "valueRule": "Non-empty platform identifier strings. Comparison against productionContext.platforms is exact and case-sensitive after trimming.",
+        "normalisation": "trim only",
+        "invalidExamples": ["empty string", "duplicate identifier after trimming"]
+      },
+      "distribution-channel": {
+        "cardinality": "one or more",
+        "valueRule": "Non-empty channel or medium identifier strings. Comparison against productionContext.distributionChannels is exact and case-sensitive after trimming.",
+        "normalisation": "trim only",
+        "invalidExamples": ["empty string", "duplicate identifier after trimming"]
+      },
+      "attribution": {
+        "cardinality": "exactly one",
+        "valueRule": "Exactly one non-empty attribution string. More than one value is invalid. Comparison with productionContext.attributionText follows the declaration's attributionMatch rule.",
+        "normalisation": "trim only; internal whitespace, punctuation and ordering are significant",
+        "invalidExamples": ["zero values", "two or more values", "empty or whitespace-only string"]
+      },
+      "term-production": {
+        "cardinality": "exactly one",
+        "valueRule": "Exactly one ISO 8601 full-date string in YYYY-MM-DD form that represents a real calendar date.",
+        "normalisation": "trim only",
+        "invalidExamples": ["2026-13-01", "2026-02-30", "01/01/2026", "2026", "two dates"]
+      },
+      "term-distribution-start": {
+        "cardinality": "exactly one",
+        "valueRule": "Exactly one ISO 8601 full-date string in YYYY-MM-DD form that represents a real calendar date.",
+        "normalisation": "trim only",
+        "invalidExamples": ["non-ISO formats", "impossible dates", "two dates"]
+      },
+      "term-distribution-end": {
+        "cardinality": "exactly one",
+        "valueRule": "Exactly one ISO 8601 full-date string in YYYY-MM-DD form that represents a real calendar date.",
+        "normalisation": "trim only",
+        "invalidExamples": ["non-ISO formats", "impossible dates", "two dates"]
+      },
+      "modification": {
+        "cardinality": "one or more",
+        "valueRule": "Non-empty descriptive strings. Permitted only with operator manual-review. These strings are documentation for a human reviewer and are never compared with permitted-use identifiers or any production-context field.",
+        "normalisation": "trim only",
+        "invalidExamples": ["empty string", "use with any operator other than manual-review"]
+      },
+      "other": {
+        "cardinality": "one or more",
+        "valueRule": "Non-empty descriptive strings. Permitted only with operator manual-review. Never machine-interpreted.",
+        "normalisation": "trim only",
+        "invalidExamples": ["empty string", "use with any operator other than manual-review"]
+      }
+    },
+    "failureHandling": [
+      "A limitation with invalid values is an invalid limitation.",
+      "An invalid limitation makes the whole declaration invalid. The asset resolves to review only when that invalidity leaves coverage uncertain; a declaration whose coverage is determinable and excludes the asset is classified invalid-non-covering and does not force review.",
+      "An invalid limitation never grants, narrows or waives a permission.",
+      "Descriptive text is never inferred to be a permission, waiver or machine-readable condition."
+    ]
+  },
+
+  "constraintEvaluation": {
+    "principle": "A granted permission never bypasses an applicable limitation. Permission matching and constraint evaluation are independent eligibility gates that must both pass. Constraint evaluation determines eligibility for one production and never changes rightsStatus.",
+    "limitationSourceRule": "Evaluate ordinary limitations, convenience aliases, and attribution requirements only from valid covering declarations. Never apply them from valid non-covering declarations.",
+    "limitationSourceNotes": [
+      "Ordinary limitations are every limitations entry and every translated convenience alias. They are production-eligibility constraints attached to a grant, so they apply only where a grant exists.",
+      "Explicit restrictions and valid exclusion matches are not ordinary limitations. They are evaluated independently of coverage and are handled in conflictResolution, not here.",
+      "An invalid-non-covering declaration contributes no ordinary limitation, because it neither grants nor covers.",
+      "An invalid-coverage-uncertain declaration is never reached by constraint evaluation, because the asset has already resolved to review."
+    ],
+    "canonicalConstraintPath": "limitations is the canonical enforcement path. The top-level declaration fields clientRestrictions, territory and term are convenience aliases. When both are present on the same valid covering declaration, all must pass. If a convenience alias and a limitations entry represent the same restriction and produce contradictory results, evaluation fails closed for every affected use without changing rightsStatus.",
+    "multipleRestrictionsRule": "Several restrictions on the same asset, whether from one valid covering declaration or from several, are enforced together. Each is evaluated independently and all must pass. Restrictions that cannot both be satisfied by the current production context simply make the affected use ineligible for that production. That outcome is a production-eligibility failure, never a rights conflict, and it never changes rightsStatus.",
+    "convenienceAliasTranslation": {
+      "clientRestrictions": {
+        "allowClientIds": "Translated to a client allow-only limitation with the same values.",
+        "denyClientIds": "Translated to a client deny limitation with the same values.",
+        "both": "When both are present, both translated limitations are enforced."
+      },
+      "territory": {
+        "allow": "Translated to a territory allow-only limitation with the same values.",
+        "deny": "Translated to a territory deny limitation with the same values.",
+        "both": "When both are present, both translated limitations are enforced."
+      },
+      "term": {
+        "startsOn": "Translated to a term-distribution-start starts-on-or-after limitation with startsOn as values[0].",
+        "endsOn": "Translated to a term-distribution-end ends-on-or-before limitation with endsOn as values[0]."
+      }
+    },
+    "attributionEnforcement": {
+      "trigger": "Any valid covering declaration containing a limitations entry with type attribution and operator required. An attribution limitation on a valid non-covering declaration is never enforced against this asset.",
+      "matchingRule": {
+        "declarationField": "attributionMatch",
+        "allowedValues": ["exact", "case-insensitive"],
+        "default": "exact",
+        "semantics": [
+          "exact: productionContext.attributionText must equal the limitation's values[0] character for character, including case and internal whitespace. Leading and trailing whitespace is trimmed from both sides before comparison.",
+          "case-insensitive: the same comparison after applying Unicode simple case folding to both strings. Whitespace, punctuation and ordering must still match exactly.",
+          "A declaration that omits attributionMatch is evaluated as exact.",
+          "A declaration whose attributionMatch is any value other than exact or case-insensitive is invalid."
+        ]
+      },
+      "requirements": [
+        "productionContext.attributionConfirmed must be strictly true.",
+        "productionContext.attributionText must be a non-empty string.",
+        "productionContext.attributionText must match the attribution limitation's values[0] under the declaration's attributionMatch rule.",
+        "When the optional declaration field attributionText is present, it must match the attribution limitation's values[0] under the same rule; if it differs the declaration is invalid.",
+        "If attributionConfirmed is false, null or absent, every affected use is ineligible.",
+        "If productionContext.attributionText is null, empty or does not match, every affected use is ineligible.",
+        "Attribution enforcement never changes rightsStatus."
+      ]
+    },
+    "evaluationOrder": [
+      "1. Confirm rightsStatus is verified.",
+      "2. Confirm every requested use appears in effective permittedUses.",
+      "3. Select the valid covering declarations only. Discard valid-non-covering and invalid-non-covering declarations for the purposes of limitation evaluation.",
+      "4. Translate the convenience alias fields of each selected declaration to their equivalent limitations.",
+      "5. For each selected declaration, evaluate every limitations entry against the production context using the operator semantics in limitationOperators.",
+      "6. For every attribution limitation on a selected declaration, apply attributionEnforcement requirements including the attributionMatch rule.",
+      "7. If a convenience alias and a limitations entry on the same selected declaration produce contradictory results for the same restriction, fail closed for every affected use without changing rightsStatus.",
+      "8. If any limitation fails or cannot be evaluated reliably, the affected use is ineligible for this production. rightsStatus is unchanged.",
+      "9. If all limitations pass, the asset is eligible for the requested production uses."
+    ],
+    "eligibilityRules": [
+      "Every limitation entry from a valid covering declaration must pass for the affected use to be eligible.",
+      "Ordinary limitations and convenience aliases from valid non-covering declarations are never applied to this asset.",
+      "Restrictions from different valid covering declarations are cumulative and are enforced together.",
+      "A missing or null required production-context field always fails closed for the affected use.",
+      "manual-review always fails closed until a structured resolution replaces the limitation.",
+      "Contradictory results from a convenience alias and a limitations entry for the same restriction fail closed for the affected use and never change rightsStatus.",
+      "Constraint evaluation never adds a permitted use and never changes classification, selectionStatus or rightsStatus.",
+      "A failed or unevaluable constraint makes the affected use ineligible for this production only. Another production with a different context may still be eligible.",
+      "Free text in notes and in descriptive values arrays must never be silently interpreted as a permission, waiver or machine-readable condition."
+    ]
+  },
+
+  "conflictResolution": {
+    "applicableDeclaration": "A declaration is applicable when its scope targets the asset: a source declaration whose scopeReference matches the asset's configured source id, an assetGroup declaration whose scopeReference matches the asset's stable group id, or an asset declaration whose scopeReference equals the asset's normalised SHA-256 hash. Targeting is not coverage.",
+    "coveringDeclaration": {
+      "principle": "Coverage is a separate test from applicability and from validity. A declaration covers an asset only when the rules below are satisfied in full. Only covering declarations that are also valid contribute permittedUses and ordinary limitations.",
+      "byScope": {
+        "asset": "An asset-scope declaration covers the asset only when its scopeReference is a valid SHA-256 value and, after lowercase normalisation, equals the asset's hash. An invalid scopeReference leaves coverage undetermined.",
+        "source": "A source-scope declaration covers the asset only when its inventorySnapshot is itself valid, meaning present, an array, non-empty and composed solely of valid SHA-256 values, and that snapshot contains the asset's normalised hash. Matching the asset's source id establishes applicability only, never coverage.",
+        "assetGroup": "An assetGroup-scope declaration covers the asset only when its inventorySnapshot is itself valid, meaning present, an array, non-empty and composed solely of valid SHA-256 values, and that snapshot contains the asset's normalised hash. Matching the asset's group id establishes applicability only, never coverage."
+      },
+      "rules": [
+        "A source or assetGroup declaration covers an asset only when its valid inventorySnapshot contains that asset's SHA-256 hash.",
+        "A valid inventorySnapshot that omits the asset's hash is a positive finding of non-coverage, not an unknown. Such a declaration is valid-non-covering or invalid-non-covering depending on the rest of its validity.",
+        "A missing, non-array, empty or malformed inventorySnapshot on a source or assetGroup declaration makes coverage undeterminable. The declaration is classified invalid-coverage-uncertain.",
+        "Hash comparison is performed after lowercase normalisation of both the snapshot entries and the asset hash.",
+        "Coverage is never inferred from source membership, group membership, folder names, classification or filename similarity.",
+        "A declaration that does not cover an asset still has its explicit restrictions and valid exclusion matches evaluated against that asset."
+      ]
+    },
+    "permissionIntersection": {
+      "rule": "Effective permittedUses is the exact set intersection of permittedUses across all valid covering declarations. Valid-non-covering and invalid-non-covering declarations are excluded from the intersection entirely and never narrow it.",
+      "differentListsAreConflict": false,
+      "emptyIntersection": "The asset may remain rightsStatus verified with an empty intersection. No requested use will be eligible, but the state is not automatically changed to review.",
+      "example": {
+        "declarationA": ["commercial-advertising", "client-work"],
+        "declarationB": ["commercial-advertising"],
+        "effectivePermittedUses": ["commercial-advertising"],
+        "rightsStatus": "verified"
+      }
+    },
+    "genuineConflictDefinition": {
+      "principle": "Only genuinely contradictory material rights facts asserted by two or more valid covering declarations, which cannot be reconciled through permission intersection or deterministic constraint evaluation, may produce review on conflict grounds. Enforceable restrictions and differing permission lists are never rights conflicts.",
+      "isConflict": [
+        "Two valid covering declarations make contradictory claims about who owns the asset or who holds the authority to licence it.",
+        "Two valid covering declarations make contradictory claims about whether a licence exists or remains valid for the same asset and period.",
+        "Two valid covering declarations identify the asset as different works, for example by attributing the same hash to different creators or sources.",
+        "One valid covering declaration asserts that a material restriction recorded in another applicable declaration does not exist or never applied, with no precedence rule resolving the contradiction."
+      ],
+      "isNotConflict": [
+        "Different permittedUses lists. These are resolved by exact intersection.",
+        "An empty permission intersection. The asset stays verified with no eligible use.",
+        "Different restrictions that can be enforced together, for example one declaration restricting territory and another restricting platform. Both are enforced.",
+        "Restrictions that cannot all be satisfied by the current production context, for example an allow-only territory list of GB in one declaration and DE in another. The affected use is ineligible for this production and the asset remains verified.",
+        "A convenience alias that contradicts its equivalent limitation. The affected use fails closed for production eligibility and rightsStatus is unchanged.",
+        "A limitation that cannot be evaluated because production context is missing. The affected use fails closed and rightsStatus is unchanged.",
+        "A manual-review limitation. The affected use fails closed and rightsStatus is unchanged.",
+        "A valid non-covering declaration that permits less, more or different uses than a valid covering declaration. It is excluded from the calculation entirely."
+      ]
+    },
+    "resolutionOrder": [
+      "1. Collect every declaration applicable to the asset and normalise all valid SHA-256 values to lowercase.",
+      "2. Evaluate explicit restrictions and exclusions first, independently of coverage and of the rest of each declaration's validity. If any applicable declaration has restricted strictly equal to true, or contains the asset's normalised hash in a structurally valid exclusions array, rightsStatus is restricted and effective permittedUses is empty. A valid explicit restriction takes precedence over every other class, including invalid-coverage-uncertain. Stop.",
+      "3. Classify every remaining applicable declaration as valid-covering, valid-non-covering, invalid-coverage-uncertain or invalid-non-covering, using the declarationClasses definitions and the coveringDeclaration rules. Validity is assessed against scope, verificationBasis, evidence pairing, reviewer independence, hash format, inventorySnapshot structure, limitation structure, limitation value rules, operator and type compatibility, alias structure and required-field rules.",
+      "4. If any applicable declaration is invalid-coverage-uncertain, rightsStatus is review and effective permittedUses is empty, because it cannot be established whether that declaration covers the asset. Stop.",
+      "5. Discard every valid-non-covering and invalid-non-covering declaration from permission and ordinary-limitation processing. They grant no permission, narrow no intersection and impose no ordinary limitation on this asset. Their explicit restrictions were already handled at step 2.",
+      "6. If no valid-covering declaration remains, rightsStatus is unknown and effective permittedUses is empty. Report hash-not-covered when at least one valid source or assetGroup declaration targeted the asset's source or group but its valid inventorySnapshot omitted the hash; otherwise report no-applicable-declaration. Stop.",
+      "7. If the valid-covering declarations assert genuinely contradictory material rights facts as defined in genuineConflictDefinition.isConflict, rightsStatus is review and effective permittedUses is empty. Incompatible but individually enforceable limitations are never evaluated here; they are handled at step 9. Stop.",
+      "8. Otherwise rightsStatus is verified and effective permittedUses is the exact intersection of permittedUses across the valid-covering declarations only.",
+      "9. At production time, separately evaluate every ordinary limitation, translated convenience alias and attribution requirement drawn exclusively from the valid-covering declarations against the production context. Any failure or unevaluable constraint makes the affected use ineligible for that production. These checks never change rightsStatus."
+    ],
+    "effectivePermittedUses": "When rightsStatus is verified, calculate the exact intersection of permittedUses across the valid-covering declarations only. Different permission lists do not create review, and non-covering declarations are excluded from the calculation. For unknown, review and restricted, effective permittedUses is empty.",
+    "precedenceRules": [
+      "An explicit restriction or valid exclusion match takes precedence over all permissions, over coverage classification and over invalid-declaration handling.",
+      "A restriction cannot be overridden by another declaration.",
+      "An invalid-coverage-uncertain declaration outranks every permission grant and forces review, because coverage cannot be established.",
+      "A valid-covering declaration with fewer permissions narrows the intersection without creating a conflict.",
+      "A valid-non-covering declaration neither grants, narrows nor limits. It is excluded from the intersection and from ordinary limitation evaluation.",
+      "An invalid-non-covering declaration neither grants nor forces review, because its coverage is determinable and excludes the asset.",
+      "Limitations and production-context constraints may make a permission ineligible for a specific production. They never change rightsStatus and never create a rights conflict.",
+      "A contradiction between a convenience alias and its equivalent limitation fails closed for production eligibility and never changes rightsStatus."
+    ],
+    "diagnosticStates": {
+      "no-applicable-declaration": "No declaration targets this asset. rightsStatus is unknown and effective permittedUses is empty.",
+      "hash-not-covered": "At least one valid source or assetGroup declaration targets the asset's source or group, its inventorySnapshot is itself valid, and that snapshot does not contain the asset's normalised SHA-256 hash. This is a positive finding of non-coverage, so rightsStatus is unknown rather than review. Record the declarationId and the scope that was targeted.",
+      "coverage-undeterminable": "An applicable source or assetGroup declaration has a missing, non-array, empty or malformed inventorySnapshot, or an asset declaration has a malformed scopeReference, so it cannot be established whether the declaration covers this asset. The declaration is invalid-coverage-uncertain and rightsStatus is review. Record the declarationId and the specific structural defect.",
+      "declaration-invalid-coverage-uncertain": "A declaration targeting this asset fails a required field, scope, verificationBasis, evidence pairing, reviewer independence, limitation structure, limitation value, operator and type compatibility or alias structure check, and that failure prevents coverage from being established. rightsStatus is review and effective permittedUses is empty. Record the declarationId and every failing rule.",
+      "declaration-invalid-non-covering": "A declaration targeting this asset fails validation, but its coverage is still determinable and shows the asset is not covered, typically because a valid inventorySnapshot omits the asset's hash. The declaration grants nothing, imposes no ordinary limitation and does not place this asset at review. Record the declarationId and the failing rules for operator visibility only.",
+      "valid-non-covering-ignored": "A fully valid declaration targets this asset's source or group but its valid inventorySnapshot does not contain the asset's hash. Its permittedUses, limitations and convenience aliases are excluded from every calculation for this asset. Record the declarationId so operators can see why its permissions were not applied.",
+      "declarations-conflict": "Two or more valid covering declarations assert genuinely contradictory material rights facts as defined in genuineConflictDefinition.isConflict. rightsStatus is review and effective permittedUses is empty. Record the declarationIds, fields and contradictory values. Incompatible but individually enforceable limitations and any non-covering declaration must never be reported here.",
+      "explicitly-restricted": "At least one applicable declaration has restricted strictly equal to true, or contains the asset's normalised hash in a structurally valid exclusions array. This is evaluated independently of coverage and of the declaration's other validity failures. rightsStatus is restricted and effective permittedUses is empty. Record the restricting declarationId.",
+      "permission-not-common": "The requested use is absent from the exact intersection of the valid covering declarations. The asset may remain verified but is ineligible for that use.",
+      "limitation-not-satisfied": "The requested use appears in effective permittedUses, but at least one ordinary limitation, translated alias or attribution requirement from a valid covering declaration evaluated to fail. The asset remains verified and the use is ineligible for this production only. Record the declarationId, limitation type and operator, and the specific failure reason. A limitation from a non-covering declaration must never be reported here.",
+      "limitation-not-evaluable": "An ordinary limitation on a valid covering declaration could not be evaluated: a required production-context field was missing or malformed, or the limitation uses manual-review. Fail closed for every affected use. Record the declarationId, limitation type and the missing or malformed context field. rightsStatus is unchanged.",
+      "limitations-incompatible-for-context": "Two or more enforceable restrictions drawn from valid covering declarations cannot all be satisfied by the current production context, for example mutually exclusive allow-only territory lists. Every affected use is ineligible for this production. rightsStatus remains verified and this is never reported as declarations-conflict."
+    }
+  },
+
+  "failClosedRules": [
+    "The absence of a valid covering declaration is unknown, never review and never verified, provided no applicable declaration leaves coverage uncertain.",
+    "An applicable declaration whose coverage cannot be established always produces review, never unknown and never verified.",
+    "A valid declaration whose valid inventorySnapshot omits the asset's hash is a positive finding of non-coverage and produces unknown, not review.",
+    "A valid non-covering declaration never grants a permission, never narrows an intersection and never imposes an ordinary limitation on an asset it does not cover.",
+    "Only valid covering declarations contribute permittedUses and ordinary limitations.",
+    "rightsStatus review records an unresolved coverage or validity problem, or a genuinely contradictory material rights fact. It never grants permission and effective permittedUses must be empty.",
+    "Only rightsStatus verified may carry non-empty effective permittedUses.",
+    "unknown, review or restricted must never be treated as cleared for any use requiring verification.",
+    "An empty effective permittedUses array grants no permission, including no development permission.",
+    "Different permittedUses lists across valid covering declarations are resolved by exact intersection and never create review.",
+    "Restrictions that can be enforced together are never a rights conflict.",
+    "Explicit restrictions and valid exclusion matches are evaluated independently of coverage and take precedence over every other class.",
+    "A production-context evaluation that fails or cannot be completed makes the affected use ineligible for that production and never changes rightsStatus.",
+    "A permission present in effective permittedUses is still ineligible when an applicable limitation, alias or attribution requirement fails or cannot be evaluated.",
+    "selectionStatus approved never substitutes for an inadequate rightsStatus, missing permission or failed limitation.",
+    "selectionStatus candidate is a workflow status only.",
+    "Classification and source membership must never be used to infer rightsStatus, coverage or permittedUses.",
+    "Presence of an asset in a configured source is not evidence of permission.",
+    "verificationBasis user-declaration must always be reported as user-attested and never as independently verified.",
+    "manual-review limitations always fail closed until a structured resolution replaces them.",
+    "A missing required production-context field always fails closed for the affected use.",
+    "Contradictory results from a convenience alias and a limitations entry for the same restriction always fail closed for the affected use.",
+    "A limitation whose values fail limitationValueValidation makes the declaration invalid and never grants or waives a permission.",
+    "Free-text note or values content must never be silently treated as a permission or waiver.",
+    "A reviewer field that is merely populated never establishes independent review."
+  ],
+
+  "defaults": {
+    "music": {
+      "selectionStatus": "candidate",
+      "rightsStatus": "unknown",
+      "permittedUses": [],
+      "note": "Applies to every music asset not covered by a valid rights declaration. Music is never assumed commercially licensed. These global defaults do not reflect the permissions of any specific library."
+    },
+    "sfx": {
+      "selectionStatus": "candidate",
+      "rightsStatus": "unknown",
+      "permittedUses": [],
+      "note": "Applies to every SFX asset not covered by a valid rights declaration, subject to categoryOverrides. These global defaults do not reflect the permissions of any specific library."
+    }
+  },
+
+  "categoryOverrides": {
+    "note": "Intentionally empty. Category overrides adjust selectionStatus only and never grant or remove rights. Re-add overrides only after an actual taxonomy or profile file exists in the repository and every identifier has been verified against it."
+  },
+
+  "developmentOverride": {
+    "allowedSelectionStatusOverride": ["candidate"],
+    "contextRequirements": {
+      "internal-testing": "internal-testing",
+      "development-preview": "development-preview"
+    },
+    "rules": [
+      "internal-testing and development-preview are alternatives selected by context, not simultaneous requirements.",
+      "An asset may be admitted only when rightsStatus is verified, the exact context permission appears in effective permittedUses, and every applicable limitation from a valid covering declaration passes for the development context.",
+      "internal-testing does not satisfy development-preview and vice versa.",
+      "A development override never changes rightsStatus or permittedUses.",
+      "A development override never bypasses unknown, review or restricted rights.",
+      "internal-testing and development-preview never imply a commercial, client-facing or distribution permission.",
+      "A render containing an asset admitted only through a development override must be reported as non-cleared and excluded from final delivery."
+    ]
+  },
+
+  "rightsDeclarations": {
+    "purpose": "Defines the shape a project-local rights declaration must have before catalogue processing may change an asset's rightsStatus and populate effective permittedUses. Declarations are project-local data stored outside this policy. Confirmed commercial permissions for a personal audio library belong in a project-local source declaration and never in global defaults.",
+
+    "scopeOptions": ["source", "assetGroup", "asset"],
+
+    "verificationBasisValues": [
+      "user-declaration",
+      "documented-licence-evidence",
+      "independent-review"
+    ],
+
+    "evidenceTypeValues": [
+      "user-attestation",
+      "purchase-receipt",
+      "licence-terms-page",
+      "platform-account-licence",
+      "public-licence-statement",
+      "original-work-statement",
+      "written-permission"
+    ],
+
+    "requiredFields": [
+      "declarationId",
+      "scope",
+      "scopeReference",
+      "declaredBy",
+      "declaredByRole",
+      "declaredByOrganization",
+      "dateDeclared",
+      "verificationBasis",
+      "evidenceType",
+      "evidenceReference",
+      "permittedUses",
+      "limitations"
+    ],
+
+    "scopeRequirements": {
+      "source": {
+        "scopeReference": "The id of a configured audio source. Never an absolute or personal path.",
+        "additionalRequiredFields": ["inventorySnapshot"],
+        "forbiddenFields": []
+      },
+      "assetGroup": {
+        "scopeReference": "A stable project-defined group identifier. Never an absolute or personal path.",
+        "additionalRequiredFields": ["inventorySnapshot"],
+        "forbiddenFields": []
+      },
+      "asset": {
+        "scopeReference": "The normalised lowercase SHA-256 hash of the single asset.",
+        "additionalRequiredFields": [],
+        "forbiddenFields": ["inventorySnapshot"]
+      }
+    },
+
+    "verificationBasisRequirements": {
+      "user-declaration": {
+        "evidenceType": "user-attestation",
+        "additionalRequiredFields": [],
+        "evidenceReferenceMeaning": "A traceable reference to the recorded attestation. Must not imply an external document was examined.",
+        "reportAs": "user-attested"
+      },
+      "documented-licence-evidence": {
+        "evidenceType": [
+          "purchase-receipt",
+          "licence-terms-page",
+          "platform-account-licence",
+          "public-licence-statement",
+          "original-work-statement",
+          "written-permission"
+        ],
+        "additionalRequiredFields": [],
+        "evidenceReferenceMeaning": "A reference to the actual licence, receipt, terms page or written permission examined.",
+        "reportAs": "documented-evidence-backed"
+      },
+      "independent-review": {
+        "evidenceType": [
+          "purchase-receipt",
+          "licence-terms-page",
+          "platform-account-licence",
+          "public-licence-statement",
+          "original-work-statement",
+          "written-permission"
+        ],
+        "additionalRequiredFields": [
+          "reviewerIdentity",
+          "reviewDate",
+          "reviewScope",
+          "reviewConclusion",
+          "reviewerIndependenceAttested",
+          "evidenceExaminedAttested"
+        ],
+        "reviewerIdentityShape": {
+          "requiredSubFields": ["name", "organization"],
+          "independenceRule": "reviewerIdentity.organization must differ from declaredByOrganization. If they match, the declaration is invalid regardless of other fields."
+        },
+        "attestationRules": [
+          "reviewerIndependenceAttested must be present and strictly true. It records the reviewer's explicit attestation that they are independent of the declarer and hold no interest in the outcome.",
+          "evidenceExaminedAttested must be present and strictly true. It records the reviewer's explicit attestation that they examined the material identified by evidenceReference.",
+          "A missing, null or false value for either attestation makes the declaration invalid.",
+          "A differing reviewerIdentity.organization alone does not establish independent review. Both attestations are additionally required.",
+          "These attestations are recorded statements, not independently confirmed facts. Reports must present them as the reviewer's attestations."
+        ],
+        "evidenceReferenceMeaning": "A reference to the evidence the independent reviewer attested to having examined.",
+        "reportAs": "independently-reviewed"
+      }
+    },
+
+    "inventorySnapshotRules": [
+      "Required only for source and assetGroup scopes.",
+      "Must be a non-empty array.",
+      "Every entry must be a valid SHA-256 value normalised to lowercase.",
+      "An inventorySnapshot that is present, an array, non-empty and composed solely of valid hashes is itself valid, and its contents are authoritative for coverage.",
+      "A valid inventorySnapshot that omits an asset's hash establishes non-coverage for that asset. The declaration is valid-non-covering or invalid-non-covering and the asset resolves to unknown rather than review.",
+      "A missing, non-array, empty or malformed inventorySnapshot makes coverage undeterminable and classifies the declaration invalid-coverage-uncertain, which resolves targeted assets to review.",
+      "Assets added or changed after the declaration return to defaults until a new declaration covers their hash.",
+      "For asset scope, scopeReference is the hash and inventorySnapshot must not be present."
+    ],
+
+    "restrictionRules": [
+      "restricted is optional and must be a Boolean when present.",
+      "restricted strictly equal to true restricts every asset targeted by the declaration, regardless of coverage.",
+      "restricted false does not override a restriction from another applicable declaration.",
+      "exclusions is optional and must be an array when present.",
+      "Every exclusions entry must be a valid SHA-256 value normalised to lowercase.",
+      "An exclusions match restricts only the asset with that normalised hash, and is evaluated independently of coverage and of the declaration's other validity failures.",
+      "An invalid restricted type or exclusions entry type never grants permission and makes the declaration invalid, but an invalid entry never produces a restriction by itself.",
+      "Explicit restrictions and valid exclusion matches take precedence over all permissions, over coverage classification and over invalid-declaration handling."
+    ],
+
+    "limitationValidationRules": [
+      "limitations must be an array. An absent or non-array limitations field makes the declaration invalid.",
+      "Every limitations entry must contain type, operator, appliesToUses and values.",
+      "type must be one of the keys defined in limitationTypes.",
+      "operator must appear in that type's operator array. An operator listed in the type's incompatibleOperators, or absent from its operator array, makes the limitation and the declaration invalid.",
+      "Every type and operator pair must also be listed in the matching limitationOperators entry's allowedTypes array. A pair that is not listed there is invalid.",
+      "required may be used only with type attribution. Any other type declaring required is invalid.",
+      "modification and other may be used only with operator manual-review in this schema version.",
+      "appliesToUses must be an array. Every entry must be a value from permittedUseValues. Duplicate entries are invalid. An empty array means the limitation applies to all effective permittedUses.",
+      "values must satisfy every rule in limitationValueValidation for the limitation's type.",
+      "A limitation entry failing any structural or value rule makes the declaration invalid.",
+      "An invalid limitation on a declaration whose coverage is still determinable and excludes the asset does not force review for that asset; the declaration is invalid-non-covering.",
+      "Descriptive strings in manual-review values are never compared against permitted-use identifiers or any production-context field."
+    ],
+
+    "convenienceAliasValidationRules": [
+      "clientRestrictions, when present, must be null or an object with allowClientIds and/or denyClientIds arrays of non-empty strings.",
+      "territory, when present, must be null or an object with allow and/or deny arrays of valid ISO 3166-1 alpha-2 strings, with WORLDWIDE permitted only as the sole entry of allow.",
+      "term, when present, must be null or an object with startsOn and/or endsOn as valid ISO 8601 full-date strings.",
+      "endsOn must not precede startsOn when both are present.",
+      "Alias array values follow the same value rules as the equivalent limitation type in limitationValueValidation, including the duplicate rule.",
+      "An invalid alias structure makes the declaration invalid.",
+      "Convenience aliases are ordinary limitations for evaluation purposes and are therefore applied only from valid covering declarations.",
+      "If a convenience alias and a limitations entry represent the same restriction and produce contradictory results, evaluation fails closed for every affected use without changing rightsStatus."
+    ],
+
+    "optionalFields": [
+      "licenceName",
+      "licenceUrl",
+      "attributionText",
+      "attributionMatch",
+      "territory",
+      "term",
+      "clientRestrictions",
+      "exclusions",
+      "restricted",
+      "notes",
+      "reviewerIdentity",
+      "reviewDate",
+      "reviewScope",
+      "reviewConclusion",
+      "reviewerIndependenceAttested",
+      "evidenceExaminedAttested"
+    ],
+
+    "validationEnforcement": {
+      "policyValidation": "The validation command below performs static structural checks on this JSON policy document only. It verifies that the document parses, that schemaVersion equals the exact expected value, that every required top-level structure exists with the expected type, that status, basis and permitted-use vocabularies match their exact expected arrays without duplicates, that declaration classes and their diagnostics are fully defined, that coverage rules name the inventorySnapshot requirement, that resolution order encodes restriction precedence and the covering, non-covering and uncertain-coverage outcomes, that constraint evaluation restricts limitations to valid covering declarations, that every limitation type and operator pair agrees in both directions, that every operator declares its semantic fields and context mappings, that every mapped production-context field is defined, that attribution matching configuration is complete, that independent-review requires both attestations and an organisation comparison, that the SHA-256 algorithm, pattern and normalisation behave as described, that every required diagnostic state exists, that defaults stay conservative, and that categoryOverrides is empty. It never throws on a malformed structure; it reports a clear error instead. It does not read any declaration file, does not evaluate any production, and does not prove that any described rule is implemented in runtime code.",
+      "declarationValidation": "A separate catalogue-build step evaluates a project-local declaration against this policy: required fields, scope requirements, verificationBasis and evidence pairing, reviewer independence attestations, hash formats, inventorySnapshot validity and coverage, limitation structure, limitation values, operator and type compatibility, alias structure and attributionMatch validity. A declaration failing any check is classified invalid, and its coverage determinability decides whether targeted assets resolve to review or are simply ignored. This step is not implemented by the command below.",
+      "productionEligibilityEvaluation": "At production time a separate evaluator applies constraintEvaluation against a real production context, using ordinary limitations drawn exclusively from valid covering declarations. This determines use eligibility and is never exercised by static policy validation.",
+      "distinction": "Policy validation, declaration validation and production eligibility evaluation are three distinct operations. Passing the static policy validation command below proves only that this policy document is internally consistent. It does not prove that any declaration is valid, that any limitation is enforced at runtime, or that any asset is eligible for any use."
+    },
+
+    "validationRules": [
+      "A declaration is valid only when every required field, every scope-specific field and every verificationBasis-specific field is present and structurally correct.",
+      "A declaration containing a forbidden field for its scope is invalid.",
+      "scopeReference for asset scope and every inventorySnapshot and exclusions entry must match hashValidation.pattern.",
+      "restricted must be a Boolean when present.",
+      "exclusions must be an array when present. Every entry must match hashValidation.pattern.",
+      "inventorySnapshot must be a non-empty array of valid hashes when required. A structural failure here makes coverage undeterminable.",
+      "evidenceType must be consistent with verificationBasis per verificationBasisRequirements.",
+      "For independent-review, reviewerIdentity must contain name and organization, reviewerIdentity.organization must differ from declaredByOrganization, and reviewerIndependenceAttested and evidenceExaminedAttested must both be strictly true. Any failure makes the declaration invalid.",
+      "attributionMatch, when present, must be exactly exact or case-insensitive. Any other value makes the declaration invalid. When absent, exact is applied.",
+      "permittedUses must be an array of unique values from permittedUseValues.",
+      "scopeReference for source or assetGroup scope must never contain an absolute or personal path.",
+      "licenceName, licenceUrl and evidenceReference must contain only information supplied by the declarer.",
+      "Every limitations entry must satisfy limitationValidationRules and limitationValueValidation.",
+      "Every convenience alias field must satisfy convenienceAliasValidationRules.",
+      "An invalid declaration resolves targeted assets to review only when its coverage cannot be determined. When coverage is determinable and excludes the asset, the declaration is ignored for that asset apart from its explicit restrictions.",
+      "Records and reports must preserve declarationId, declaration class and verificationBasis for every applicable declaration.",
+      "user-declaration must always be reported as user-attested.",
+      "independent-review must be reported as the reviewer's attestation, never as an independently confirmed legal conclusion.",
+      "A declaration never extends to another source, changes classification or selectionStatus, or lifts a categoryOverride.",
+      "Attribution enforcement follows attributionEnforcement rules when an attribution limitation is present on a valid covering declaration.",
+      "Free-text notes and descriptive values must never be interpreted as permissions or waivers."
+    ]
+  }
+}

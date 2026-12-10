@@ -1,0 +1,370 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://visualskills.example.com/profile.schema.json",
+  "title": "VisualSkills Profile Schema",
+  "description": "Shared schema for industry and video-type profiles. Profiles are data-only configuration that drive creative direction, storytelling structure, and production defaults. They do not contain executable logic.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "profileType",
+    "id",
+    "name",
+    "description",
+    "version",
+    "created",
+    "updated",
+    "tags",
+    "defaults",
+    "constraints",
+    "vocabularies",
+    "structure"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Schema version this profile conforms to. Must match the current schema version."
+    },
+    "profileType": {
+      "type": "string",
+      "enum": ["industry", "video-type"],
+      "description": "Whether this profile describes an industry vertical or a video type."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Stable, unique identifier. Must match the filename stem (e.g., 'software-saas' for software-saas.json). Lowercase, hyphen-separated only."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "description": "Human-readable display name."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500,
+      "description": "Brief description of what this profile covers."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Semantic version of this profile data (e.g., '1.0.0')."
+    },
+    "created": {
+      "type": "string",
+      "format": "date",
+      "description": "ISO 8601 date when this profile was first created (YYYY-MM-DD)."
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "description": "ISO 8601 date when this profile was last updated (YYYY-MM-DD)."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Searchable tags for discovery. Lowercase, hyphen-separated."
+    },
+    "defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "durationSeconds",
+        "aspectRatios",
+        "deliveryProfileIds",
+        "audioPaletteIds",
+        "musicRoles",
+        "sfxRoles",
+        "captionStyle",
+        "pacing"
+      ],
+      "properties": {
+        "durationSeconds": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 1800,
+          "description": "Typical duration for this profile in seconds. Not a hard constraint — the brief determines actual duration."
+        },
+        "aspectRatios": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]+:[0-9]+$"
+          },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Recommended aspect ratios from profiles/aspects.json (e.g., '16:9', '9:16')."
+        },
+        "deliveryProfileIds": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Recommended delivery profile IDs from config/delivery-profiles.json."
+        },
+        "audioPaletteIds": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Recommended audio palette IDs from audio/palettes.json."
+        },
+        "musicRoles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["foundation", "background-bed", "featured", "sparse-or-none"]
+          },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Preferred music roles from audio/palettes.json vocabularies.musicRoles."
+        },
+        "sfxRoles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["opening-impact", "transition", "rhythmic-accent", "interface", "riser", "hit", "ambience", "closing-resolution"]
+          },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Preferred SFX roles from audio/palettes.json vocabularies.soundRoles."
+        },
+        "captionStyle": {
+          "type": "string",
+          "enum": ["minimal", "standard", "dynamic", "branded"],
+          "description": "Default caption presentation style."
+        },
+        "pacing": {
+          "type": "string",
+          "enum": ["slow", "moderate", "fast", "variable"],
+          "description": "Default editing pace from audio/palettes.json vocabularies.cutRhythmValues."
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minDurationSeconds",
+        "maxDurationSeconds",
+        "requiredAspectRatios",
+        "forbiddenAudioCategories",
+        "requiredPermittedUses",
+        "claimEvidenceRequired",
+        "maxScenes",
+        "maxShotsPerScene"
+      ],
+      "properties": {
+        "minDurationSeconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Minimum practical duration. Productions shorter than this may not accommodate the profile's structure."
+        },
+        "maxDurationSeconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum practical duration. Productions longer than this may need structural adaptation."
+        },
+        "requiredAspectRatios": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]+:[0-9]+$"
+          },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Aspect ratios that must be supported. Subset of defaults.aspectRatios."
+        },
+        "forbiddenAudioCategories": {
+          "type": "array",
+          "items": { "type": "string" },
+          "uniqueItems": true,
+          "description": "Audio categories from audio/catalog/ that must not be used (e.g., 'memes', 'weapons', 'recognisable-ip')."
+        },
+        "requiredPermittedUses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "internal-testing",
+              "development-preview",
+              "personal",
+              "editorial",
+              "organic-social",
+              "commercial-content",
+              "commercial-advertising",
+              "paid-social-advertising",
+              "broadcast-advertising",
+              "client-work",
+              "redistribution",
+              "modification",
+              "synchronisation"
+            ]
+          },
+          "uniqueItems": true,
+          "description": "Minimum permitted uses from config/audio-policy.json that assets must have for this profile."
+        },
+        "claimEvidenceRequired": {
+          "type": "boolean",
+          "description": "Whether independently verified evidence is required for all factual claims in this profile's context."
+        },
+        "maxScenes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50,
+          "description": "Maximum recommended scenes for typical duration."
+        },
+        "maxShotsPerScene": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20,
+          "description": "Maximum recommended shots per scene."
+        }
+      }
+    },
+    "vocabularies": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "toneValues",
+        "narrativeStructureValues",
+        "hookTypeValues",
+        "ctaStyleValues",
+        "visualStyleValues",
+        "scenePurposeValues"
+      ],
+      "properties": {
+        "toneValues": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Allowed tone descriptors for this profile (e.g., 'professional', 'playful', 'authoritative')."
+        },
+        "narrativeStructureValues": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Allowed narrative structures (e.g., 'problem-solution', 'feature-demo', 'story-driven', 'comparison')."
+        },
+        "hookTypeValues": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Allowed hook types (e.g., 'visual', 'question', 'statistic', 'problem-statement', 'before-after')."
+        },
+        "ctaStyleValues": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Allowed call-to-action styles (e.g., 'direct', 'soft', 'trial', 'demo', 'contact', 'learn-more')."
+        },
+        "visualStyleValues": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Allowed visual style descriptors (e.g., 'clean-minimal', 'screen-capture', 'motion-graphics', 'live-action', 'mixed-media')."
+        },
+        "scenePurposeValues": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Allowed scene purposes (e.g., 'hook', 'problem', 'solution', 'demo', 'benefits', 'social-proof', 'cta', 'brand-close')."
+        }
+      }
+    },
+    "structure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["recommendedSceneSequence", "sceneTemplates", "shotGuidance"],
+      "properties": {
+        "recommendedSceneSequence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["purpose", "minDurationPercent", "maxDurationPercent", "required", "description"],
+            "properties": {
+              "purpose": { "type": "string" },
+              "minDurationPercent": { "type": "number", "minimum": 0, "maximum": 100 },
+              "maxDurationPercent": { "type": "number", "minimum": 0, "maximum": 100 },
+              "required": { "type": "boolean" },
+              "description": { "type": "string", "minLength": 1 }
+            }
+          },
+          "minItems": 1,
+          "description": "Recommended scene sequence with duration ranges as percentages of total video duration. Purposes must be from vocabularies.scenePurposeValues."
+        },
+        "sceneTemplates": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["purpose", "typicalShots", "visualGuidance", "audioGuidance", "captionGuidance"],
+            "properties": {
+              "purpose": { "type": "string" },
+              "typicalShots": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["purpose", "durationPercent", "visualDescription"],
+                  "properties": {
+                    "purpose": { "type": "string" },
+                    "durationPercent": { "type": "number", "minimum": 0, "maximum": 100 },
+                    "visualDescription": { "type": "string", "minLength": 1 }
+                  }
+                },
+                "minItems": 1
+              },
+              "visualGuidance": { "type": "string", "minLength": 1 },
+              "audioGuidance": { "type": "string", "minLength": 1 },
+              "captionGuidance": { "type": "string", "minLength": 1 }
+            }
+          },
+          "description": "Scene templates keyed by scene purpose. Each template defines typical shots and creative guidance."
+        },
+        "shotGuidance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["productUiTreatment", "textOverlayStyle", "transitionStyle", "brandingPlacement"],
+          "properties": {
+            "productUiTreatment": {
+              "type": "string",
+              "enum": ["screen-capture", "animated-mockup", "live-demo", "abstract-representation", "mixed"],
+              "description": "How product UI should be presented."
+            },
+            "textOverlayStyle": {
+              "type": "string",
+              "enum": ["minimal-lower-third", "dynamic-kinetic", "caption-sync", "branded-title-cards", "none"],
+              "description": "Style for on-screen text overlays."
+            },
+            "transitionStyle": {
+              "type": "string",
+              "enum": ["cut", "fade", "slide", "wipe", "match-cut", "morph", "mixed"],
+              "description": "Preferred transition style between shots."
+            },
+            "brandingPlacement": {
+              "type": "string",
+              "enum": ["corner-bug", "end-card", "intro-outro", "integrated", "per-scene", "minimal"],
+              "description": "Where and how brand elements appear."
+            }
+          }
+        }
+      }
+    }
+  }
+}

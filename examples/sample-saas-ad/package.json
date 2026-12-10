@@ -1,0 +1,22 @@
+{
+  "name": "visualskills-sample-saas-ad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VisualSkills sample SaaS commercial - 30 seconds, 9:16 and 16:9",
+  "scripts": {
+    "render": "node render.mjs",
+    "render:9x16": "npx remotion render SaaSCommercial9x16 out/9x16.mp4 --overwrite",
+    "render:16x9": "npx remotion render SaaSCommercial16x9 out/16x9.mp4 --overwrite",
+    "studio": "npx remotion studio"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/tailwind": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

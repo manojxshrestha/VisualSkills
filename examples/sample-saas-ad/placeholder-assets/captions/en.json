@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "language": "en",
+  "captions": [
+    { "start": 1.5, "end": 2.5, "text": "Deploy failed: timeout" },
+    { "start": 3.5, "end": 4.5, "text": "Edit config" },
+    { "start": 5.0, "end": 6.0, "text": "Run deploy" },
+    { "start": 6.5, "end": 7.5, "text": "Wait..." },
+    { "start": 8.0, "end": 9.5, "text": "45 min/deploy • $2K/mo idle" },
+    { "start": 7.5, "end": 9.0, "text": "Deploy.io" },
+    { "start": 9.0, "end": 10.5, "text": "Automate deploys. Save hours." },
+    { "start": 10.5, "end": 12.0, "text": "Deploy in 2 min" },
+    { "start": 12.0, "end": 13.5, "text": "Zero config • Auto rollback" },
+    { "start": 12.0, "end": 13.0, "text": "$ deploy init" },
+    { "start": 13.5, "end": 14.5, "text": "$ deploy push" },
+    { "start": 15.5, "end": 16.5, "text": "✓ Deployed to https://app.example.com" },
+    { "start": 16.5, "end": 18.0, "text": "Build: 1m 42s • Zero failures" },
+    { "start": 18.0, "end": 19.5, "text": "Auto-scaled 3→12 instances" },
+    { "start": 20.0, "end": 21.0, "text": "Tests: 247 passed" },
+    { "start": 21.0, "end": 22.0, "text": "Health: OK • curl 200" },
+    { "start": 21.5, "end": 22.5, "text": "10 hours saved/week" },
+    { "start": 22.5, "end": 23.5, "text": "99.99% uptime" },
+    { "start": 23.5, "end": 24.5, "text": "5x faster deploys" },
+    { "start": 24.5, "end": 26.0, "text": "Focus on code, not infrastructure" },
+    { "start": 25.0, "end": 26.5, "text": "Start Free Trial" },
+    { "start": 26.5, "end": 27.5, "text": "deploy.io/trial" },
+    { "start": 27.5, "end": 28.5, "text": "No credit card • 14-day trial • Cancel anytime" },
+    { "start": 28.5, "end": 30.0, "text": "deploy.io — Deploy without the drama" }
+  ]
+}

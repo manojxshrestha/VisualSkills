@@ -1,0 +1,30 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3fb950;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect x="32" y="32" width="448" height="448" rx="64" fill="url(#grad)"/>
+  <!-- Deploy arrow icon -->
+  <g transform="translate(256, 256)">
+    <!-- Server box -->
+    <rect x="-60" y="-40" width="120" height="80" rx="8" fill="white" opacity="0.2"/>
+    <rect x="-60" y="-40" width="120" height="80" rx="8" fill="none" stroke="white" stroke-width="3"/>
+    <!-- Server slots -->
+    <line x1="-40" y1="-20" x2="40" y2="-20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <line x1="-40" y1="0" x2="40" y2="0" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <line x1="-40" y1="20" x2="40" y2="20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <!-- Deploy arrow -->
+    <path d="M0 -60 L0 60" stroke="white" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-20 30 L0 60 L20 30" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Sparkles -->
+    <circle cx="-80" cy="-70" r="6" fill="white" opacity="0.8"/>
+    <circle cx="80" cy="-70" r="4" fill="white" opacity="0.6"/>
+    <circle cx="-80" cy="70" r="4" fill="white" opacity="0.6"/>
+    <circle cx="80" cy="70" r="6" fill="white" opacity="0.8"/>
+  </g>
+  <!-- Text -->
+  <text x="256" y="500" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#1a1a2e">deploy.io</text>
+</svg>

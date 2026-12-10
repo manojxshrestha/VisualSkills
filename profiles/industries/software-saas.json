@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "1.0",
+  "profileType": "industry",
+  "id": "software-saas",
+  "name": "Software / SaaS",
+  "description": "Software-as-a-Service and cloud software products. Covers developer tools, business applications, platforms, APIs, and infrastructure software. Emphasises trust, technical credibility, and workflow efficiency.",
+  "version": "1.0.0",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "tags": ["saas", "software", "cloud", "developer-tools", "b2b", "enterprise", "api", "platform"],
+  "defaults": {
+    "durationSeconds": 30,
+    "aspectRatios": ["16:9", "9:16", "1:1"],
+    "deliveryProfileIds": ["social-landscape-1080p", "social-vertical-1080p", "preview-landscape-720p"],
+    "audioPaletteIds": ["modern-technology", "corporate-trustworthy", "minimal-elegant"],
+    "musicRoles": ["background-bed", "foundation", "sparse-or-none"],
+    "sfxRoles": ["interface", "transition", "rhythmic-accent", "hit", "closing-resolution"],
+    "captionStyle": "standard",
+    "pacing": "moderate"
+  },
+  "constraints": {
+    "minDurationSeconds": 15,
+    "maxDurationSeconds": 180,
+    "requiredAspectRatios": ["16:9", "9:16"],
+    "forbiddenAudioCategories": ["memes", "weapons", "recognisable-ip", "horror", "graphic-violence", "cartoon"],
+    "requiredPermittedUses": ["commercial-advertising", "commercial-content", "paid-social-advertising", "client-work"],
+    "claimEvidenceRequired": true,
+    "maxScenes": 10,
+    "maxShotsPerScene": 5
+  },
+  "vocabularies": {
+    "toneValues": ["professional", "technical", "credible", "efficient", "innovative", "secure", "scalable", "developer-friendly"],
+    "narrativeStructureValues": ["problem-solution", "feature-demo", "architecture-overview", "integration-flow", "migration-story", "roi-case-study"],
+    "hookTypeValues": ["technical-problem", "architecture-diagram", "performance-stat", "developer-quote", "before-after-latency", "integration-complexity"],
+    "ctaStyleValues": ["free-tier", "trial", "demo", "docs", "github", "api-docs", "contact-sales", "start-building"],
+    "visualStyleValues": ["screen-capture", "code-editor", "terminal", "architecture-diagram", "dashboard", "animated-mockup", "motion-graphics", "live-demo"],
+    "scenePurposeValues": ["hook", "problem", "architecture", "demo", "integration", "security-compliance", "scalability", "pricing", "community", "cta", "brand-close"]
+  },
+  "structure": {
+    "recommendedSceneSequence": [
+      {
+        "purpose": "hook",
+        "minDurationPercent": 5,
+        "maxDurationPercent": 12,
+        "required": true,
+        "description": "Technical hook — show the problem in code, terminal, or architecture. Not marketing fluff."
+      },
+      {
+        "purpose": "problem",
+        "minDurationPercent": 10,
+        "maxDurationPercent": 18,
+        "required": true,
+        "description": "Specific technical pain point: boilerplate, latency, scaling limits, integration hell, manual ops."
+      },
+      {
+        "purpose": "architecture",
+        "minDurationPercent": 10,
+        "maxDurationPercent": 20,
+        "required": false,
+        "description": "High-level architecture or data flow. Shows technical depth. Animated diagram preferred."
+      },
+      {
+        "purpose": "demo",
+        "minDurationPercent": 20,
+        "maxDurationPercent": 35,
+        "required": true,
+        "description": "Real workflow in real environment: CLI, dashboard, API call, code snippet. One complete task end-to-end."
+      },
+      {
+        "purpose": "integration",
+        "minDurationPercent": 8,
+        "maxDurationPercent": 15,
+        "required": false,
+        "description": "Show ecosystem: CI/CD, cloud providers, frameworks, databases. Logo wall of integrations."
+      },
+      {
+        "purpose": "security-compliance",
+        "minDurationPercent": 5,
+        "maxDurationPercent": 12,
+        "required": false,
+        "description": "SOC2, GDPR, HIPAA, encryption, RBAC. Badges with links to evidence. Only if verified."
+      },
+      {
+        "purpose": "scalability",
+        "minDurationPercent": 5,
+        "maxDurationPercent": 10,
+        "required": false,
+        "description": "Scale metrics: requests/sec, latency p99, auto-scaling demo. Counter animations."
+      },
+      {
+        "purpose": "pricing",
+        "minDurationPercent": 5,
+        "maxDurationPercent": 10,
+        "required": false,
+        "description": "Transparent pricing tier cards. Free tier highlighted. 'No credit card' badge."
+      },
+      {
+        "purpose": "community",
+        "minDurationPercent": 5,
+        "maxDurationPercent": 10,
+        "required": false,
+        "description": "GitHub stars, contributors, Discord/Slack count, docs quality. Evidence-linked."
+      },
+      {
+        "purpose": "cta",
+        "minDurationPercent": 8,
+        "maxDurationPercent": 12,
+        "required": true,
+        "description": "Developer-first CTA: 'npm install', 'git clone', 'Deploy to Vercel', 'Read docs'. Low friction."
+      },
+      {
+        "purpose": "brand-close",
+        "minDurationPercent": 3,
+        "maxDurationPercent": 6,
+        "required": true,
+        "description": "Logo, one-line positioning, docs URL. Clean."
+      }
+    ],
+    "sceneTemplates": {
+      "hook": {
+        "purpose": "hook",
+        "typicalShots": [
+          {
+            "purpose": "code-or-terminal",
+            "durationPercent": 100,
+            "visualDescription": "Terminal command failing, or verbose boilerplate code, or error stack trace. Real syntax highlighting."
+          }
+        ],
+        "visualGuidance": "Real code/terminal — developers spot fake instantly. Use actual language syntax. Monospace font.",
+        "audioGuidance": "Subtle interface SFX (keystrokes). Music sparse-or-none or low tension bed.",
+        "captionGuidance": "Technical problem statement. 'npm install takes 3min' not 'slow installs'."
+      },
+      "problem": {
+        "purpose": "problem",
+        "typicalShots": [
+          {
+            "purpose": "workflow-friction",
+            "durationPercent": 60,
+            "visualDescription": "Multi-step manual process: config files, env vars, CLI flags, dashboard clicks. Split screen of 'before'."
+          },
+          {
+            "purpose": "cost-indicator",
+            "durationPercent": 40,
+            "visualDescription": "Time/cost metric: '45 min/deploy', '$2k/mo idle', '12 config files'. Animated counter."
+          }
+        ],
+        "visualGuidance": "Show the actual steps a developer takes. Familiar tools (VS Code, terminal, AWS console, k8s yaml).",
+        "audioGuidance": "Rhythmic accents on each manual step. Music builds tension (modern-technology palette).",
+        "captionGuidance": "Each step labelled. 'Configure', 'Build', 'Deploy', 'Verify' — technical verbs."
+      },
+      "architecture": {
+        "purpose": "architecture",
+        "typicalShots": [
+          {
+            "purpose": "data-flow",
+            "durationPercent": 70,
+            "visualDescription": "Animated architecture diagram: client → API → workers → DB → cache. Arrows animate on data flow."
+          },
+          {
+            "purpose": "tech-stack",
+            "durationPercent": 30,
+            "visualDescription": "Technology badges: language, framework, database, message queue, cloud. Hover for version."
+          }
+        ],
+        "visualGuidance": "Clean boxes and arrows. Animate data flow direction. Not marketing diagram — technical accuracy.",
+        "audioGuidance": "Transition SFX between components. Music background-bed, confident.",
+        "captionGuidance": "Component labels. 'API Gateway', 'Worker Pool', 'PostgreSQL', 'Redis Cache'."
+      },
+      "demo": {
+        "purpose": "demo",
+        "typicalShots": [
+          {
+            "purpose": "cli-or-code",
+            "durationPercent": 40,
+            "visualDescription": "Real terminal: command runs, output streams. Or code editor: type, autocomplete, test passes."
+          },
+          {
+            "purpose": "dashboard-result",
+            "durationPercent": 40,
+            "visualDescription": "UI showing result: logs, metrics, deployed URL, generated artifact. Zoom on success indicator."
+          },
+          {
+            "purpose": "verification",
+            "durationPercent": 20,
+            "visualDescription": "Test suite passes, health check green, curl returns 200. Proof it works."
+          }
+        ],
+        "visualGuidance": "Real terminal output. Real dashboard. No fake typing — use actual command recording. Show warts (warnings, retries).",
+        "audioGuidance": "Interface SFX primary (keystrokes, command runs, success chime). Music foundation role.",
+        "captionGuidance": "Command as caption. '$ deploy --prod' — copy-pasteable. Result summary."
+      },
+      "integration": {
+        "purpose": "integration",
+        "typicalShots": [
+          {
+            "purpose": "ci-cd-pipeline",
+            "durationPercent": 50,
+            "visualDescription": "Pipeline YAML or visual builder. GitHub Actions, GitLab CI, CircleCI. Step: 'deploy' runs."
+          },
+          {
+            "purpose": "ecosystem-logos",
+            "durationPercent": 50,
+            "visualDescription": "Integration logos: AWS, GCP, Azure, Vercel, Netlify, Kubernetes, Terraform, Postgres, Redis, Kafka."
+          }
+        ],
+        "visualGuidance": "Real config snippets. Logo wall with 'works with' not 'partners'. Group by category.",
+        "audioGuidance": "Transition SFX between categories. Music steady.",
+        "captionGuidance": "Category labels: 'Cloud', 'CI/CD', 'Databases', 'Observability'."
+      },
+      "security-compliance": {
+        "purpose": "security-compliance",
+        "typicalShots": [
+          {
+            "purpose": "badges",
+            "durationPercent": 60,
+            "visualDescription": "SOC2 Type II, GDPR, ISO27001, HIPAA badges. Clickable to evidence pages."
+          },
+          {
+            "purpose": "technical-controls",
+            "durationPercent": 40,
+            "visualDescription": "Encryption at rest/in transit, RBAC, audit logs, SSO/SAML, VPC peering. Icon + one line each."
+          }
+        ],
+        "visualGuidance": "Only show badges with current, verifiable evidence. Link to trust center or compliance page.",
+        "audioGuidance": "Music sparse-or-none. Subtle hit on each badge. Corporate-trustworthy palette.",
+        "captionGuidance": "Badge name + 'Verified [date]' or 'Report available'."
+      },
+      "scalability": {
+        "purpose": "scalability",
+        "typicalShots": [
+          {
+            "purpose": "metrics",
+            "durationPercent": 70,
+            "visualDescription": "Counter animations: '10M req/day', 'p99 < 50ms', 'auto-scale 0→100 in 30s'. Real dashboard screenshot."
+          },
+          {
+            "purpose": "load-test",
+            "durationPercent": 30,
+            "visualDescription": "Load test graph: RPS ramping, latency flat. Or k8s HPA scaling visual."
+          }
+        ],
+        "visualGuidance": "Real metrics from real load tests. Annotate axes. 'Your scale' comparison line.",
+        "audioGuidance": "Riser on scale-up. Hit on metric milestones. Energetic-high-impact palette optional.",
+        "captionGuidance": "Metric name + value. 'p99 latency: 47ms at 50k RPS'."
+      },
+      "pricing": {
+        "purpose": "pricing",
+        "typicalShots": [
+          {
+            "purpose": "tier-cards",
+            "durationPercent": 80,
+            "visualDescription": "3-4 tier cards: Free, Pro, Team, Enterprise. Features as checkmarks. Free tier highlighted."
+          },
+          {
+            "purpose": "no-cc-badge",
+            "durationPercent": 20,
+            "visualDescription": "Prominent 'No credit card required' on Free tier. 'Cancel anytime' on paid."
+          }
+        ],
+        "visualGuidance": "Transparent. No 'contact us' for pricing unless Enterprise. Annual discount shown.",
+        "audioGuidance": "Music background-bed. Soft hit on Free tier highlight.",
+        "captionGuidance": "Tier name + starting price + key limit. 'Pro — $25/mo — 100k requests'."
+      },
+      "community": {
+        "purpose": "community",
+        "typicalShots": [
+          {
+            "purpose": "github-stats",
+            "durationPercent": 50,
+            "visualDescription": "GitHub repo: stars, forks, contributors, release frequency. Live counters."
+          },
+          {
+            "purpose": "community-channels",
+            "durationPercent": 50,
+            "visualDescription": "Discord/Slack member count, docs search, tutorial count. 'Join 50k+ developers'."
+          }
+        ],
+        "visualGuidance": "Live data preferred. Screenshot with timestamp. Not vanity metrics — activity indicators.",
+        "audioGuidance": "Music foundation. Warm, approachable (playful-upbeat palette optional).",
+        "captionGuidance": "Metric + context. '2.3k stars · 240 contributors · v2.4 released yesterday'."
+      },
+      "cta": {
+        "purpose": "cta",
+        "typicalShots": [
+          {
+            "purpose": "developer-cta",
+            "durationPercent": 70,
+            "visualDescription": "Code snippet CTA: 'npm i @your/pkg', 'go get your/module', 'curl -fsSL ... | sh'. Copy button."
+          },
+          {
+            "purpose": "alt-ctas",
+            "durationPercent": 30,
+            "visualDescription": "Secondary: 'Read docs', 'Star on GitHub', 'Join Discord', 'Try playground'."
+          }
+        ],
+        "visualGuidance": "Code is the CTA. Monospace, syntax highlighted, copy-to-clipboard. QR for mobile.",
+        "audioGuidance": "Closing resolution hit. Music resolves. Sonic brand if available.",
+        "captionGuidance": "Command as primary text. 'Get started in 30 seconds' secondary."
+      },
+      "brand-close": {
+        "purpose": "brand-close",
+        "typicalShots": [
+          {
+            "purpose": "logo-tagline",
+            "durationPercent": 60,
+            "visualDescription": "Logo animation. One-line positioning: 'The [category] platform for [persona]'."
+          },
+          {
+            "purpose": "docs-url",
+            "durationPercent": 40,
+            "visualDescription": "docs.yourdomain.com or github.com/your/repo. Hold frame."
+          }
+        ],
+        "visualGuidance": "Minimal. Docs URL is the lasting takeaway for developers.",
+        "audioGuidance": "Sonic logo or final chord. Silence after.",
+        "captionGuidance": "Positioning line only."
+      }
+    },
+    "shotGuidance": {
+      "productUiTreatment": "screen-capture",
+      "textOverlayStyle": "minimal-lower-third",
+      "transitionStyle": "cut",
+      "brandingPlacement": "minimal"
+    }
+  }
+}

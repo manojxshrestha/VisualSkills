@@ -1,0 +1,28 @@
+# Personal audio library — never publish
+/audio-library/
+
+# Local configuration
+/visualskills.config.json
+.env
+.env.*
+
+# Generated audio catalogues
+/audio/catalog/*
+!/audio/catalog/.gitkeep
+
+# Generated project assets
+/public/vs-assets/
+/vs/
+
+# Dependencies and build output (all directory depths)
+/node_modules/
+node_modules/
+/dist/
+/build/
+/out/
+out/
+
+# Temporary files
+*.log
+.DS_Store
+.tmp/

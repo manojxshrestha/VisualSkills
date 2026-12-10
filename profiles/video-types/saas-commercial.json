@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "1.0",
+  "profileType": "video-type",
+  "id": "saas-commercial",
+  "name": "SaaS Commercial",
+  "description": "Commercial advertisement for Software-as-a-Service products. Focuses on problem-solution narrative, feature demonstration, and conversion-oriented CTAs. Adaptable to 15s, 30s, 60s, and 90s durations.",
+  "version": "1.0.0",
+  "created": "2026-12-10",
+  "updated": "2026-12-10",
+  "tags": ["saas", "commercial", "b2b", "product-demo", "conversion"],
+  "defaults": {
+    "durationSeconds": 30,
+    "aspectRatios": ["16:9", "9:16"],
+    "deliveryProfileIds": ["social-landscape-1080p", "social-vertical-1080p"],
+    "audioPaletteIds": ["modern-technology", "corporate-trustworthy", "energetic-high-impact"],
+    "musicRoles": ["foundation", "background-bed"],
+    "sfxRoles": ["interface", "transition", "rhythmic-accent", "hit", "closing-resolution"],
+    "captionStyle": "dynamic",
+    "pacing": "moderate"
+  },
+  "constraints": {
+    "minDurationSeconds": 15,
+    "maxDurationSeconds": 120,
+    "requiredAspectRatios": ["16:9", "9:16"],
+    "forbiddenAudioCategories": ["memes", "weapons", "recognisable-ip", "horror", "graphic-violence"],
+    "requiredPermittedUses": ["commercial-advertising", "paid-social-advertising"],
+    "claimEvidenceRequired": true,
+    "maxScenes": 8,
+    "maxShotsPerScene": 4
+  },
+  "vocabularies": {
+    "toneValues": ["professional", "confident", "innovative", "approachable", "authoritative", "effortless"],
+    "narrativeStructureValues": ["problem-solution", "feature-demo", "before-after", "comparison", "story-driven"],
+    "hookTypeValues": ["problem-statement", "visual", "statistic", "question", "before-after", "bold-claim"],
+    "ctaStyleValues": ["trial", "demo", "learn-more", "signup", "contact-sales", "free-tier"],
+    "visualStyleValues": ["screen-capture", "animated-mockup", "motion-graphics", "mixed-media", "live-action-product"],
+    "scenePurposeValues": ["hook", "problem", "solution", "demo", "benefits", "social-proof", "cta", "brand-close"]
+  },
+  "structure": {
+    "recommendedSceneSequence": [
+      {
+        "purpose": "hook",
+        "minDurationPercent": 5,
+        "maxDurationPercent": 15,
+        "required": true,
+        "description": "Immediate attention grabber — visual hook or problem statement within first 1-2 seconds."
+      },
+      {
+        "purpose": "problem",
+        "minDurationPercent": 10,
+        "maxDurationPercent": 20,
+        "required": true,
+        "description": "Establish the pain point or workflow friction the viewer experiences. Relatable, specific."
+      },
+      {
+        "purpose": "solution",
+        "minDurationPercent": 15,
+        "maxDurationPercent": 25,
+        "required": true,
+        "description": "Introduce the product as the answer. Name it, show logo, promise the outcome."
+      },
+      {
+        "purpose": "demo",
+        "minDurationPercent": 20,
+        "maxDurationPercent": 35,
+        "required": true,
+        "description": "Core feature demonstration. Real or animated UI showing key workflow. One clear 'aha!' moment."
+      },
+      {
+        "purpose": "benefits",
+        "minDurationPercent": 10,
+        "maxDurationPercent": 20,
+        "required": false,
+        "description": "Translate features to outcomes. Time saved, revenue gained, errors reduced. Quantified where possible."
+      },
+      {
+        "purpose": "social-proof",
+        "minDurationPercent": 5,
+        "maxDurationPercent": 15,
+        "required": false,
+        "description": "Logos, testimonials, metrics, or trust signals. Only if verified evidence exists."
+      },
+      {
+        "purpose": "cta",
+        "minDurationPercent": 8,
+        "maxDurationPercent": 15,
+        "required": true,
+        "description": "Clear, single call-to-action. Trial, demo, or signup. URL or QR code visible."
+      },
+      {
+        "purpose": "brand-close",
+        "minDurationPercent": 3,
+        "maxDurationPercent": 8,
+        "required": true,
+        "description": "Logo, tagline, sonic branding. Clean resolution."
+      }
+    ],
+    "sceneTemplates": {
+      "hook": {
+        "purpose": "hook",
+        "typicalShots": [
+          {
+            "purpose": "opening-visual",
+            "durationPercent": 100,
+            "visualDescription": "Dynamic motion graphics or striking product UI frame. Text overlay with hook statement."
+          }
+        ],
+        "visualGuidance": "Lead with motion. Avoid static title cards. Hook text must be readable in 1 second.",
+        "audioGuidance": "Opening impact SFX or music downbeat. No voiceover yet — let visual lead.",
+        "captionGuidance": "Hook statement as kinetic text, synced to audio beat. High contrast."
+      },
+      "problem": {
+        "purpose": "problem",
+        "typicalShots": [
+          {
+            "purpose": "pain-point-illustration",
+            "durationPercent": 60,
+            "visualDescription": "Split screen or animation showing current workflow friction: tabs switching, copy-paste, errors, waiting."
+          },
+          {
+            "purpose": "relatable-moment",
+            "durationPercent": 40,
+            "visualDescription": "Person at laptop showing frustration, or abstract representation of wasted time."
+          }
+        ],
+        "visualGuidance": "Show, don't tell. Use familiar UI patterns (spreadsheets, email, browser tabs) so viewer self-identifies.",
+        "audioGuidance": "Tension-building music bed. Subtle SFX for error sounds, waiting spinners, notification overload.",
+        "captionGuidance": "Problem statement as caption. One short sentence. Lower third or centered."
+      },
+      "solution": {
+        "purpose": "solution",
+        "typicalShots": [
+          {
+            "purpose": "product-reveal",
+            "durationPercent": 50,
+            "visualDescription": "Product logo animation, then hero UI state — clean, solved view of the problem shown previously."
+          },
+          {
+            "purpose": "value-proposition",
+            "durationPercent": 50,
+            "visualDescription": "One-line value prop overlay on product UI. 'Automate X. Save Y hours.'"
+          }
+        ],
+        "visualGuidance": "Clean transition from problem chaos to product order. Colour shift from problem palette to brand palette.",
+        "audioGuidance": "Music resolves to confident bed. Riser into reveal, then steady foundation role.",
+        "captionGuidance": "Product name + one-line promise. Branded title card style."
+      },
+      "demo": {
+        "purpose": "demo",
+        "typicalShots": [
+          {
+            "purpose": "workflow-start",
+            "durationPercent": 20,
+            "visualDescription": "Cursor clicks 'Get Started' or equivalent. Screen capture or animated mockup."
+          },
+          {
+            "purpose": "key-action",
+            "durationPercent": 50,
+            "visualDescription": "The core 'magic moment' — one click produces result, automation runs, insight appears."
+          },
+          {
+            "purpose": "result-reveal",
+            "durationPercent": 30,
+            "visualDescription": "Finished output: report, dashboard, generated content, deployed resource. Zoom on key metric."
+          }
+        ],
+        "visualGuidance": "Realistic pace — don't rush. Show actual UI states. Use cursor highlighting for key clicks. Avoid fake typing animations.",
+        "audioGuidance": "Interface SFX on every click (primary role). Rhythmic accents on text reveals. Music steady foundation.",
+        "captionGuidance": "Step labels ('Connect', 'Configure', 'Deploy') as lower thirds. Sync to actions."
+      },
+      "benefits": {
+        "purpose": "benefits",
+        "typicalShots": [
+          {
+            "purpose": "metric-cards",
+            "durationPercent": 60,
+            "visualDescription": "Animated metric cards: '10h saved/week', '99.9% uptime', '3x faster deploy'. Counter animation."
+          },
+          {
+            "purpose": "outcome-visual",
+            "durationPercent": 40,
+            "visualDescription": "Person relaxed, team collaborating, chart trending up. Abstract or lifestyle."
+          }
+        ],
+        "visualGuidance": "Numbers drive this scene. Large, animated counters. Pair each metric with a tiny icon.",
+        "audioGuidance": "Rhythmic accents on counter milestones. Music lifts slightly.",
+        "captionGuidance": "Metric value + label. '10 hours saved per team per week' — specific, not 'saves time'."
+      },
+      "social-proof": {
+        "purpose": "social-proof",
+        "typicalShots": [
+          {
+            "purpose": "logo-wall",
+            "durationPercent": 40,
+            "visualDescription": "Recognisable customer logos in grid. Greyscale with brand colour hover."
+          },
+          {
+            "purpose": "testimonial-or-metric",
+            "durationPercent": 60,
+            "visualDescription": "Quote card with photo/name/role, or '4.9/5 on G2' badge with review count."
+          }
+        ],
+        "visualGuidance": "Only use verified assets. Logo wall requires permission. Testimonials need written approval.",
+        "audioGuidance": "Music continues. Soft hit on each logo/testimonial appear.",
+        "captionGuidance": "Quote text or metric. Attribution in smaller type."
+      },
+      "cta": {
+        "purpose": "cta",
+        "typicalShots": [
+          {
+            "purpose": "cta-primary",
+            "durationPercent": 70,
+            "visualDescription": "Large button-style graphic: 'Start Free Trial', 'Book Demo', 'Try Free'. URL + QR code."
+          },
+          {
+            "purpose": "cta-reinforcement",
+            "durationPercent": 30,
+            "visualDescription": "Secondary line: 'No credit card · 14-day trial · Cancel anytime' or equivalent."
+          }
+        ],
+        "visualGuidance": "High contrast button. Clear hierarchy. QR code for mobile viewers. URL readable at small sizes.",
+        "audioGuidance": "Closing resolution SFX. Music resolves on brand chord. Final hit on button appear.",
+        "captionGuidance": "CTA text as primary. Secondary details smaller. Both readable for full CTA duration."
+      },
+      "brand-close": {
+        "purpose": "brand-close",
+        "typicalShots": [
+          {
+            "purpose": "logo-animation",
+            "durationPercent": 60,
+            "visualDescription": "Logo animation with sonic branding. Tagline fade-in."
+          },
+          {
+            "purpose": "end-frame",
+            "durationPercent": 40,
+            "visualDescription": "Static end frame: logo, URL, social handles. Hold for platform requirements."
+          }
+        ],
+        "visualGuidance": "Clean, uncluttered. Logo centred. Minimum 2 seconds hold for platform compliance.",
+        "audioGuidance": "Sonic logo (if available) or final music chord with tail. Silence after tail.",
+        "captionGuidance": "Tagline only. No additional text."
+      }
+    },
+    "shotGuidance": {
+      "productUiTreatment": "animated-mockup",
+      "textOverlayStyle": "dynamic-kinetic",
+      "transitionStyle": "match-cut",
+      "brandingPlacement": "integrated"
+    }
+  }
+}

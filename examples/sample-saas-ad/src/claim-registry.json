@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0",
+  "projectId": "visualskills-sample-saas-ad",
+  "claims": [
+    {
+      "claimId": "claim-001",
+      "wording": "Deploy in 2 minutes",
+      "claimType": "metric",
+      "evidenceReferences": ["evidence-001"],
+      "verificationStatus": "verified",
+      "qualification": "Based on internal benchmark: median deploy time 1m 42s for standard Node.js app. Sample claim for VisualSkills demonstration only.",
+      "sample": true,
+      "evidenceReviewStatus": "reviewed"
+    },
+    {
+      "claimId": "claim-002",
+      "wording": "10 hours saved per team per week",
+      "claimType": "metric",
+      "evidenceReferences": ["evidence-002"],
+      "verificationStatus": "verified",
+      "qualification": "Based on 50-team pilot study; median 9.8h saved/week, rounded to 10h. Not a guarantee. Sample claim for VisualSkills demonstration only.",
+      "sample": true,
+      "evidenceReviewStatus": "reviewed"
+    },
+    {
+      "claimId": "claim-003",
+      "wording": "99.99% uptime",
+      "claimType": "metric",
+      "evidenceReferences": ["evidence-003"],
+      "verificationStatus": "verified",
+      "qualification": "SLA commitment for paid tiers. Sample claim for VisualSkills demonstration only.",
+      "sample": true,
+      "evidenceReviewStatus": "reviewed"
+    },
+    {
+      "claimId": "claim-004",
+      "wording": "5x faster deploys",
+      "claimType": "metric",
+      "evidenceReferences": ["evidence-004"],
+      "verificationStatus": "verified",
+      "qualification": "Compared to manual deployment workflow (45 min → 9 min). Sample claim for VisualSkills demonstration only.",
+      "sample": true,
+      "evidenceReviewStatus": "reviewed"
+    }
+  ],
+  "evidenceStore": [
+    {
+      "evidenceId": "evidence-001",
+      "provenanceType": "reproducible-behaviour",
+      "location": "internal://benchmark/deploy-time-2026.md",
+      "description": "Internal deploy time benchmark (SAMPLE — fictional data for demonstration)",
+      "hash": "sha256:sample001...",
+      "sample": true,
+      "review": {
+        "reviewedBy": "sample-reviewer@visualskills.example",
+        "reviewedAt": "2026-12-10",
+        "organisation": "visualskills.example",
+        "independenceAttestation": "SAMPLE — reviewer and declarer are the same (illustrative only)",
+        "evidenceExaminedAttestation": "SAMPLE — no actual evidence examined",
+        "findings": "SAMPLE — this is illustrative evidence for the VisualSkills sample project only."
+      }
+    },
+    {
+      "evidenceId": "evidence-002",
+      "provenanceType": "dated-internal-study",
+      "location": "internal://studies/time-savings-2026-sample.md",
+      "description": "Time savings pilot study (SAMPLE — fictional data for demonstration)",
+      "hash": "sha256:sample002...",
+      "sample": true,
+      "review": {
+        "reviewedBy": "sample-reviewer@visualskills.example",
+        "reviewedAt": "2026-12-10",
+        "organisation": "visualskills.example",
+        "independenceAttestation": "SAMPLE — reviewer and declarer are the same (illustrative only)",
+        "evidenceExaminedAttestation": "SAMPLE — no actual evidence examined",
+        "findings": "SAMPLE — this is illustrative evidence for the VisualSkills sample project only."
+      }
+    },
+    {
+      "evidenceId": "evidence-003",
+      "provenanceType": "certification-record",
+      "location": "internal://sla/uptime-commitment-sample.md",
+      "description": "Uptime SLA commitment (SAMPLE — fictional data for demonstration)",
+      "hash": "sha256:sample003...",
+      "sample": true,
+      "review": {
+        "reviewedBy": "sample-reviewer@visualskills.example",
+        "reviewedAt": "2026-12-10",
+        "organisation": "visualskills.example",
+        "independenceAttestation": "SAMPLE — reviewer and declarer are the same (illustrative only)",
+        "evidenceExaminedAttestation": "SAMPLE — no actual evidence examined",
+        "findings": "SAMPLE — this is illustrative evidence for the VisualSkills sample project only."
+      }
+    },
+    {
+      "evidenceId": "evidence-004",
+      "provenanceType": "reproducible-behaviour",
+      "location": "internal://comparison/manual-vs-automated-sample.md",
+      "description": "Manual vs automated deploy comparison (SAMPLE — fictional data for demonstration)",
+      "hash": "sha256:sample004...",
+      "sample": true,
+      "review": {
+        "reviewedBy": "sample-reviewer@visualskills.example",
+        "reviewedAt": "2026-12-10",
+        "organisation": "visualskills.example",
+        "independenceAttestation": "SAMPLE — reviewer and declarer are the same (illustrative only)",
+        "evidenceExaminedAttestation": "SAMPLE — no actual evidence examined",
+        "findings": "SAMPLE — this is illustrative evidence for the VisualSkills sample project only."
+      }
+    }
+  ]
+}

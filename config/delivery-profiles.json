@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "1.0",
+  "note": "Delivery profiles define configurable technical output requirements for video exports. Profile IDs are stable references used in visualskills.config.json and production briefs. Duration is determined exclusively by the production brief and is never constrained by a delivery profile. Loudness and true-peak targets are production defaults, not universal platform specifications. Preview profiles are for internal development and QA, not final delivery. LRA (Loudness Range) target is a production default; it is not a universal EBU R128 requirement. Verify the applicable broadcaster or platform specification separately.",
+  "profiles": [
+    {
+      "id": "social-vertical-1080p",
+      "name": "Social Vertical 1080p",
+      "deliveryClass": "final",
+      "description": "9:16 vertical video at 1080x1920. Suitable as a production default for short-form and long-form vertical content. Not a mandatory platform specification.",
+      "dimensions": {
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": "9:16",
+        "unit": "pixels"
+      },
+      "frameRate": {
+        "value": 30,
+        "unit": "fps"
+      },
+      "container": "mp4",
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audio": {
+        "integratedLoudnessTarget": {
+          "value": -14,
+          "unit": "LUFS",
+          "tolerance": {
+            "value": 1,
+            "unit": "LU"
+          }
+        },
+        "truePeakLimit": {
+          "value": -1,
+          "unit": "dBTP"
+        },
+        "loudnessRangeTarget": {
+          "value": 11,
+          "unit": "LU",
+          "reference": "EBU R128 production default"
+        },
+        "channels": 2,
+        "sampleRate": {
+          "value": 48000,
+          "unit": "Hz"
+        }
+      }
+    },
+    {
+      "id": "social-landscape-1080p",
+      "name": "Social Landscape 1080p",
+      "deliveryClass": "final",
+      "description": "16:9 landscape video at 1920x1080. Suitable as a production default for landscape content including online video and wide-format placements. Not a mandatory platform specification.",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": "16:9",
+        "unit": "pixels"
+      },
+      "frameRate": {
+        "value": 30,
+        "unit": "fps"
+      },
+      "container": "mp4",
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audio": {
+        "integratedLoudnessTarget": {
+          "value": -14,
+          "unit": "LUFS",
+          "tolerance": {
+            "value": 1,
+            "unit": "LU"
+          }
+        },
+        "truePeakLimit": {
+          "value": -1,
+          "unit": "dBTP"
+        },
+        "loudnessRangeTarget": {
+          "value": 11,
+          "unit": "LU",
+          "reference": "EBU R128 production default"
+        },
+        "channels": 2,
+        "sampleRate": {
+          "value": 48000,
+          "unit": "Hz"
+        }
+      }
+    },
+    {
+      "id": "broadcast-landscape-1080p",
+      "name": "Broadcast Landscape 1080p",
+      "deliveryClass": "final",
+      "description": "16:9 landscape video at 1920x1080. Uses an EBU R128-oriented integrated loudness production target of -23 LUFS. This target is not a guarantee of compliance with any broadcaster's technical delivery specification. Verify the applicable broadcaster requirements separately before delivery.",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": "16:9",
+        "unit": "pixels"
+      },
+      "frameRate": {
+        "value": 25,
+        "unit": "fps"
+      },
+      "container": "mp4",
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audio": {
+        "integratedLoudnessTarget": {
+          "value": -23,
+          "unit": "LUFS",
+          "tolerance": {
+            "value": 1,
+            "unit": "LU"
+          },
+          "reference": "EBU R128"
+        },
+        "truePeakLimit": {
+          "value": -1,
+          "unit": "dBTP"
+        },
+        "loudnessRangeTarget": {
+          "value": 11,
+          "unit": "LU",
+          "reference": "EBU R128 production default"
+        },
+        "channels": 2,
+        "sampleRate": {
+          "value": 48000,
+          "unit": "Hz"
+        }
+      }
+    },
+    {
+      "id": "preview-vertical-720p",
+      "name": "Preview Vertical 720p",
+      "deliveryClass": "preview",
+      "description": "9:16 vertical video at 720x1280. Intended for lightweight internal preview renders and development-stage QA. Not approved for final delivery.",
+      "dimensions": {
+        "width": 720,
+        "height": 1280,
+        "aspectRatio": "9:16",
+        "unit": "pixels"
+      },
+      "frameRate": {
+        "value": 30,
+        "unit": "fps"
+      },
+      "container": "mp4",
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audio": {
+        "integratedLoudnessTarget": {
+          "value": -14,
+          "unit": "LUFS",
+          "tolerance": {
+            "value": 2,
+            "unit": "LU"
+          }
+        },
+        "truePeakLimit": {
+          "value": -1,
+          "unit": "dBTP"
+        },
+        "loudnessRangeTarget": {
+          "value": 11,
+          "unit": "LU",
+          "reference": "EBU R128 production default"
+        },
+        "channels": 2,
+        "sampleRate": {
+          "value": 48000,
+          "unit": "Hz"
+        }
+      }
+    },
+    {
+      "id": "preview-landscape-720p",
+      "name": "Preview Landscape 720p",
+      "deliveryClass": "preview",
+      "description": "16:9 landscape video at 1280x720. Intended for lightweight internal preview renders and development-stage QA. Not approved for final delivery.",
+      "dimensions": {
+        "width": 1280,
+        "height": 720,
+        "aspectRatio": "16:9",
+        "unit": "pixels"
+      },
+      "frameRate": {
+        "value": 30,
+        "unit": "fps"
+      },
+      "container": "mp4",
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audio": {
+        "integratedLoudnessTarget": {
+          "value": -14,
+          "unit": "LUFS",
+          "tolerance": {
+            "value": 2,
+            "unit": "LU"
+          }
+        },
+        "truePeakLimit": {
+          "value": -1,
+          "unit": "dBTP"
+        },
+        "loudnessRangeTarget": {
+          "value": 11,
+          "unit": "LU",
+          "reference": "EBU R128 production default"
+        },
+        "channels": 2,
+        "sampleRate": {
+          "value": 48000,
+          "unit": "Hz"
+        }
+      }
+    }
+  ]
+}

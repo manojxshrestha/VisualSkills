@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "projectId": "visualskills-sample-saas-ad",
+  "videoType": "saas-commercial",
+  "industry": "software-saas",
+  "durationSeconds": 30,
+  "aspectRatios": ["16:9", "9:16"],
+  "deliveryProfiles": ["social-landscape-1080p", "social-vertical-1080p"],
+  "audioAssets": [
+    { "assetId": "vsa-music-bed", "role": "music-bed", "sourceId": "sample", "relativePath": "music-bed.wav" },
+    { "assetId": "vsa-terminal-error", "role": "sfx", "sourceId": "sample", "relativePath": "terminal-error.wav" },
+    { "assetId": "vsa-click", "role": "sfx", "sourceId": "sample", "relativePath": "click.wav" },
+    { "assetId": "vsa-hit", "role": "sfx", "sourceId": "sample", "relativePath": "hit.wav" },
+    { "assetId": "vsa-transition", "role": "sfx", "sourceId": "sample", "relativePath": "transition.wav" },
+    { "assetId": "vsa-keystroke", "role": "sfx", "sourceId": "sample", "relativePath": "keystroke.wav" },
+    { "assetId": "vsa-success", "role": "sfx", "sourceId": "sample", "relativePath": "success.wav" },
+    { "assetId": "vsa-counter", "role": "sfx", "sourceId": "sample", "relativePath": "counter.wav" },
+    { "assetId": "vsa-closing", "role": "sfx", "sourceId": "sample", "relativePath": "closing.wav" }
+  ],
+  "visualAssets": [
+    { "assetId": "vis-terminal", "role": "background", "sourceId": "generated", "relativePath": "terminal.png" },
+    { "assetId": "vis-dashboard", "role": "background", "sourceId": "generated", "relativePath": "dashboard.png" },
+    { "assetId": "vis-logo", "role": "logo", "sourceId": "original", "relativePath": "logo.svg" },
+    { "assetId": "vis-code-editor", "role": "background", "sourceId": "generated", "relativePath": "code-editor.png" },
+    { "assetId": "vis-architecture", "role": "background", "sourceId": "generated", "relativePath": "architecture.svg" }
+  ],
+  "claimReferences": [
+    { "claimId": "claim-001" },
+    { "claimId": "claim-002" },
+    { "claimId": "claim-003" },
+    { "claimId": "claim-004" }
+  ],
+  "requiredPermittedUses": ["commercial-advertising", "paid-social-advertising"]
+}

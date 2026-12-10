@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "projectId": "example-project",
+  "seed": "example-project-seed-1",
+  "visualskillsDir": "./VisualSkills",
+  "catalogDir": "./vs/catalog",
+  "publicAssetsDir": "./public/vs-assets",
+  "deliveryProfile": null,
+  "audioSources": [
+    {
+      "id": "bundled-sample",
+      "path": "./VisualSkills/examples/sample-audio"
+    },
+    {
+      "id": "external-library",
+      "pathEnv": "VS_AUDIO_HOME"
+    }
+  ]
+}

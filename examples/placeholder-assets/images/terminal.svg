@@ -1,0 +1,16 @@
+<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#1e1e1e"/>
+  <text x="50" y="50" font-family="monospace" font-size="16" fill="#cccccc">user@deploy:~$ deploy push</text>
+  <text x="50" y="90" font-family="monospace" font-size="16" fill="#4ec9b0">▶ Preparing deployment...</text>
+  <text x="50" y="130" font-family="monospace" font-size="16" fill="#4ec9b0">▶ Building Docker image...</text>
+  <text x="50" y="170" font-family="monospace" font-size="16" fill="#4ec9b0">▶ Pushing to registry...</text>
+  <text x="50" y="210" font-family="monospace" font-size="16" fill="#4ec9b0">▶ Deploying to cluster...</text>
+  <text x="50" y="250" font-family="monospace" font-size="16" fill="#4ec9b0">▶ Running health checks...</text>
+  <text x="50" y="290" font-family="monospace" font-size="16" fill="#ce9178">✓ Build successful (1m 42s)</text>
+  <text x="50" y="330" font-family="monospace" font-size="16" fill="#ce9178">✓ Deployed to https://app.example.com</text>
+  <text x="50" y="370" font-family="monospace" font-size="16" fill="#ce9178">✓ Health checks passing</text>
+  <text x="50" y="410" font-family="monospace" font-size="16" fill="#ce9178">✓ Auto-scaled: 3 → 12 instances</text>
+  <text x="50" y="470" font-family="monospace" font-size="16" fill="#9cdcfe">$ curl -s https://app.example.com/health</text>
+  <text x="50" y="510" font-family="monospace" font-size="16" fill="#dcdcaa">{"status":"ok","version":"2.4.1","uptime":"99.99%"}</text>
+  <text x="50" y="570" font-family="monospace" font-size="16" fill="#6a9955"># Deploy complete in 1m 42s • Zero failures</text>
+</svg>

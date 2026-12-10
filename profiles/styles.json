@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.0",
+  "note": "Creative style definitions reusable across industry and video-type profiles. Style IDs are stable references. Each style defines a coherent creative direction without implying specific assets, licences, or technical implementation.",
+  "styles": [
+    {
+      "id": "clean-minimal",
+      "name": "Clean Minimal",
+      "description": "Reduced visual and sonic complexity. Ample negative space, restrained colour, deliberate motion. Focus on clarity and product.",
+      "visualAttributes": {
+        "colourPalette": "neutral-with-one-accent",
+        "typography": "sans-serif-geometric",
+        "layout": "grid-aligned-generous-whitespace",
+        "motion": "eased-purposeful",
+        "depth": "flat-or-subtle-layering"
+      },
+      "audioAttributes": {
+        "preferredPalettes": ["minimal-elegant", "premium-luxury", "calm-wellness"],
+        "musicRole": "sparse-or-none",
+        "sfxDensity": "sparse",
+        "silenceUse": "structural"
+      },
+      "suitableFor": ["luxury", "premium-tech", "design-tools", "architecture", "wellness"],
+      "avoidFor": ["high-energy-promo", "gaming", "sale-events", "children-content"]
+    },
+    {
+      "id": "modern-technology",
+      "name": "Modern Technology",
+      "description": "Crisp, precise, forward-looking. Interface-driven visuals, electronic textures, rhythmic editing tied to UI interaction.",
+      "visualAttributes": {
+        "colourPalette": "cool-blues-with-vibrant-accent",
+        "typography": "monospace-or-technical-sans",
+        "layout": "interface-aligned",
+        "motion": "snappy-beat-synced",
+        "depth": "layered-ui-elements"
+      },
+      "audioAttributes": {
+        "preferredPalettes": ["modern-technology", "corporate-trustworthy"],
+        "musicRole": "foundation",
+        "sfxDensity": "moderate",
+        "silenceUse": "occasional"
+      },
+      "suitableFor": ["saas", "developer-tools", "fintech", "mobile-apps", "ai-products"],
+      "avoidFor": ["heritage-brands", "artisanal", "emotional-storytelling", "wellness"]
+    },
+    {
+      "id": "corporate-professional",
+      "name": "Corporate Professional",
+      "description": "Steady, credible, reassuring. Supports trust-building without drawing attention to production craft.",
+      "visualAttributes": {
+        "colourPalette": "corporate-blues-greys",
+        "typography": "classic-sans-serif",
+        "layout": "structured-hierarchical",
+        "motion": "smooth-measured",
+        "depth": "subtle-shadows-cards"
+      },
+      "audioAttributes": {
+        "preferredPalettes": ["corporate-trustworthy", "documentary-authentic"],
+        "musicRole": "background-bed",
+        "sfxDensity": "sparse",
+        "silenceUse": "occasional"
+      },
+      "suitableFor": ["b2b-services", "financial-services", "professional-services", "recruitment", "enterprise-software"],
+      "avoidFor": ["consumer-hype", "youth-brands", "gaming", "avant-garde"]
+    },
+    {
+      "id": "energetic-bold",
+      "name": "Energetic Bold",
+      "description": "High-impact, attention-grabbing, rhythm-driven. Fast cuts, punchy sound, bright colours. Built for scroll-stopping social.",
+      "visualAttributes": {
+        "colourPalette": "high-contrast-saturated",
+        "typography": "bold-display-variable",
+        "layout": "dynamic-asymmetric",
+        "motion": "fast-beat-locked",
+        "depth": "overlapping-collage"
+      },
+      "audioAttributes": {
+        "preferredPalettes": ["energetic-high-impact", "playful-upbeat"],
+        "musicRole": "foundation",
+        "sfxDensity": "dense",
+        "silenceUse": "structural"
+      },
+      "suitableFor": ["social-ads", "product-launches", "sports-fitness", "events", "gaming"],
+      "avoidFor": ["luxury", "wellness", "sensitive-topics", "financial-services"]
+    },
+    {
+      "id": "cinematic-story",
+      "name": "Cinematic Story",
+      "description": "Trailer-inspired, emotional, large-scale. Wide aspect, dramatic lighting, orchestral sound. Dynamics and contrast create narrative arc.",
+      "visualAttributes": {
+        "colourPalette": "cinematic-graded-wide-gamut",
+        "typography": "serif-or-cinematic-sans",
+        "layout": "widescreen-compositional",
+        "motion": "variable-dramatic-pacing",
+        "depth": "atmospheric-layered"
+      },
+      "audioAttributes": {
+        "preferredPalettes": ["cinematic-dramatic", "suspense-tension"],
+        "musicRole": "featured",
+        "sfxDensity": "moderate",
+        "silenceUse": "structural"
+      },
+      "suitableFor": ["brand-films", "major-launches", "automotive", "travel", "inspirational"],
+      "avoidFor": ["quick-tutorials", "social-shorts", "technical-demos", "price-led-promos"]
+    },
+    {
+      "id": "documentary-authentic",
+      "name": "Documentary Authentic",
+      "description": "Natural, honest, footage-led. Real people, real environments, restrained sound design. Credibility through restraint.",
+      "visualAttributes": {
+        "colourPalette": "natural-film-emulation",
+        "typography": "readable-humanist-sans",
+        "layout": "footage-dictated",
+        "motion": "organic-handheld-allowed",
+        "depth": "environmental-natural"
+      },
+      "audioAttributes": {
+        "preferredPalettes": ["documentary-authentic", "calm-wellness"],
+        "musicRole": "background-bed",
+        "sfxDensity": "sparse",
+        "silenceUse": "frequent"
+      },
+      "suitableFor": ["customer-stories", "brand-origin", "nonprofit", "craft-manufacturing", "behind-scenes"],
+      "avoidFor": ["high-concept-motion-graphics", "abstract-tech", "fantasy", "high-energy"]
+    },
+    {
+      "id": "playful-approachable",
+      "name": "Playful Approachable",
+      "description": "Bright, friendly, characterful. Light accents, warm colours, personality without childishness. Human connection first.",
+      "visualAttributes": {
+        "colourPalette": "warm-bright-secondaries",
+        "typography": "rounded-friendly-sans",
+        "layout": "open-breathing",
+        "motion": "bouncy-character-driven",
+        "depth": "soft-shadows-playful"
+      },
+      "audioAttributes": {
+        "preferredPalettes": ["playful-upbeat", "modern-technology"],
+        "musicRole": "foundation",
+        "sfxDensity": "moderate",
+        "silenceUse": "occasional"
+      },
+      "suitableFor": ["consumer-apps", "food-drink", "family-products", "lifestyle", "education"],
+      "avoidFor": ["serious-b2b", "financial-risk", "medical", "luxury-positioning"]
+    }
+  ]
+}

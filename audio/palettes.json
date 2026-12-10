@@ -1,0 +1,443 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "Reusable audio palettes for commercial video production. A palette is descriptive selection guidance that shapes search, pacing and mix decisions. It never selects, approves or licenses an asset. Every actual music or SFX file must be resolved through the VisualSkills audio catalogues and must independently pass config/audio-policy.json.",
+  "usageRules": [
+    "Palettes describe creative direction only. They contain no filenames, paths, URLs, asset ids, licence names or rights information.",
+    "Palette ids, mood tags and descriptive search terms are not catalogue category identifiers and must not be treated as taxonomy keys.",
+    "A palette never sets, overrides or implies classification, selectionStatus, rightsStatus, permittedUses, source provenance or production-context eligibility.",
+    "An asset matching a palette's descriptive terms is still ineligible unless it passes every eligibility gate in config/audio-policy.json for the intended use.",
+    "Palettes do not require music or SFX in every scene. The production may choose silence, music only, SFX only or sparse sound wherever that serves the storyboard.",
+    "Every foreground SFX must still be tied to a specific on-screen event in the sound plan. A role marked primary means the role suits the palette, not that it must be used.",
+    "Palettes are independent of video duration. Energy curves and structure guidance scale to the requested duration and never imply a default length.",
+    "tempoRangeBpm is approximate search guidance. Tracks with null, low-confidence or out-of-range BPM are not excluded by the palette alone, and BPM values are never treated as precise production instructions.",
+    "When no eligible asset fits a palette, report the gap. Never relax rights requirements to complete a palette.",
+    "Loudness and true-peak targets come only from the selected delivery profile in config/delivery-profiles.json. mixGuidance describes relative balance only."
+  ],
+  "vocabularies": {
+    "energyLevelValues": ["low", "low-medium", "medium", "medium-high", "high"],
+    "cutRhythmValues": ["slow", "moderate", "fast", "variable"],
+    "sfxDensityValues": ["none", "sparse", "moderate", "dense"],
+    "silenceUseValues": ["rare", "occasional", "frequent", "structural"],
+    "tempoFeelValues": ["slow", "moderate", "fast", "variable"],
+    "musicRoleValues": ["foundation", "background-bed", "featured", "sparse-or-none"],
+    "roleUsageValues": ["primary", "supporting", "optional", "avoid"],
+    "soundRoles": {
+      "opening-impact": "A single sound that marks the first visual beat or hook and establishes attention.",
+      "transition": "A sound that carries a scene change, wipe, cut or camera move.",
+      "rhythmic-accent": "Short sounds placed on musical beats or visual rhythm points such as text pops or counters.",
+      "interface": "Clicks, taps, toggles, notifications and other UI feedback tied to on-screen product interaction.",
+      "riser": "A building sound that increases tension or anticipation before a reveal or drop.",
+      "hit": "A punctuating impact that lands a reveal, claim, logo or key frame.",
+      "ambience": "A continuous environmental or textural bed that establishes place or mood beneath the foreground.",
+      "closing-resolution": "The sound treatment of the final beat and CTA, including music endings, final hits, tails or deliberate silence."
+    },
+    "musicRoles": {
+      "foundation": "Music drives the edit rhythm and is present for most of the runtime.",
+      "background-bed": "Music supports mood at a low, steady presence beneath visuals and captions.",
+      "featured": "Music is a lead creative element with deliberate moments in the foreground.",
+      "sparse-or-none": "Music is minimal, intermittent or absent; ambience, SFX or silence carry the piece."
+    }
+  },
+  "palettes": [
+    {
+      "id": "premium-luxury",
+      "name": "Premium / Luxury",
+      "description": "Restrained, polished and confident sound that signals craft and exclusivity. Space and quality matter more than quantity.",
+      "moodTags": ["refined", "confident", "exclusive", "sophisticated", "warm"],
+      "energyLevel": "low-medium",
+      "energyCurve": "Gentle, controlled build toward a single elegant reveal, then a calm, assured resolution.",
+      "pacing": {
+        "cutRhythm": "slow",
+        "sfxDensity": "sparse",
+        "silenceUse": "frequent",
+        "guidance": "Let shots breathe. Use silence or near-silence before the hero reveal. Prefer one well-placed sound over several decorative ones."
+      },
+      "music": {
+        "role": "background-bed",
+        "tempoFeel": "slow",
+        "tempoRangeBpm": { "min": 60, "max": 95 },
+        "instrumentation": ["piano", "strings", "soft synth pads", "muted bass", "subtle percussion"],
+        "texture": ["spacious", "warm", "clean", "minimal layering"],
+        "structureGuidance": "Sparse opening, a single swell or lift at the reveal and a clean ending that resolves on or just after the CTA.",
+        "avoid": ["busy drums", "aggressive drops", "novelty sounds", "overly bright pop production"]
+      },
+      "sfx": {
+        "character": ["soft", "tactile", "high-fidelity", "material-specific"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "optional", "guidance": "A soft, low tone or tactile detail rather than a loud hit." },
+          "transition": { "usage": "supporting", "guidance": "Soft, airy whooshes or fabric and material movement at low level." },
+          "rhythmic-accent": { "usage": "avoid", "guidance": "Beat-locked accents feel commercial and busy in this palette." },
+          "interface": { "usage": "optional", "guidance": "Only for genuine product interaction, kept quiet and refined." },
+          "riser": { "usage": "optional", "guidance": "Subtle, slow tonal swell before the reveal; avoid dramatic trailer risers." },
+          "hit": { "usage": "supporting", "guidance": "One gentle, resonant accent on the hero or logo reveal." },
+          "ambience": { "usage": "supporting", "guidance": "Quiet room tone or atmospheric texture to add depth." },
+          "closing-resolution": { "usage": "primary", "guidance": "Clean musical resolve or a soft tail into silence on the CTA." }
+        },
+        "avoid": ["cartoon effects", "meme sounds", "glitches", "harsh metallic impacts", "dense cue stacking"]
+      },
+      "mixGuidance": "Music low and steady. Leave headroom around foreground details so each sound reads clearly.",
+      "suitableContexts": ["luxury goods", "premium product launches", "fashion and beauty", "hospitality", "high-end property"],
+      "unsuitableContexts": ["discount and sale messaging", "comedic content", "high-energy gaming promotion"]
+    },
+    {
+      "id": "modern-technology",
+      "name": "Modern Technology",
+      "description": "Clean, precise and forward-looking sound for software, apps and digital products. Interface feedback and crisp electronic textures carry the product story.",
+      "moodTags": ["precise", "innovative", "clean", "optimistic", "digital"],
+      "energyLevel": "medium",
+      "energyCurve": "Clear hook, steady momentum through the product demonstration and a confident lift into the CTA.",
+      "pacing": {
+        "cutRhythm": "moderate",
+        "sfxDensity": "moderate",
+        "silenceUse": "occasional",
+        "guidance": "Tie interface sounds to visible UI actions. Use a brief silence or drop before the key feature reveal."
+      },
+      "music": {
+        "role": "foundation",
+        "tempoFeel": "moderate",
+        "tempoRangeBpm": { "min": 95, "max": 125 },
+        "instrumentation": ["electronic drums", "synth plucks", "pads", "clean bass", "light arpeggios"],
+        "texture": ["crisp", "polished", "modern", "uncluttered"],
+        "structureGuidance": "Steady groove under the demonstration, a lift at the main benefit and an ending aligned with the CTA.",
+        "avoid": ["heavy distortion", "dated corporate stock clichés", "overly aggressive EDM drops"]
+      },
+      "sfx": {
+        "character": ["clean", "digital", "short", "precise"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "supporting", "guidance": "Crisp digital hit or tonal ping on the hook frame." },
+          "transition": { "usage": "primary", "guidance": "Short digital swipes or clean whooshes matched to UI motion." },
+          "rhythmic-accent": { "usage": "supporting", "guidance": "Subtle ticks or pops for text and stat animations on beat." },
+          "interface": { "usage": "primary", "guidance": "Clicks, taps, toggles and notifications tied to real on-screen product actions." },
+          "riser": { "usage": "optional", "guidance": "Short electronic riser before the main feature or CTA." },
+          "hit": { "usage": "supporting", "guidance": "Clean, tight impact on the key reveal or logo." },
+          "ambience": { "usage": "avoid", "guidance": "Environmental ambience usually distracts from UI clarity." },
+          "closing-resolution": { "usage": "primary", "guidance": "Musical ending or a clean tonal accent landing on the CTA." }
+        },
+        "avoid": ["cartoon effects", "horror textures", "heavy glitch overuse", "UI sounds without a visible action"]
+      },
+      "mixGuidance": "Music steady beneath interface sounds. UI feedback should be audible but never louder than the beat it sits on.",
+      "suitableContexts": ["SaaS products", "mobile apps", "developer tools", "fintech interfaces", "product demos"],
+      "unsuitableContexts": ["heritage or craft storytelling", "wellness and relaxation content"]
+    },
+    {
+      "id": "corporate-trustworthy",
+      "name": "Corporate / Trustworthy",
+      "description": "Steady, reassuring and professional sound that supports credibility without drawing attention to itself.",
+      "moodTags": ["reliable", "professional", "reassuring", "positive", "measured"],
+      "energyLevel": "medium",
+      "energyCurve": "Even and assured, with a modest lift at the main benefit and a stable resolution.",
+      "pacing": {
+        "cutRhythm": "moderate",
+        "sfxDensity": "sparse",
+        "silenceUse": "occasional",
+        "guidance": "Keep the sound unobtrusive so captions and claims remain the focus. Use few, purposeful accents."
+      },
+      "music": {
+        "role": "background-bed",
+        "tempoFeel": "moderate",
+        "tempoRangeBpm": { "min": 90, "max": 120 },
+        "instrumentation": ["piano", "acoustic guitar", "light strings", "soft drums", "pads"],
+        "texture": ["warm", "clear", "balanced", "uplifting"],
+        "structureGuidance": "Consistent bed with a gentle build toward the benefit or proof section and a clear, unforced ending.",
+        "avoid": ["dramatic trailer elements", "aggressive drops", "novelty instruments"]
+      },
+      "sfx": {
+        "character": ["subtle", "clean", "unobtrusive"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "optional", "guidance": "A soft tonal accent at most." },
+          "transition": { "usage": "supporting", "guidance": "Gentle whooshes on major section changes only." },
+          "rhythmic-accent": { "usage": "optional", "guidance": "Light accents on data or stat animations." },
+          "interface": { "usage": "optional", "guidance": "Only when product UI is shown and interacted with." },
+          "riser": { "usage": "avoid", "guidance": "Risers add drama that undermines a measured tone." },
+          "hit": { "usage": "optional", "guidance": "A soft accent on the logo, not a cinematic impact." },
+          "ambience": { "usage": "optional", "guidance": "Quiet office or environment tone when live footage is used." },
+          "closing-resolution": { "usage": "primary", "guidance": "Clean, confident musical resolve under the CTA." }
+        },
+        "avoid": ["meme sounds", "horror textures", "heavy impacts", "comedic effects"]
+      },
+      "mixGuidance": "Music low enough to keep reading comfortable. SFX minimal and soft.",
+      "suitableContexts": ["B2B services", "financial services", "professional services", "recruitment", "company overviews"],
+      "unsuitableContexts": ["youth-focused hype campaigns", "comedic content", "suspense-led launches"]
+    },
+    {
+      "id": "energetic-high-impact",
+      "name": "Energetic / High-Impact",
+      "description": "Fast, punchy and attention-grabbing sound for scroll-stopping social ads and launches. Rhythm drives the edit.",
+      "moodTags": ["bold", "exciting", "dynamic", "punchy", "urgent"],
+      "energyLevel": "high",
+      "energyCurve": "Immediate hook, sustained high energy with one deliberate drop or pause, then a strong final hit into the CTA.",
+      "pacing": {
+        "cutRhythm": "fast",
+        "sfxDensity": "dense",
+        "silenceUse": "structural",
+        "guidance": "Cut on beats. Use a short, deliberate silence or drop before the biggest moment so it lands. Dense does not mean every frame needs a sound."
+      },
+      "music": {
+        "role": "foundation",
+        "tempoFeel": "fast",
+        "tempoRangeBpm": { "min": 120, "max": 160 },
+        "instrumentation": ["punchy drums", "electronic bass", "synth leads", "claps", "vocal chops without lyrics"],
+        "texture": ["bold", "driving", "bright", "rhythmic"],
+        "structureGuidance": "Strong start within the first beat, a build into a drop at the main reveal and a hard ending on the CTA.",
+        "avoid": ["slow ambient intros", "long fades", "lyrics competing with captions"]
+      },
+      "sfx": {
+        "character": ["punchy", "fast", "rhythmic", "bold"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "primary", "guidance": "Strong hit or whoosh-hit combination on the first frame of the hook." },
+          "transition": { "usage": "primary", "guidance": "Fast whips and whooshes matched to quick cuts and moves." },
+          "rhythmic-accent": { "usage": "primary", "guidance": "Beat-locked pops, snaps and hits for text and graphic animations." },
+          "interface": { "usage": "optional", "guidance": "Only when product interaction is on screen." },
+          "riser": { "usage": "primary", "guidance": "Short risers into drops and reveals." },
+          "hit": { "usage": "primary", "guidance": "Impacts and sub-drops on key reveals and the logo." },
+          "ambience": { "usage": "avoid", "guidance": "Ambience muddies a fast, rhythmic mix." },
+          "closing-resolution": { "usage": "primary", "guidance": "Final hit or hard musical stop landing on the CTA." }
+        },
+        "avoid": ["recognisable third-party franchise sounds", "meme audio", "cues without a visual motive", "stacked impacts that clip"]
+      },
+      "mixGuidance": "Music and impacts share the foreground. Keep impacts tight and leave true-peak headroom as defined by the delivery profile.",
+      "suitableContexts": ["social ads", "product launches", "sports and fitness", "events", "gaming-adjacent promotion"],
+      "unsuitableContexts": ["wellness content", "sensitive or serious subjects", "luxury positioning"]
+    },
+    {
+      "id": "cinematic-dramatic",
+      "name": "Cinematic / Dramatic",
+      "description": "Large, emotional and trailer-inspired sound for brand stories and big reveals. Dynamics and contrast create scale.",
+      "moodTags": ["epic", "emotional", "grand", "powerful", "inspiring"],
+      "energyLevel": "medium-high",
+      "energyCurve": "Quiet, tense opening, a long build through risers and swells, a powerful climax at the reveal and a resonant resolution.",
+      "pacing": {
+        "cutRhythm": "variable",
+        "sfxDensity": "moderate",
+        "silenceUse": "structural",
+        "guidance": "Use contrast. A beat of silence before the climax makes the hit land. Keep cues motivated by camera moves and reveals."
+      },
+      "music": {
+        "role": "featured",
+        "tempoFeel": "variable",
+        "tempoRangeBpm": { "min": 70, "max": 130 },
+        "instrumentation": ["orchestral strings", "brass", "cinematic percussion", "choir pads without lyrics", "piano"],
+        "texture": ["wide", "layered", "dynamic", "resonant"],
+        "structureGuidance": "Clear acts: intro, build, climax and resolution. In long-form work, plan edits or track changes at act transitions.",
+        "avoid": ["flat loop-based beds", "comedic instrumentation", "constant maximum intensity"]
+      },
+      "sfx": {
+        "character": ["deep", "big", "resonant", "cinematic"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "supporting", "guidance": "Low boom or deep hit on the opening title or first image." },
+          "transition": { "usage": "supporting", "guidance": "Deep or long whooshes on major camera moves and act changes." },
+          "rhythmic-accent": { "usage": "optional", "guidance": "Percussive accents only when they follow the score." },
+          "interface": { "usage": "avoid", "guidance": "UI sounds break the cinematic register unless the product is the story." },
+          "riser": { "usage": "primary", "guidance": "Long tension builds and reverse swells into the climax." },
+          "hit": { "usage": "primary", "guidance": "Braams, trailer hits and sub-drops on the reveal and logo." },
+          "ambience": { "usage": "supporting", "guidance": "Atmospheric textures under quiet opening and transitional passages." },
+          "closing-resolution": { "usage": "primary", "guidance": "Final hit with a long tail or a swelling musical resolve into the CTA." }
+        },
+        "avoid": ["cartoon effects", "meme sounds", "cheap-sounding impacts", "hits on every cut"]
+      },
+      "mixGuidance": "Wide dynamic range within the delivery profile limits. Let the climax be the loudest moment and keep quiet passages genuinely quiet.",
+      "suitableContexts": ["brand films", "major launches", "automotive", "travel", "event trailers", "inspirational stories"],
+      "unsuitableContexts": ["quick tutorials", "playful social content", "minimal product explainers"]
+    },
+    {
+      "id": "minimal-elegant",
+      "name": "Minimal / Elegant",
+      "description": "Sparse, considered sound where silence is part of the design. Each sound is deliberate and the visuals lead.",
+      "moodTags": ["minimal", "clean", "calm", "considered", "modern"],
+      "energyLevel": "low",
+      "energyCurve": "Flat and controlled, with one subtle peak at the key moment.",
+      "pacing": {
+        "cutRhythm": "slow",
+        "sfxDensity": "sparse",
+        "silenceUse": "structural",
+        "guidance": "Silence is a primary tool. Use only sounds that a viewer would miss if removed."
+      },
+      "music": {
+        "role": "sparse-or-none",
+        "tempoFeel": "slow",
+        "tempoRangeBpm": { "min": 60, "max": 100 },
+        "instrumentation": ["solo piano", "soft pads", "minimal electronic tones", "single plucked notes"],
+        "texture": ["sparse", "airy", "clean", "unlayered"],
+        "structureGuidance": "Music may enter late, sit very low or be absent. If present, it ends cleanly with the final frame or CTA.",
+        "avoid": ["dense arrangements", "drum-driven grooves", "big drops"]
+      },
+      "sfx": {
+        "character": ["delicate", "precise", "quiet", "tactile"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "optional", "guidance": "A single soft tone or tactile detail, or silence." },
+          "transition": { "usage": "optional", "guidance": "Very soft air movement on significant transitions only." },
+          "rhythmic-accent": { "usage": "avoid", "guidance": "Rhythmic accents contradict the minimal design." },
+          "interface": { "usage": "supporting", "guidance": "Quiet, precise UI clicks when product interaction is shown." },
+          "riser": { "usage": "avoid", "guidance": "Builds add drama that the palette avoids." },
+          "hit": { "usage": "optional", "guidance": "One soft accent on the product or logo, if any." },
+          "ambience": { "usage": "optional", "guidance": "Faint room tone to prevent dead air where silence feels unintended." },
+          "closing-resolution": { "usage": "primary", "guidance": "A single soft tone, clean musical end or deliberate silence on the CTA." }
+        },
+        "avoid": ["dense cue stacking", "glitches", "big impacts", "comedic effects"]
+      },
+      "mixGuidance": "Very low music if any. Foreground details are quiet but clear. Silence must sound intentional, not like a missing track.",
+      "suitableContexts": ["design-led products", "architecture", "premium minimal brands", "editorial product stories"],
+      "unsuitableContexts": ["hype launches", "comedic content", "sale promotions"]
+    },
+    {
+      "id": "playful-upbeat",
+      "name": "Playful / Upbeat",
+      "description": "Bright, friendly and fun sound for approachable brands and consumer apps. Light accents add personality without becoming childish.",
+      "moodTags": ["fun", "friendly", "bright", "cheerful", "lighthearted"],
+      "energyLevel": "medium-high",
+      "energyCurve": "Bright start, bouncy momentum, small comic or delightful moments and a happy, clear ending.",
+      "pacing": {
+        "cutRhythm": "fast",
+        "sfxDensity": "moderate",
+        "silenceUse": "occasional",
+        "guidance": "Use accents for character moments and animations. A short pause before a punchline or reveal adds timing."
+      },
+      "music": {
+        "role": "foundation",
+        "tempoFeel": "fast",
+        "tempoRangeBpm": { "min": 105, "max": 135 },
+        "instrumentation": ["ukulele", "whistles", "claps", "bright synths", "funk guitar", "light percussion"],
+        "texture": ["bouncy", "bright", "warm", "playful"],
+        "structureGuidance": "Catchy groove from the start, small breaks for gags or reveals and a clean, upbeat ending on the CTA.",
+        "avoid": ["dark or tense harmony", "heavy bass drops", "slow ambient beds"]
+      },
+      "sfx": {
+        "character": ["bouncy", "light", "colourful", "characterful"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "supporting", "guidance": "A bright pop or playful accent on the hook." },
+          "transition": { "usage": "supporting", "guidance": "Light swishes and pops on animated transitions." },
+          "rhythmic-accent": { "usage": "primary", "guidance": "Pops, boings and snaps for text and character animation, used with restraint." },
+          "interface": { "usage": "supporting", "guidance": "Friendly taps and notification chimes tied to app interaction." },
+          "riser": { "usage": "optional", "guidance": "Short, light builds before a reveal." },
+          "hit": { "usage": "optional", "guidance": "Light, fun accents rather than heavy impacts." },
+          "ambience": { "usage": "avoid", "guidance": "Ambience usually clutters this palette." },
+          "closing-resolution": { "usage": "primary", "guidance": "Cheerful musical button or bright chime on the CTA." }
+        },
+        "avoid": ["meme audio", "recognisable third-party franchise sounds", "crude or offensive effects", "horror textures"]
+      },
+      "mixGuidance": "Music forward but not overwhelming. Accents short and bright, never masking captions or key visuals.",
+      "suitableContexts": ["consumer apps", "food and drink", "family products", "lifestyle brands", "playful social campaigns"],
+      "unsuitableContexts": ["serious or sensitive topics", "luxury positioning", "financial risk messaging"]
+    },
+    {
+      "id": "documentary-authentic",
+      "name": "Documentary / Authentic",
+      "description": "Natural, honest sound that lets real people, places and footage speak. Ambience and restraint create credibility.",
+      "moodTags": ["honest", "human", "grounded", "real", "thoughtful"],
+      "energyLevel": "low-medium",
+      "energyCurve": "Grounded and steady, with emotional lift coming from the story rather than from sound design.",
+      "pacing": {
+        "cutRhythm": "slow",
+        "sfxDensity": "sparse",
+        "silenceUse": "frequent",
+        "guidance": "Favour natural sound and ambience from the footage. Avoid stylised effects that make real moments feel staged."
+      },
+      "music": {
+        "role": "background-bed",
+        "tempoFeel": "slow",
+        "tempoRangeBpm": { "min": 65, "max": 105 },
+        "instrumentation": ["acoustic guitar", "piano", "soft strings", "light percussion", "organic textures"],
+        "texture": ["organic", "warm", "understated", "natural"],
+        "structureGuidance": "Low, unobtrusive bed that may drop out for key moments and returns gently for the closing message.",
+        "avoid": ["trailer hits", "EDM drops", "heavy processing", "overt emotional manipulation"]
+      },
+      "sfx": {
+        "character": ["natural", "realistic", "environmental", "understated"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "avoid", "guidance": "Stylised hits break authenticity; open on natural sound or music." },
+          "transition": { "usage": "optional", "guidance": "Natural sound bridges or soft ambience crossfades rather than whooshes." },
+          "rhythmic-accent": { "usage": "avoid", "guidance": "Beat-locked accents feel artificial here." },
+          "interface": { "usage": "optional", "guidance": "Only real-sounding device interaction when shown." },
+          "riser": { "usage": "avoid", "guidance": "Risers add manufactured tension." },
+          "hit": { "usage": "avoid", "guidance": "Impacts conflict with a documentary register." },
+          "ambience": { "usage": "primary", "guidance": "Location ambience, room tone and environmental sound that match the footage." },
+          "closing-resolution": { "usage": "supporting", "guidance": "Gentle musical resolve or ambience fading under the closing line." }
+        },
+        "avoid": ["cartoon effects", "glitches", "trailer impacts", "meme sounds"]
+      },
+      "mixGuidance": "Ambience and natural sound carry presence. Music stays well below them and below captions in perceived importance.",
+      "suitableContexts": ["customer stories with supplied footage", "brand origin stories", "nonprofit content", "craft and manufacturing", "behind-the-scenes"],
+      "unsuitableContexts": ["high-energy launches", "playful app promotion", "abstract motion-graphics ads"]
+    },
+    {
+      "id": "calm-wellness",
+      "name": "Calm / Wellness",
+      "description": "Soft, soothing and spacious sound for health, wellbeing and relaxation contexts. Nothing should startle.",
+      "moodTags": ["calm", "soothing", "gentle", "restorative", "peaceful"],
+      "energyLevel": "low",
+      "energyCurve": "Consistently low with a soft, warm lift at the main message and a slow, peaceful resolution.",
+      "pacing": {
+        "cutRhythm": "slow",
+        "sfxDensity": "sparse",
+        "silenceUse": "frequent",
+        "guidance": "Avoid sudden sounds. Transitions should feel like breathing rather than cutting."
+      },
+      "music": {
+        "role": "background-bed",
+        "tempoFeel": "slow",
+        "tempoRangeBpm": { "min": 55, "max": 90 },
+        "instrumentation": ["ambient pads", "soft piano", "gentle strings", "chimes", "lofi textures"],
+        "texture": ["soft", "warm", "airy", "smooth"],
+        "structureGuidance": "Slow fade-in, steady bed and a long, gentle ending that resolves after the CTA rather than cutting off.",
+        "avoid": ["percussive drive", "sharp transients", "tension harmony", "loud drops"]
+      },
+      "sfx": {
+        "character": ["soft", "natural", "gentle", "low-transient"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "avoid", "guidance": "Impacts conflict with a calm register; open with ambience or music." },
+          "transition": { "usage": "optional", "guidance": "Very soft air or water movement on transitions." },
+          "rhythmic-accent": { "usage": "avoid", "guidance": "Rhythmic accents add unwanted energy." },
+          "interface": { "usage": "optional", "guidance": "Soft, rounded UI tones for wellness app interaction." },
+          "riser": { "usage": "avoid", "guidance": "Builds create tension the palette should not have." },
+          "hit": { "usage": "avoid", "guidance": "Replace hits with soft chimes or no sound." },
+          "ambience": { "usage": "primary", "guidance": "Nature, water, wind or soft room textures." },
+          "closing-resolution": { "usage": "primary", "guidance": "Soft chime, gentle musical tail or fade into calm silence." }
+        },
+        "avoid": ["horror textures", "glitches", "loud impacts", "comedic effects", "alarm-like notifications"]
+      },
+      "mixGuidance": "Low overall intensity with smooth balance between ambience and music. Avoid sharp peaks even within delivery limits.",
+      "suitableContexts": ["wellness apps", "healthcare information", "spa and beauty", "meditation and sleep", "sustainability messaging"],
+      "unsuitableContexts": ["hype launches", "gaming promotion", "suspense-led narratives"]
+    },
+    {
+      "id": "suspense-tension",
+      "name": "Suspense / Tension",
+      "description": "Dark, building and anticipatory sound for teasers, problem framing and reveal-driven narratives. Tension must resolve.",
+      "moodTags": ["tense", "mysterious", "anticipatory", "dark", "intriguing"],
+      "energyLevel": "medium",
+      "energyCurve": "Low, uneasy opening, steadily rising tension, a release at the reveal and a clear resolution so the brand is not left feeling negative.",
+      "pacing": {
+        "cutRhythm": "variable",
+        "sfxDensity": "moderate",
+        "silenceUse": "structural",
+        "guidance": "Use silence and drones to hold tension. Place the release precisely on the reveal. Always resolve before or at the CTA."
+      },
+      "music": {
+        "role": "featured",
+        "tempoFeel": "variable",
+        "tempoRangeBpm": { "min": 60, "max": 120 },
+        "instrumentation": ["low drones", "pulsing synths", "tense strings", "sparse percussion", "processed textures"],
+        "texture": ["dark", "tense", "atmospheric", "building"],
+        "structureGuidance": "Tension bed with a gradual build, a cut to silence or a hit at the reveal, then a resolving section under the CTA.",
+        "avoid": ["cheerful harmony during the build", "unresolved endings", "jump-scare horror stingers"]
+      },
+      "sfx": {
+        "character": ["dark", "low", "textural", "building"],
+        "roleGuidance": {
+          "opening-impact": { "usage": "supporting", "guidance": "A low pulse or deep tone to establish unease." },
+          "transition": { "usage": "supporting", "guidance": "Dark whooshes and reverse swells between tension beats." },
+          "rhythmic-accent": { "usage": "optional", "guidance": "Ticking or pulse accents that reinforce countdown or urgency." },
+          "interface": { "usage": "optional", "guidance": "Only when a product interaction is part of the reveal." },
+          "riser": { "usage": "primary", "guidance": "Long tension builds and reverse risers into the reveal." },
+          "hit": { "usage": "primary", "guidance": "A strong release hit or sub-drop on the reveal." },
+          "ambience": { "usage": "primary", "guidance": "Drones and dark atmospheric textures under the build." },
+          "closing-resolution": { "usage": "primary", "guidance": "Clear tonal release or resolving music so the CTA lands positively." }
+        },
+        "avoid": ["graphic horror sounds", "screams", "weapon sounds", "comedic effects", "tension left unresolved at the end"]
+      },
+      "mixGuidance": "Keep the build controlled and leave headroom for the release. The resolution must be clearly audible under the CTA.",
+      "suitableContexts": ["teasers", "launch countdowns", "problem-and-solution openings", "security and protection products", "mystery-led campaigns"],
+      "unsuitableContexts": ["wellness content", "children's products", "sensitive health messaging"]
+    }
+  ]
+}
