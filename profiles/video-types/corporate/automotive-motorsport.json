@@ -1,0 +1,781 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/automotive-motorsport",
+  "displayName": "Automotive & Motorsports Edits",
+  "categoryId": "corporate",
+  "phase": 4,
+  "toneValues": [
+    "high-performance",
+    "precision",
+    "adrenaline",
+    "engineering-excellence",
+    "visceral"
+  ],
+  "visualLanguage": {
+    "composition": "motion-emphasis",
+    "framing": "dynamic-tracking",
+    "colourPalette": "automotive-premium",
+    "lightingApproach": "golden-hour-track"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 3,
+      "type": "action-hook"
+    },
+    "informationDensity": "moderate",
+    "credibilitySignals": [
+      "pro-driver",
+      "telemetry-data",
+      "track-footage",
+      "spec-accuracy",
+      "brand-heritage"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "21:9"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 30,
+      "maxSeconds": 300,
+      "optimalSeconds": 90
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.9,
+      "beats": [
+        {
+          "id": "hero",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "cold-open",
+            "speed-ramp",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "specs",
+          "purpose": "setup",
+          "targetShare": 0.15,
+          "minSeconds": 5,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "montage",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "drive",
+          "purpose": "demo",
+          "targetShare": 0.5,
+          "minSeconds": 20,
+          "maxSeconds": 180,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut",
+            "j-cut",
+            "l-cut",
+            "rhythmic-editing",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "detail",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 5,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "demo",
+    "cta"
+  ],
+  "hookTypes": [
+    "action-hook",
+    "sound-hook",
+    "visual-reveal",
+    "spec-tease",
+    "heritage-echo"
+  ],
+  "ctaStyles": [
+    "configure",
+    "test-drive",
+    "dealer-locator",
+    "brochure",
+    "follow-brand",
+    "race-schedule"
+  ],
+  "visualStyles": [
+    "drone-track",
+    "car-mounted",
+    "helicopter-aerial",
+    "slow-motion-detail",
+    "interior-pov",
+    "telemetry-overlay"
+  ],
+  "shotTypes": [
+    {
+      "type": "hero-reveal",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "spec-graphic",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "track-drive",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "detail-insert",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "interior-pov",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "feature-closeup",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "brand-close",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 8,
+    "cutawayOpportunities": [
+      "engine",
+      "aero",
+      "interior",
+      "wheel",
+      "brake",
+      "exhaust",
+      "telemetry",
+      "driver-inputs"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "cut",
+      "slide"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "wipe",
+      "push",
+      "zoom",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 4,
+  "maximumSceneSeconds": 10,
+  "cutDensityRange": {
+    "minCutsPerMinute": 15,
+    "maxCutsPerMinute": 40
+  },
+  "rhythmProfile": {
+    "type": "music-driven",
+    "beatSyncPreference": "every-cut",
+    "antiBeatMoments": [
+      {
+        "purpose": "engine-rev",
+        "reason": "Visceral impact"
+      },
+      {
+        "purpose": "gear-change",
+        "reason": "Mechanical clarity"
+      },
+      {
+        "purpose": "corner-entry",
+        "reason": "Tension build"
+      }
+    ]
+  },
+  "musicRole": "driver",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "dense",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 10,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "engine-start",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "gear-change",
+      "minDurationFrames": 10,
+      "placement": "transition"
+    },
+    {
+      "purpose": "pre-cta",
+      "minDurationFrames": 20,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 15,
+    "attackFrames": 3,
+    "releaseFrames": 8,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "cinematic-action",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 4
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "glitch-reveal",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "telemetry",
+    "animation": "slide",
+    "background": "semi-transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "automotive-premium",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "track-footage",
+      "description": "High-speed track driving (drone, car-mounted, helicopter)",
+      "minCount": 20,
+      "tags": [
+        "track",
+        "driving",
+        "drone",
+        "car-mounted",
+        "helicopter",
+        "4k",
+        "high-fps"
+      ]
+    },
+    {
+      "type": "detail-footage",
+      "description": "Engine, aero, interior, wheels, brakes close-ups",
+      "minCount": 15,
+      "tags": [
+        "detail",
+        "engine",
+        "aero",
+        "interior",
+        "macro",
+        "macro"
+      ]
+    },
+    {
+      "type": "telemetry-data",
+      "description": "Speed, RPM, G-force, brake pressure, throttle",
+      "minCount": 1,
+      "tags": [
+        "telemetry",
+        "data",
+        "overlay",
+        "real-time"
+      ]
+    },
+    {
+      "type": "sound-assets",
+      "description": "Engine sounds, exhaust, tire squeal, transmission",
+      "minCount": 10,
+      "tags": [
+        "sfx",
+        "engine",
+        "exhaust",
+        "tires",
+        "transmission",
+        "clean"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Logo, badge, livery, brand guidelines",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "badge",
+        "livery",
+        "guidelines"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "21:9"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 300,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "cinema": {
+      "aspectRatio": "21:9",
+      "maxDurationSeconds": 300,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 8,
+        "leftPercent": 3,
+        "rightPercent": 3
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-spec-accuracy",
+      "description": "All specifications (HP, 0-60, top speed) verified",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-telemetry-sync",
+      "description": "Telemetry overlay synced to footage",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-brand-compliance",
+      "description": "Liveries, badges, colors per brand guidelines",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-sound-authentic",
+      "description": "Engine/exhaust sounds match specific model",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-safe-zones",
+      "description": "UI elements in platform safe zones",
+      "severity": "error",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "track-sequence",
+        "detail-inserts",
+        "angle-changes"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "required",
+      "useWhen": [
+        "exterior-to-interior",
+        "detail-to-whole",
+        "track-to-track",
+        "spec-to-visual"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "smooth-flow",
+        "spatial-continuity",
+        "premium-feel"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "engine-audio-leads",
+        "commentary-leads",
+        "telemetry-audio"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-holds",
+        "detail-dwell",
+        "reaction-linger",
+        "engine-note-hold"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-car",
+        "driver-pov-comparison",
+        "then-now"
+      ],
+      "avoidWhen": [
+        "single-car"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "dual-narrative",
+        "road-track"
+      ],
+      "avoidWhen": [
+        "single-story"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "spec-cascade",
+        "detail-cluster",
+        "feature-stack",
+        "drive-sequence"
+      ],
+      "avoidWhen": [
+        "continuous-lap"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "music-drive",
+        "gear-change-rhythm",
+        "engine-note-beats"
+      ],
+      "avoidWhen": [
+        "dialogue",
+        "commentary"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "lap-flow",
+        "track-sequence",
+        "spatial-continuity"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "driver-reaction",
+        "engineer-radio",
+        "pit-wall",
+        "crowd-reaction"
+      ],
+      "avoidWhen": [
+        "pov-only"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "track-reveal",
+        "car-reveal",
+        "location",
+        "weather"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue",
+        "pov-driving"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "hero-feature-returns",
+        "opening-sound-returns",
+        "spec-to-experience"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "preferred",
+      "useWhen": [
+        "lap-build",
+        "qualifying-sim",
+        "overtake-build"
+      ],
+      "avoidWhen": [
+        "hot-lap",
+        "celebration"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "engine-start",
+        "launch",
+        "corner-entry",
+        "sound-hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-to-drive",
+        "sound-to-visual",
+        "spec-to-feel"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "required",
+      "useWhen": [
+        "slowmo-detail",
+        "gear-change",
+        "corner-apex",
+        "transition",
+        "engine-rev"
+      ],
+      "avoidWhen": [
+        "normal-driving",
+        "telemetry-display"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "drive-sequence",
+        "detail-cascade",
+        "music-driven"
+      ],
+      "avoidWhen": [
+        "commentary",
+        "telemetry-focus"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "hero-reveal",
+        "engine-sound",
+        "victory",
+        "heritage-moment"
+      ],
+      "avoidWhen": [
+        "high-density",
+        "spec-dense"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "engine-only",
+        "pre-cta",
+        "brand-mark",
+        "gear-change"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "multi-angle-drive",
+        "car-mounted-drone",
+        "interior-exterior",
+        "telemetry-video"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": true,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "davinci-resolve",
+      "drone",
+      "car-mounted-rigs",
+      "telemetry-system",
+      "high-fps-camera"
+    ],
+    "notes": "Car-mounted rigs essential. Drone for track aerials. Telemetry sync critical. High frame rates (120fps+) for slow-mo. Engine sound recording specialized. Brand approval required. Track access/permits. Weather contingency. Multi-camera sync (timecode)."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Sell speed and engineering through motion, not spec lists",
+      "Keep the vehicle the hero in every frame (no distracting spectacle)",
+      "Close on the machine at rest — the lockup the buyer remembers"
+    ],
+    "audience": "Enthusiast and purchase-intent viewers judging design, sound and dynamics",
+    "storytellingApproach": "Kinetic hero arc: still detail tease → launch/acceleration escalation → cornering/dynamic proof → hero rest lockup. Sound design (engine, tires, wind) is half the story.",
+    "emotionalProgression": "Anticipation (detail) → adrenaline (launch/speed) → awe (control) → desire (rest hero)",
+    "visualReferences": [
+      "automotive launch films",
+      "motorsport broadcast highlights",
+      "detail-and-dynamics brand films"
+    ],
+    "mistakesToAvoid": [
+      "Warped bodywork from reckless wide-angle tracking",
+      "Speed ramps that make handling look fake",
+      "Engine audio replaced by generic library rumble"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Cinematic 16:9 (often 2.39:1 compositions for hero passages) with tracking-shot Sequences; vertical derivative recenters the vehicle, never crops wheels blindly.",
+    "sequenceOrganization": "Sequences per drive beat (tease/launch/dynamic proof/rest) from the EditorialPlan; speed-ramp segments are isolated media assets.",
+    "reusableComponents": [
+      "DetailSweep (specular pass over bodywork)",
+      "SpeedRampSegment (pre-rendered ramp)",
+      "RestLockup (hero still with brand supers)"
+    ],
+    "timingStrategy": "Real-time for handling proof; ramps only into acceleration peaks; cuts on gear/passby audio accents.",
+    "typography": "Minimal model/trim supers; spec claims only as verified in the claims register.",
+    "transitions": "Match cuts on motion direction; whip transitions between drive beats.",
+    "animation": "Camera-matched tracking (source footage) + subtle push-ins; no synthetic speed lines over real plates.",
+    "audioIntegration": "Engine/exhaust/tire audio is primary with music bed underneath; launch transients protected from limiting.",
+    "responsiveLayout": "Vehicle center-safe horizontally; vertical crops keep full vehicle width in frame.",
+    "renderingConsiderations": "Preserve shutter motion blur; render at capture fps (50/60 preferred) for clean ramps; hardware encode may accelerate exports where verified (Phase 7 registry)."
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "social/gaming-montage",
+  "displayName": "Gaming Montages & Highlight Reels",
+  "categoryId": "social",
+  "phase": 8,
+  "toneValues": [
+    "high-energy",
+    "fast-paced",
+    "skill-showcase",
+    "entertaining",
+    "community-driven"
+  ],
+  "visualLanguage": {
+    "composition": "action-focused",
+    "framing": "gameplay-centered",
+    "colourPalette": "vibrant-gaming",
+    "lightingApproach": "screen-capture"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 2,
+      "type": "action-hook"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "high-skill-play",
+      "clean-edits",
+      "sync-to-music",
+      "no-clickbait",
+      "authentic-reactions"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 12,
+      "bottomPercent": 15,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 30,
+      "maxSeconds": 300,
+      "optimalSeconds": 90
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "dynamic-kinetic",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "listicle",
+      "weight": 0.8,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "setup",
+          "targetShare": 0.05,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "straight-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "highlights",
+          "purpose": "demo",
+          "targetShare": 0.7,
+          "minSeconds": 30,
+          "maxSeconds": 240,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "beat-synced-montage",
+            "speed-ramp",
+            "match-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "continuity-editing"
+          ]
+        },
+        {
+          "id": "best-moment",
+          "purpose": "climax",
+          "targetShare": 0.1,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "outro",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 3,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "brand-close",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "setup",
+    "demo",
+    "climax",
+    "close",
+    "brand-close"
+  ],
+  "hookTypes": [
+    "action-hook",
+    "clutch-moment",
+    "funny-fail",
+    "skill-tease",
+    "rank-reveal"
+  ],
+  "ctaStyles": [
+    "subscribe",
+    "follow-social",
+    "join-discord",
+    "watch-next",
+    "support-creator"
+  ],
+  "visualStyles": [
+    "clean-gameplay",
+    "kill-cam",
+    "replay-slowmo",
+    "ui-clean",
+    "overlay-stats",
+    "face-cam-reaction"
+  ],
+  "shotTypes": [
+    {
+      "type": "opening-play",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "gameplay-highlight",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "multi-kill",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "clutch-moment",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "funny-fail",
+      "purpose": "demo",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "best-play",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "outro-screen",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "opening-clutch",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "impact-moment",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "replay-angle",
+      "purpose": "reinforce",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "face-cam",
+      "chat-reaction",
+      "stats-overlay",
+      "map-awareness",
+      "inventory"
+    ],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": false,
+    "allowInterleaving": true
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "cut",
+      "match",
+      "wipe"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "wipe",
+      "slide",
+      "push",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 3,
+  "maximumSceneSeconds": 8,
+  "cutDensityRange": {
+    "minCutsPerMinute": 30,
+    "maxCutsPerMinute": 80
+  },
+  "rhythmProfile": {
+    "type": "music-driven",
+    "beatSyncPreference": "every-cut",
+    "antiBeatMoments": [
+      {
+        "purpose": "clutch-reveal",
+        "reason": "Maximize impact"
+      },
+      {
+        "purpose": "funny-pause",
+        "reason": "Comedic timing"
+      }
+    ]
+  },
+  "musicRole": "driver",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "dense",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 5,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "clutch-build",
+      "minDurationFrames": 15,
+      "placement": "transition"
+    },
+    {
+      "purpose": "pre-outro",
+      "minDurationFrames": 10,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 15,
+    "attackFrames": 3,
+    "releaseFrames": 8,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "social-vertical",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 4
+  },
+  "titleStyle": {
+    "style": "gaming-branded",
+    "animation": "glitch-reveal",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "gaming-stats",
+    "animation": "slide",
+    "background": "gradient",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "gaming-vibrant",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "gameplay-footage",
+      "description": "High-quality gameplay recordings (1080p60+)",
+      "minCount": 20,
+      "tags": [
+        "gameplay",
+        "highlights",
+        "raw",
+        "1080p60"
+      ]
+    },
+    {
+      "type": "face-cam-footage",
+      "description": "Creator reaction footage",
+      "minCount": 10,
+      "tags": [
+        "facecam",
+        "reaction",
+        "webcam"
+      ]
+    },
+    {
+      "type": "music-track",
+      "description": "Licensed/royalty-free high-energy music",
+      "minCount": 2,
+      "tags": [
+        "music",
+        "licensed",
+        "high-energy",
+        "gaming"
+      ]
+    },
+    {
+      "type": "sound-effects",
+      "description": "Game SFX, hit markers, whooshes",
+      "minCount": 15,
+      "tags": [
+        "sfx",
+        "hits",
+        "whooshes",
+        "game-audio"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Channel logo, social handles, overlays",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "social",
+        "overlay"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 300,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "shorts": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-music-licensed",
+      "description": "Music is licensed or royalty-free",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-gameplay-quality",
+      "description": "Gameplay footage is high quality (1080p60+)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-beat-sync",
+      "description": "Cuts sync to music beats",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-no-copyright",
+      "description": "No copyrighted content (music, assets)",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-safe-zones",
+      "description": "UI elements in platform safe zones",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-hud-legibility",
+      "description": "Score/HUD readable in vertical derivative",
+      "severity": "warning",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "gameplay-flow",
+        "rapid-sequence"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "map-to-map",
+        "weapon-switch",
+        "perspective-change"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "smooth-flow",
+        "skill-showcase"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "audio-leads-visual",
+        "callout-audio",
+        "music-drop"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "visual-holds",
+        "replay-analysis",
+        "stat-overlay"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-pov",
+        "team-comms"
+      ],
+      "avoidWhen": [
+        "single-pov"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "split-screen-povs"
+      ],
+      "avoidWhen": [
+        "single-player"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "escalating clip compression"
+      ],
+      "avoidWhen": []
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "music-sync",
+        "beat-drops",
+        "combo-chains"
+      ],
+      "avoidWhen": []
+    },
+    "continuity-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "montage-format",
+        "non-linear"
+      ]
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "face-cam-reaction",
+        "chat-highlight",
+        "teammate-comms"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "fast-paced"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "opening-echo",
+        "running-gag",
+        "skill-progression"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "clutch-build",
+        "ranked-stakes"
+      ],
+      "avoidWhen": [
+        "casual-play"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "instant-action",
+        "best-play-first"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-to-delivery",
+        "rank-reveal"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "required",
+      "useWhen": [
+        "into clutch moments"
+      ],
+      "avoidWhen": [
+        "impact frame itself"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "highlight stacking on downbeats"
+      ],
+      "avoidWhen": []
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "clutch-win",
+        "rank-achieved",
+        "funny-moment-land"
+      ],
+      "avoidWhen": [
+        "high-density"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-clutch",
+        "pre-reveal",
+        "outro"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "preferred",
+      "useWhen": [
+        "facecam-gameplay",
+        "multi-pov",
+        "stream-layout"
+      ],
+      "avoidWhen": [
+        "single-capture"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "obs",
+      "streamlabs",
+      "video-editor"
+    ],
+    "notes": "High-volume footage management. Music licensing critical. Platform-specific safe zones. Fast turnaround often needed. Batch export for multiple platforms. Face-cam sync with gameplay."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Stack the highest-impact moments back-to-back with no dead air",
+      "Sync every kill/goal/clutch to the music's energy peaks",
+      "Make plays readable to viewers who never touched the game"
+    ],
+    "audience": "Players of the title and highlight-feed scrollers deciding in seconds",
+    "storytellingApproach": "Escalating highlight reel: strong opener play → rapid escalating clips → signature clutch/goal → outro brand beat. Music structure is the script.",
+    "emotionalProgression": "Adrenaline → escalation → peak impact → share impulse",
+    "visualReferences": [
+      "esports highlight reels",
+      "speedrun moment compilations",
+      "creator clutch montages"
+    ],
+    "mistakesToAvoid": [
+      "Clips longer than their impact (dead middles)",
+      "Game UI/HUD cropped illegibly in vertical derivatives",
+      "Music rights unclear for the exact track used"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 master (game capture native) with a 9:16 derivative that recenters play action rather than blind-cropping.",
+    "sequenceOrganization": "Clip Sequences ordered by the EditorialPlan energy curve; each clip is a media asset so highlights can be swapped without re-rendering the whole reel.",
+    "reusableComponents": [
+      "ImpactZoom (punch-in on the decisive frame)",
+      "ScoreBug (score/clock overlay)",
+      "PlayerTag (name tag on clutch moments)"
+    ],
+    "timingStrategy": "Cuts land on AudioAnalysis downbeats; speed ramps accelerate into clutch moments and release on impacts (≥120fps capture preferred where available).",
+    "typography": "Minimal HUD-style supers (player, score), never obscuring crosshair/action center.",
+    "transitions": "Beat cuts and whip transitions only; no dissolves inside action.",
+    "animation": "Impact zooms and speed ramps are the animation; UI overlays animate on score changes only.",
+    "audioIntegration": "Music-forward master with game audio ducked under beat peaks; impact SFX layered on decisive frames.",
+    "responsiveLayout": "Action center-safe for vertical; score bug repositions to top-safe zone.",
+    "renderingConsiderations": "Preserve high frame-rate capture for ramps; render at native fps (60 preferred) — never frame-blend speed ramps."
+  }
+}

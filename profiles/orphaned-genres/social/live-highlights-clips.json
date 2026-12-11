@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "social/live-highlights-clips",
+  "displayName": "Live Stream Highlights & Clips",
+  "categoryId": "social",
+  "phase": 8,
+  "toneValues": ["energetic", "best-moments", "community-driven", "shareable", "algorithm-friendly"],
+  "visualLanguage": {
+    "composition": "highlight-centered",
+    "framing": "dynamic-crop",
+    "colourPalette": "vibrant-saturated",
+    "lightingApproach": "stream-lighting"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": { "withinSeconds": 1, "type": "peak-moment" },
+    "informationDensity": "high",
+    "credibilitySignals": ["unedited-moment", "chat-reaction", "timestamp-proof", "context-preserved"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["9:16", "16:9", "1:1"],
+    "safeZoneMargins": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 15, "maxSeconds": 180, "optimalSeconds": 60 },
+    "captionRequirements": { "required": true, "style": "dynamic-kinetic", "syncToleranceFrames": 1 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "teaser-trailer",
+      "weight": 0.8,
+      "beats": [
+        { "id": "hook", "purpose": "hook", "targetShare": 0.15, "minSeconds": 1, "maxSeconds": 5, "requiredTechniques": ["cold-open", "hook-payoff"], "prohibitedTechniques": ["slow-motion", "fade"] },
+        { "id": "escalation", "purpose": "demo", "targetShare": 0.5, "minSeconds": 10, "maxSeconds": 90, "requiredTechniques": ["jump-cut", "rhythmic-editing", "speed-ramp", "beat-synced-montage"], "prohibitedTechniques": ["dissolve", "fade"] },
+        { "id": "climax", "purpose": "climax", "targetShare": 0.2, "minSeconds": 5, "maxSeconds": 20, "requiredTechniques": ["emotional-pause", "slow-motion", "strategic-silence"], "prohibitedTechniques": [] },
+        { "id": "cta", "purpose": "cta", "targetShare": 0.15, "minSeconds": 2, "maxSeconds": 8, "requiredTechniques": ["kinetic-text", "strategic-silence"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["hook", "escalation", "climax", "cta"],
+  "hookTypes": ["peak-moment", "funny-fail", "insane-play", "wholesome", "controversial", "skill-display"],
+  "ctaStyles": ["watch-full-stream", "subscribe", "follow", "clip-channel", "timestamp-link"],
+  "visualStyles": ["fast-paced", "chat-overlay", "face-cam", "game-capture", "animated-captions", "zoom-punch"],
+  "shotTypes": [
+    { "type": "peak-moment", "purpose": "hook", "required": true, "durationGuidance": { "minFrames": 15, "maxFrames": 60, "optimalFrames": 30 } },
+    { "type": "escalation-clip", "purpose": "escalation", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 180, "optimalFrames": 60 } },
+    { "type": "climax-moment", "purpose": "climax", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 120, "optimalFrames": 60 } },
+    { "type": "chat-reaction", "purpose": "escalation", "required": false, "durationGuidance": { "minFrames": 15, "maxFrames": 45, "optimalFrames": 24 } },
+    { "type": "cta-graphic", "purpose": "cta", "required": true, "durationGuidance": { "minFrames": 15, "maxFrames": 45, "optimalFrames": 24 } },
+    { "type": "timestamp", "purpose": "cta", "required": true, "durationGuidance": { "minFrames": 15, "maxFrames": 30, "optimalFrames": 24 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 0,
+    "cutawayOpportunities": ["chat-highlights", "donation-alerts", "raid-moment", "guest-reaction"],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": false,
+    "allowInterleaving": true
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["jump-cut", "speed-ramp", "slide", "zoom"],
+    "avoid": ["dissolve", "fade", "wipe", "push", "match"]
+  },
+  "averageSceneSeconds": 3,
+  "maximumSceneSeconds": 10,
+  "cutDensityRange": { "minCutsPerMinute": 30, "maxCutsPerMinute": 100 },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "beat",
+    "antiBeatMoments": [
+      { "purpose": "climax-moment", "reason": "Peak moment holds for impact" },
+      { "purpose": "cta", "reason": "Clear call to action" }
+    ]
+  },
+  "musicRole": "driving",
+  "energyCurveShape": "peak-end",
+  "sfxDensity": "rhythmic",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 5, "placement": "pre-hook" },
+    { "purpose": "pattern-interrupt", "minDurationFrames": 3, "placement": "transition" },
+    { "purpose": "climax-hold", "minDurationFrames": 15, "placement": "post-reveal" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 20, "attackFrames": 2, "releaseFrames": 5, "onlyDuringDialogue": true },
+  "motionIdentityRef": "fast-social",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 4
+  },
+  "titleStyle": {
+    "style": "kinetic-super",
+    "animation": "character-by-character",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "social-handle",
+    "animation": "slide",
+    "background": "transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": false,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "social-vibrant",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    { "type": "stream-vod", "description": "Full stream VOD for clipping", "minCount": 1, "tags": ["vod", "stream", "source"] },
+    { "type": "chat-log", "description": "Chat replay for reaction moments (optional)", "minCount": 0, "tags": ["chat", "reactions", "community"] },
+    { "type": "alert-assets", "description": "Follow/sub/donation alerts for context (optional)", "minCount": 0, "tags": ["alerts", "events", "community"] },
+    { "type": "brand-assets", "description": "Creator logo, social handles, clip channel branding", "minCount": 1, "tags": ["brand", "logo", "social"] }
+  ],
+  "deliveryAspects": ["9:16", "16:9", "1:1"],
+  "platformOverrides": {
+    "tiktok": { "aspectRatio": "9:16", "maxDurationSeconds": 60, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 25, "leftPercent": 5, "rightPercent": 5 } },
+    "youtube-shorts": { "aspectRatio": "9:16", "maxDurationSeconds": 60, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } },
+    "instagram-reels": { "aspectRatio": "9:16", "maxDurationSeconds": 90, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } },
+    "twitter-x": { "aspectRatio": "16:9", "maxDurationSeconds": 140, "captionStyle": "burned-in", "safeZoneAdjustment": { "topPercent": 10, "bottomPercent": 15, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-hook-immediate", "description": "Peak moment within first second", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-vertical-native", "description": "Optimized for vertical (9:16) primary delivery", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-safe-zones", "description": "Captions/graphics within platform safe zones", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-context-preserved", "description": "Clip doesn't misrepresent the stream moment", "severity": "warning", "detector": "manual-review" },
+    { "checkId": "qa-timestamp-accurate", "description": "VOD timestamp included for full stream", "severity": "warning", "detector": "validate-production" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["clip-sequence", "fast-pace"], "avoidWhen": [] },
+    "match-cut": { "preference": "neutral", "useWhen": ["visual-echo", "action-match"], "avoidWhen": [] },
+    "jump-cut": { "preference": "required", "useWhen": ["time-compression", "remove-dead-air", "energy", "multi-clip"], "avoidWhen": ["single-continuous-moment"] },
+    "j-cut": { "preference": "neutral", "useWhen": ["audio-leads", "chat-sound-bridge"], "avoidWhen": [] },
+    "l-cut": { "preference": "neutral", "useWhen": ["visual-holds", "reaction-linger"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "neutral", "useWhen": ["multi-pov", "streamer-chat"], "avoidWhen": ["single-pov"] },
+    "parallel-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-stream"] },
+    "montage": { "preference": "required", "useWhen": ["highlight-reel", "best-of", "compilation"], "avoidWhen": ["single-moment"] },
+    "rhythmic-editing": { "preference": "required", "useWhen": ["beat-synced", "music-driven", "chat-rhythm"], "avoidWhen": ["dialogue-heavy"] },
+    "continuity-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["non-linear-clips", "compilation"] },
+    "reaction-shot": { "preference": "preferred", "useWhen": ["streamer-reaction", "chat-reaction", "guest-reaction"], "avoidWhen": [] },
+    "establishing-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["clip-format"] },
+    "shot-reverse-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["non-dialogue"] },
+    "callback": { "preference": "preferred", "useWhen": ["running-gag", "earlier-setup-payoff", "catchphrase"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["clutch-build-up", "high-stakes"], "avoidWhen": ["payoff-moment"] },
+    "cold-open": { "preference": "required", "useWhen": ["peak-moment-hook", "no-intro"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["hook-to-escalation"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "required", "useWhen": ["slow-mo-impact", "skill-highlight", "fail-slow-down", "transition"], "avoidWhen": ["fast-dialogue"] },
+    "beat-synced-montage": { "preference": "required", "useWhen": ["music-clips", "rhythmic-compilation", "action-beats"], "avoidWhen": ["dialogue", "story"] },
+    "emotional-pause": { "preference": "required", "useWhen": ["climax-moment", "wholesome-peak", "insane-play-land"], "avoidWhen": ["fast-montage"] },
+    "strategic-silence": { "preference": "preferred", "useWhen": ["pre-cta", "pattern-interrupt", "shock-moment"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "neutral", "useWhen": ["face-cam-game-capture", "multi-angle"], "avoidWhen": ["single-capture"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": ["ffmpeg", "premiere-pro", "davinci-resolve", "stream-deck"],
+    "notes": "Fast turnaround critical for algorithm. Vertical-first editing. Chat overlay often burned in. Timestamp accuracy for VOD linking. Music licensing for clips."
+  }
+}

@@ -1,0 +1,1007 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "trailer/movie-game-book",
+  "displayName": "Movie, Game & Book Trailers",
+  "categoryId": "trailer",
+  "phase": 4,
+  "toneValues": [
+    "cinematic",
+    "atmospheric",
+    "suspenseful",
+    "epic",
+    "mysterious",
+    "emotional"
+  ],
+  "visualLanguage": {
+    "composition": "cinematic-widescreen",
+    "framing": "dynamic-varied",
+    "colourPalette": "mood-driven",
+    "lightingApproach": "dramatic-rim"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "escalating",
+    "hookTiming": {
+      "withinSeconds": 1,
+      "type": "cold-open"
+    },
+    "informationDensity": "low",
+    "credibilitySignals": [
+      "production-value",
+      "recognizable-talent",
+      "franchise-marks",
+      "rating-badges"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "2.39:1",
+      "9:16"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 3,
+      "rightPercent": 3
+    },
+    "durationExpectations": {
+      "minSeconds": 15,
+      "maxSeconds": 180,
+      "optimalSeconds": 90
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "burned-in",
+      "syncToleranceFrames": 3
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "teaser-trailer",
+      "weight": 0.4,
+      "beats": [
+        {
+          "id": "cold-open",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "cold-open",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": [
+            "montage",
+            "rhythmic-editing"
+          ]
+        },
+        {
+          "id": "atmosphere",
+          "purpose": "setup",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "inciting",
+          "purpose": "reveal",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "match-cut",
+            "suspense-tension"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "escalation",
+          "purpose": "demonstrate",
+          "targetShare": 0.3,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "beat-synced-montage",
+            "rhythmic-editing",
+            "speed-ramp",
+            "cross-cutting"
+          ],
+          "prohibitedTechniques": [
+            "continuity-editing"
+          ]
+        },
+        {
+          "id": "climax",
+          "purpose": "climax",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "emotional-pause",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "title-card",
+          "purpose": "resolve",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "callback",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "three-act",
+      "weight": 0.35,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "setup",
+          "targetShare": 0.2,
+          "minSeconds": 5,
+          "maxSeconds": 12,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "reveal",
+          "targetShare": 0.2,
+          "minSeconds": 5,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "match-cut",
+            "suspense-tension"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demonstrate",
+          "targetShare": 0.25,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "beat-synced-montage",
+            "cross-cutting",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "climax",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "emotional-pause",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "resolve",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "hero-journey",
+      "weight": 0.25,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "setup",
+          "targetShare": 0.25,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "continuity-editing",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "reveal",
+          "targetShare": 0.2,
+          "minSeconds": 4,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demonstrate",
+          "targetShare": 0.25,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "beat-synced-montage",
+            "cross-cutting"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "climax",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "resolve",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "setup",
+    "establish",
+    "reveal",
+    "development",
+    "demonstrate",
+    "climax",
+    "reinforce",
+    "close",
+    "opening",
+    "resolve"
+  ],
+  "hookTypes": [
+    "cold-open",
+    "visual",
+    "mystery",
+    "sound-first",
+    "iconic-image",
+    "voiceover"
+  ],
+  "ctaStyles": [
+    "release-date",
+    "pre-order",
+    "wishlist",
+    "trailer-2",
+    "behind-scenes",
+    "rating"
+  ],
+  "visualStyles": [
+    "cinematic",
+    "teaser-aesthetic",
+    "montage-heavy",
+    "title-cards",
+    "vfx-showcase",
+    "practical-effects"
+  ],
+  "shotTypes": [
+    {
+      "type": "cold-open-shot",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "atmosphere-establishing",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "character-reveal",
+      "purpose": "reveal",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "world-building",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "action-montage",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "vfx-showcase",
+      "purpose": "demonstrate",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "key-dialogue",
+      "purpose": "reveal",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "climax-sequence",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "title-card",
+      "purpose": "resolve",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "release-info",
+      "purpose": "resolve",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 60,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "rating-badge",
+      "purpose": "resolve",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 30,
+        "optimalFrames": 20
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 2,
+    "cutawayOpportunities": [
+      "detail-insert",
+      "symbolic-imagery",
+      "flash-forward",
+      "flashback",
+      "pov-shot"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "resolve",
+    "beatOrderFixed": true,
+    "allowInterleaving": true
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "dissolve",
+      "fade",
+      "cut"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 2.5,
+  "maximumSceneSeconds": 6,
+  "cutDensityRange": {
+    "minCutsPerMinute": 30,
+    "maxCutsPerMinute": 80
+  },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "downbeat",
+    "antiBeatMoments": [
+      {
+        "purpose": "cold-open",
+        "reason": "Atmospheric opening ignores musical grid"
+      },
+      {
+        "purpose": "key-dialogue",
+        "reason": "Dialogue timing drives cuts, not beats"
+      },
+      {
+        "purpose": "title-card",
+        "reason": "Title card holds for impact"
+      },
+      {
+        "purpose": "strategic-silence",
+        "reason": "Silence moments are anti-rhythmic by design"
+      }
+    ]
+  },
+  "musicRole": "driving",
+  "energyCurveShape": "escalating",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "pre-title-card",
+      "minDurationFrames": 15,
+      "placement": "pre-cta"
+    },
+    {
+      "purpose": "post-climax",
+      "minDurationFrames": 20,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "dialogue-isolation",
+      "minDurationFrames": 10,
+      "placement": "transition"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 25,
+    "attackFrames": 3,
+    "releaseFrames": 8,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "trailer-epic",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 6
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "minimal-text",
+    "animation": "fade",
+    "background": "transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "cinematic-trailer",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "cinematic-footage",
+      "description": "High-production-value footage from film/game/book assets",
+      "minCount": 10,
+      "tags": [
+        "cinematic",
+        "production",
+        "hero"
+      ]
+    },
+    {
+      "type": "title-card-assets",
+      "description": "Logo, title treatment, release date graphics",
+      "minCount": 3,
+      "tags": [
+        "title",
+        "logo",
+        "release",
+        "graphics"
+      ]
+    },
+    {
+      "type": "sound-design",
+      "description": "Custom sound design: hits, risers, impacts, atmospheres",
+      "minCount": 1,
+      "tags": [
+        "sound-design",
+        "hits",
+        "risers",
+        "atmosphere"
+      ]
+    },
+    {
+      "type": "music-bed",
+      "description": "Licensed or original trailer music track",
+      "minCount": 1,
+      "tags": [
+        "music",
+        "trailer",
+        "licensed"
+      ]
+    },
+    {
+      "type": "rating-assets",
+      "description": "MPAA/ESRB/PEGI rating badges",
+      "minCount": 0,
+      "tags": [
+        "rating",
+        "compliance",
+        "badge"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "2.39:1",
+    "9:16"
+  ],
+  "platformOverrides": {
+    "youtube-trailer": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 180,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 3,
+        "rightPercent": 3
+      }
+    },
+    "social-teaser": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 30,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "cinema-trailer": {
+      "aspectRatio": "2.39:1",
+      "maxDurationSeconds": 150,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 2,
+        "rightPercent": 2
+      }
+    },
+    "steam-store": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 120,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 3,
+        "rightPercent": 3
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-cold-open-impact",
+      "description": "Cold open creates immediate intrigue",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-escalation-pacing",
+      "description": "Pacing visibly escalates toward climax",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-title-card-clarity",
+      "description": "Title, release date, platform clearly readable",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-spoiler-control",
+      "description": "No major plot spoilers beyond marketing-approved beats",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-music-licensing",
+      "description": "Trailer music licensed for trailer use",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-sound-design-sync",
+      "description": "Hits/risers/impacts synchronized to visual events",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-rating-compliance",
+      "description": "Correct rating badge shown for target market",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-aspect-ratio-delivery",
+      "description": "Delivered in all required aspect ratios",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-consistency",
+      "description": "Franchise visual identity maintained",
+      "severity": "warning",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "action-montage",
+        "fast-escalation"
+      ],
+      "avoidWhen": [
+        "atmospheric",
+        "dialogue"
+      ]
+    },
+    "match-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-echo",
+        "theme-to-visual",
+        "character-to-world"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "time-jump",
+        "fragmented-memory",
+        "psychological"
+      ],
+      "avoidWhen": [
+        "continuous-action"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "dialogue-leads",
+        "sound-design-leads"
+      ],
+      "avoidWhen": [
+        "music-driven-montage"
+      ]
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "dialogue-continues",
+        "reaction-shot"
+      ],
+      "avoidWhen": [
+        "music-driven-montage"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "required",
+      "useWhen": [
+        "parallel-storylines",
+        "intercut-action",
+        "climax-intercut"
+      ],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "required",
+      "useWhen": [
+        "dual-narrative",
+        "past-present",
+        "multi-pov"
+      ],
+      "avoidWhen": [
+        "linear"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "escalation",
+        "passage-of-time",
+        "training-sequence"
+      ],
+      "avoidWhen": [
+        "real-time-scene"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "trailer-music",
+        "action-beats",
+        "hit-points"
+      ],
+      "avoidWhen": [
+        "atmospheric",
+        "dialogue"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "preferred",
+      "useWhen": [
+        "narrative-scenes",
+        "character-moments",
+        "dialogue"
+      ],
+      "avoidWhen": [
+        "montage",
+        "action"
+      ]
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "character-reaction",
+        "audience-surrogate",
+        "reveal-payoff"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "world-establishing",
+        "location-change",
+        "scale"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "dialogue-scenes",
+        "confrontation"
+      ],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "opening-echo",
+        "theme-return",
+        "title-card-setup"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "required",
+      "useWhen": [
+        "build-up",
+        "anticipation",
+        "pre-jump-scare"
+      ],
+      "avoidWhen": [
+        "release",
+        "climax"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "teaser-opening",
+        "atmosphere-first"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "mystery-to-reveal",
+        "question-to-answer"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "required",
+      "useWhen": [
+        "action-acceleration",
+        "slow-mo-impact",
+        "time-dilation"
+      ],
+      "avoidWhen": [
+        "dialogue",
+        "steady-cam"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "trailer-music",
+        "escalation-sequence",
+        "action-montage"
+      ],
+      "avoidWhen": [
+        "dialogue",
+        "atmospheric"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "key-reveal",
+        "character-moment",
+        "title-card",
+        "climax-breath"
+      ],
+      "avoidWhen": [
+        "fast-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "pre-title",
+        "post-climax",
+        "dialogue-isolation",
+        "horror-beat"
+      ],
+      "avoidWhen": [
+        "continuous-music"
+      ]
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "trailer narrative flow — multicam grammar breaks the cut"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "after-effects",
+      "davinci-resolve"
+    ],
+    "notes": "High-bitrate source footage essential. 2.39:1 delivery requires letterboxing for 16:9. Sound design (hits/risers) often created in DAW. VFX shots may require external compositing."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Promise the story's central question without spoiling answers",
+      "Escalate stakes through image and music, not exposition",
+      "End on title/date lockup that lodges in memory"
+    ],
+    "audience": "Prospective audiences deciding ticket/purchase intent from a 30–150s promise",
+    "storytellingApproach": "Teaser-trailer escalation: iconic opening image → atmosphere/stakes build → montage acceleration → title lockup with withheld climax. The cut map follows the score's structure.",
+    "emotionalProgression": "Intrigue → mounting tension → peak impression → locked-in intent",
+    "visualReferences": [
+      "teaser trailer craft (single-take wonders)",
+      "game announcement trailers",
+      "book-trailer cinematic montages"
+    ],
+    "mistakesToAvoid": [
+      "Explaining the plot instead of promising it",
+      "Spoiling the climax in the montage",
+      "Title lockup shorter than a blink"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Theatrical 16:9/2.39:1 master with title-safe lockup band; social derivatives reframe hero subjects per Sequence.",
+    "sequenceOrganization": "Trailer Sequences locked to score sections (AudioAnalysis sections/downbeats); title lockup is its own protected Sequence.",
+    "reusableComponents": [
+      "TitleLockup (animated title + date)",
+      "BeatHitZoom (downbeat punch-in)",
+      "AtmosphereHold (slow push-in)"
+    ],
+    "timingStrategy": "Downbeat-anchored cuts within toleranceFrames; acceleration built by shortening shots toward the lockup hit.",
+    "typography": "Theatrical billing/title typography at trailer scale; no explanatory supers except date/platform lockup.",
+    "transitions": "Hard cuts on hits; smash-to-black before title hit used deliberately and recorded in rationale.",
+    "animation": "Scale/zoom accents on hits only; imagery itself untouched.",
+    "audioIntegration": "Score-driven mix: dialogue snippets ducked under hits, trailer riser into lockup, loudness to theatrical/streaming profile.",
+    "responsiveLayout": "Title lockup center-safe; hero faces clear of bottom UI in vertical derivatives.",
+    "renderingConsiderations": "Render at theatrical spec (24p where shot); preserve grain — avoid denoising that plasticizes night imagery."
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "commercial/fashion-lookbook",
+  "displayName": "Fashion & Clothing Lookbooks",
+  "categoryId": "commercial",
+  "phase": 8,
+  "toneValues": [
+    "stylish",
+    "aspirational",
+    "editorial",
+    "sophisticated",
+    "trendy"
+  ],
+  "visualLanguage": {
+    "composition": "rule-of-thirds",
+    "framing": "full-body-to-detail",
+    "colourPalette": "seasonal-collection",
+    "lightingApproach": "studio-controlled"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 2,
+      "type": "visual"
+    },
+    "informationDensity": "low",
+    "credibilitySignals": [
+      "real-garments",
+      "movement-flow",
+      "fabric-detail",
+      "styling-context"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1",
+      "4:5"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 10,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 15,
+      "maxSeconds": 120,
+      "optimalSeconds": 45
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "burned-in",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "listicle",
+      "weight": 0.6,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "looks",
+          "purpose": "demo",
+          "targetShare": 0.7,
+          "minSeconds": 10,
+          "maxSeconds": 90,
+          "requiredTechniques": [
+            "montage",
+            "rhythmic-editing",
+            "match-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.4,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.35,
+          "minSeconds": 10,
+          "maxSeconds": 40,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "demo",
+    "development",
+    "brand-close"
+  ],
+  "hookTypes": [
+    "visual",
+    "cold-open",
+    "before-after",
+    "trend-reference"
+  ],
+  "ctaStyles": [
+    "shop-collection",
+    "learn-more",
+    "find-store",
+    "pre-order"
+  ],
+  "visualStyles": [
+    "editorial",
+    "runway",
+    "street-style",
+    "studio-clean",
+    "lifestyle"
+  ],
+  "shotTypes": [
+    {
+      "type": "full-look",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "detail-closeup",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "movement-walk",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "fabric-texture",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "styling-combo",
+      "purpose": "demo",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "brand-logo",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 60,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "runway-entrance",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 150,
+        "optimalFrames": 105
+      }
+    },
+    {
+      "type": "fabric-drape",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "collection-tableau",
+      "purpose": "cta",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 210,
+        "optimalFrames": 150
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 4,
+    "cutawayOpportunities": [
+      "accessory-detail",
+      "layering",
+      "fit-adjustment",
+      "color-swatch"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": false,
+    "allowInterleaving": true
+  },
+  "transitionStyle": {
+    "primary": "match",
+    "secondary": [
+      "cut",
+      "dissolve",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 4,
+  "maximumSceneSeconds": 10,
+  "cutDensityRange": {
+    "minCutsPerMinute": 15,
+    "maxCutsPerMinute": 40
+  },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "beat",
+    "antiBeatMoments": [
+      {
+        "purpose": "hero-look-reveal",
+        "reason": "Hold on key look for impact"
+      }
+    ]
+  },
+  "musicRole": "foundation",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 10,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "brand-close-tail",
+      "minDurationFrames": 20,
+      "placement": "ending"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 15,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 6
+  },
+  "titleStyle": {
+    "style": "kinetic-super",
+    "animation": "character-by-character",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "fashion-editorial",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "full-look-shots",
+      "description": "Complete outfits on model",
+      "minCount": 5,
+      "tags": [
+        "outfit",
+        "model",
+        "full-body"
+      ]
+    },
+    {
+      "type": "detail-shots",
+      "description": "Fabric, stitching, hardware closeups",
+      "minCount": 8,
+      "tags": [
+        "detail",
+        "fabric",
+        "texture"
+      ]
+    },
+    {
+      "type": "movement-footage",
+      "description": "Model walking, turning, fabric flow",
+      "minCount": 3,
+      "tags": [
+        "movement",
+        "walk",
+        "flow"
+      ]
+    },
+    {
+      "type": "brand-logo-animation",
+      "description": "Animated logo with sonic branding",
+      "minCount": 1,
+      "tags": [
+        "logo",
+        "animation",
+        "brand"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+  ],
+  "platformOverrides": {
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube-ads": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 60,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-garment-visibility",
+      "description": "Garments clearly visible and identifiable",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-fabric-detail",
+      "description": "Fabric texture and quality shown in closeups",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-movement-flow",
+      "description": "Movement shots show garment drape and flow",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-logo-animation",
+      "description": "Brand logo animation present at close",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-color-accuracy",
+      "description": "Colors accurate to actual collection",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-styling-continuity",
+      "description": "Palette, hair/makeup and accessories continuity across looks",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-fit-legibility",
+      "description": "Fit and silhouette readable at mobile size without cropping",
+      "severity": "warning",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "fast-look-sequence"
+      ],
+      "avoidWhen": [
+        "hero-look",
+        "detail-closeup"
+      ]
+    },
+    "match-cut": {
+      "preference": "required",
+      "useWhen": [
+        "stride-to-stride look transitions",
+        "colour-to-colour garment cuts"
+      ],
+      "avoidWhen": [
+        "unmatched movement phase"
+      ]
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "within a garment walk — breaks movement"
+      ]
+    },
+    "j-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "voiceover-led"
+      ],
+      "avoidWhen": [
+        "music-led-montage"
+      ]
+    },
+    "l-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "voiceover-led"
+      ],
+      "avoidWhen": [
+        "music-led-montage"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-collection-focus"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-collection-focus"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "look-sequence",
+        "collection-overview"
+      ],
+      "avoidWhen": [
+        "hero-look-reveal"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "beat-driven-sequence",
+        "transition-beats"
+      ],
+      "avoidWhen": [
+        "slow-motion",
+        "detail-hold"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "within-look movement continuity"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-character-focus"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "location-context",
+        "studio-environment"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "brand-close",
+        "opening-echo"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "fashion-positive"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "visual-hook",
+        "immediate-impact"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "preferred",
+      "useWhen": [
+        "hook-to-first-look"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "neutral",
+      "useWhen": [
+        "transition-energy-shift"
+      ],
+      "avoidWhen": [
+        "detail-closeup",
+        "brand-close"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "music-led-collection"
+      ],
+      "avoidWhen": [
+        "voiceover",
+        "dialogue"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "key-look-reveal",
+        "brand-close"
+      ],
+      "avoidWhen": [
+        "fast-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-reveal",
+        "post-brand"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-angle-runway"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg"
+    ],
+    "notes": "High-quality fabric capture requires good lighting. Multiple angles per look recommended."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Present garments as worn, moving outfits rather than flat product shots",
+      "Maintain styling continuity across looks (same palette story)",
+      "Convert browsing into collection discovery with a shop CTA"
+    ],
+    "audience": "Style-led shoppers evaluating fit, movement and styling combinations on mobile",
+    "storytellingApproach": "Editorial runway walk-through: full-look entrance → movement/fabric passage → detail macro → styled pairing → collection tableau. The garment in motion is the argument.",
+    "emotionalProgression": "Intrigue (entrance) → desire (fabric/movement) → identification (styled pairing) → intent (collection + CTA)",
+    "visualReferences": [
+      "runway show opening walks",
+      "fashion editorial film lookbooks",
+      "street-style movement lookbooks"
+    ],
+    "mistakesToAvoid": [
+      "Static mannequin-style product shots with no garment movement",
+      "Inconsistent styling/lighting between looks in one collection",
+      "Cropping garments at 9:16 without recomposing full-body framing"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Vertical 9:16 master with full-body safe framing (head-to-toe inside margins), plus 4:5 and 16:9 derivatives that reframe rather than crop.",
+    "sequenceOrganization": "One Sequence per look; look order follows the collection story in the EditorialPlan beats, with matching transitions between looks.",
+    "reusableComponents": [
+      "LookCard (garment name/price lower-third)",
+      "FabricZoom (detail macro push-in)",
+      "CollectionTableau (grid end-card of all looks)"
+    ],
+    "timingStrategy": "Walk-cycle timing: cuts on stride/turn moments; detail macros hold ≥1.5s so fabric texture reads at mobile size.",
+    "typography": "Minimal editorial typography: look names and prices only, high-fashion tracking, never over the garment focal area.",
+    "transitions": "Match cuts on stride/turn points between looks; no wipes across garments.",
+    "animation": "Slow push-ins and gentle parallax between model and background layers; no warping of garments.",
+    "audioIntegration": "Runway-style music bed with beat-aligned look changes; fabric/rustle foley under detail macros.",
+    "responsiveLayout": "Full-body subject centered with headroom/footroom protected for 9:16 UI overlays (bottom 20% kept clear).",
+    "renderingConsiderations": "Render at native source resolution before downscale; avoid browser blur filters over fabric detail macro shots."
+  }
+}

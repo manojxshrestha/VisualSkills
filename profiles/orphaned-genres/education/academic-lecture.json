@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "education/academic-lecture",
+  "displayName": "Academic Lectures & Conference Talks",
+  "categoryId": "education",
+  "phase": 8,
+  "toneValues": ["scholarly", "rigorous", "structured", "evidence-based", "intellectual"],
+  "visualLanguage": {
+    "composition": "lecture-hall",
+    "framing": "speaker-and-slides",
+    "colourPalette": "institutional",
+    "lightingApproach": "stage-lighting"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 10, "type": "research-question" },
+    "informationDensity": "very-high",
+    "credibilitySignals": ["credentials", "citations", "methodology", "data", "peer-recognition", "institutional-affiliation"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9"],
+    "safeZoneMargins": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 600, "maxSeconds": 7200, "optimalSeconds": 2700 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.8,
+      "beats": [
+        { "id": "title", "purpose": "hook", "targetShare": 0.02, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["cold-open", "establishing-shot"], "prohibitedTechniques": [] },
+        { "id": "outline", "purpose": "setup", "targetShare": 0.03, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["continuity-editing", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "background", "purpose": "problem", "targetShare": 0.1, "minSeconds": 60, "maxSeconds": 300, "requiredTechniques": ["continuity-editing", "montage", "match-cut"], "prohibitedTechniques": ["jump-cut"] },
+        { "id": "methodology", "purpose": "demo", "targetShare": 0.15, "minSeconds": 120, "maxSeconds": 480, "requiredTechniques": ["continuity-editing", "j-cut", "l-cut"], "prohibitedTechniques": [] },
+        { "id": "results", "purpose": "solution", "targetShare": 0.25, "minSeconds": 180, "maxSeconds": 720, "requiredTechniques": ["continuity-editing", "match-cut", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "discussion", "purpose": "benefits", "targetShare": 0.15, "minSeconds": 120, "maxSeconds": 480, "requiredTechniques": ["continuity-editing", "callback", "reaction-shot"], "prohibitedTechniques": [] },
+        { "id": "conclusion", "purpose": "reinforce", "targetShare": 0.1, "minSeconds": 60, "maxSeconds": 180, "requiredTechniques": ["emotional-pause", "callback", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "future", "purpose": "cta", "targetShare": 0.05, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["strategic-silence", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "acknowledgments", "purpose": "brand-close", "targetShare": 0.05, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["callback", "straight-cut"], "prohibitedTechniques": [] },
+        { "id": "qa", "purpose": "brand-close", "targetShare": 0.1, "minSeconds": 60, "maxSeconds": 600, "requiredTechniques": ["straight-cut", "shot-reverse-shot"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["title", "outline", "background", "methodology", "results", "discussion", "conclusion", "future", "acknowledgments", "qa"],
+  "hookTypes": ["research-question", "paradigm-challenge", "surprising-finding", "open-problem"],
+  "ctaStyles": ["read-paper", "cite-work", "collaborate", "fund-research", "join-lab", "ask-question"],
+  "visualStyles": ["speaker-stage", "slide-content", "data-visualization", "equation", "diagram", "reference-list"],
+  "shotTypes": [
+    { "type": "speaker-stage", "purpose": "title", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "title-slide", "purpose": "title", "required": true, "durationGuidance": { "minFrames": 180, "maxFrames": 540, "optimalFrames": 300 } },
+    { "type": "outline-slide", "purpose": "outline", "required": true, "durationGuidance": { "minFrames": 180, "maxFrames": 540, "optimalFrames": 300 } },
+    { "type": "content-slide", "purpose": "background", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "data-slide", "purpose": "results", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "equation-slide", "purpose": "methodology", "required": false, "durationGuidance": { "minFrames": 180, "maxFrames": 540, "optimalFrames": 300 } },
+    { "type": "reference-slide", "purpose": "discussion", "required": false, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "acknowledgments-slide", "purpose": "acknowledgments", "required": true, "durationGuidance": { "minFrames": 180, "maxFrames": 540, "optimalFrames": 300 } },
+    { "type": "qa-session", "purpose": "qa", "required": false, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 10,
+    "cutawayOpportunities": ["experiment-footage", "simulation", "archive-footage", "collaborator", "lab-environment"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["slide", "fade", "j-cut", "l-cut"],
+    "avoid": ["wipe", "push", "zoom", "dissolve", "jump-cut", "speed-ramp"]
+  },
+  "averageSceneSeconds": 45,
+  "maximumSceneSeconds": 180,
+  "cutDensityRange": { "minCutsPerMinute": 1, "maxCutsPerMinute": 5 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "complex-derivation", "reason": "Mathematical comprehension" },
+      { "purpose": "data-interpretation", "reason": "Evidence evaluation" },
+      { "purpose": "theoretical-argument", "reason": "Logical processing" }
+    ]
+  },
+  "musicRole": "none",
+  "energyCurveShape": "flat",
+  "sfxDensity": "none",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 30, "placement": "pre-hook" },
+    { "purpose": "section-transition", "minDurationFrames": 60, "placement": "transition" },
+    { "purpose": "complex-slide", "minDurationFrames": 120, "placement": "post-reveal" },
+    { "purpose": "qa-thinking", "minDurationFrames": 60, "placement": "transition" }
+  ],
+  "duckingRules": { "enabled": false, "depthDb": 0, "attackFrames": 0, "releaseFrames": 0, "onlyDuringDialogue": false },
+  "motionIdentityRef": "explainer-diagram",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-slide",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 20
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "academic-institutional",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    { "type": "speaker-footage", "description": "Multi-camera speaker footage", "minCount": 1, "tags": ["speaker", "lecture", "multi-cam"] },
+    { "type": "slide-deck", "description": "Full lecture slides (PDF/Keynote/PowerPoint)", "minCount": 50, "tags": ["slides", "content", "visuals"] },
+    { "type": "paper-pdf", "description": "Associated paper/preprint", "minCount": 1, "tags": ["paper", "publication", "reference"] },
+    { "type": "data-assets", "description": "Raw data, figures, supplementary materials", "minCount": 10, "tags": ["data", "figures", "supplementary"] },
+    { "type": "brand-assets", "description": "Institution logo, conference branding", "minCount": 1, "tags": ["institution", "conference", "branding"] }
+  ],
+  "deliveryAspects": ["16:9"],
+  "platformOverrides": {
+    "youtube": { "aspectRatio": "16:9", "maxDurationSeconds": 7200, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "conference-archive": { "aspectRatio": "16:9", "maxDurationSeconds": 7200, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "university-portal": { "aspectRatio": "16:9", "maxDurationSeconds": 7200, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-citations-accurate", "description": "All citations accurate and verifiable", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-data-integrity", "description": "Data presented accurately, no cherry-picking", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-methodology-clear", "description": "Methodology reproducible from presentation", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-slides-readable", "description": "Slides readable at 720p (equations, small text)", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-speaker-credible", "description": "Speaker credentials and affiliation verified", "severity": "error", "detector": "validate-claims" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["speaker-segments", "slide-transitions", "section-boundaries"], "avoidWhen": [] },
+    "match-cut": { "preference": "required", "useWhen": ["speaker-to-slide", "concept-to-data", "theory-to-evidence"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["lecture-continuity", "intellectual-flow"] },
+    "j-cut": { "preference": "required", "useWhen": ["voiceover-leads-slide", "explanation-over-visual"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["slide-holds-under-explanation", "data-dwell", "reference-scan"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-speaker"] },
+    "parallel-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-thread"] },
+    "montage": { "preference": "neutral", "useWhen": ["evidence-cascade", "literature-review", "collaborator-credits"], "avoidWhen": ["core-argument"] },
+    "rhythmic-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["dialogue-led", "scholarly"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["argument-flow", "lecture-continuity", "speaker-presence"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "neutral", "useWhen": ["audience-reaction", "qa-interaction", "colleague-nod"], "avoidWhen": ["lecture-only"] },
+    "establishing-shot": { "preference": "required", "useWhen": ["lecture-hall", "institution", "conference-venue"], "avoidWhen": [] },
+    "shot-reverse-shot": { "preference": "preferred", "useWhen": ["qa-session", "panel-discussion", "interview"], "avoidWhen": ["lecture-monologue"] },
+    "callback": { "preference": "required", "useWhen": ["hypothesis-revisited", "outline-echoed", "introduction-conclusion-mirror"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["hypothesis-build-up", "surprising-result"], "avoidWhen": ["evidence-presentation"] },
+    "cold-open": { "preference": "required", "useWhen": ["research-question", "paradigm-challenge"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["question-to-investigation", "challenge-to-evidence"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["scholarly-pace", "comprehension"] },
+    "beat-synced-montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["no-music", "academic"] },
+    "emotional-pause": { "preference": "required", "useWhen": ["key-finding", "paradigm-shift", "implication", "future-direction"], "avoidWhen": ["routine-results"] },
+    "strategic-silence": { "preference": "preferred", "useWhen": ["data-absorption", "equation-reading", "transition-sections", "qa-pause"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "required", "useWhen": ["speaker-wide-tight", "speaker-slides", "audience-reaction"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": ["ffmpeg", "davinci-resolve", "multi-cam-setup"],
+    "notes": "Multi-camera essential (speaker + slides + audience). High-res slide capture critical for equations/data. Long duration - efficient editing workflow needed. Caption accuracy for accessibility. Chapter markers for navigation."
+  }
+}

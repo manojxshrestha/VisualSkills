@@ -1,0 +1,842 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "film/3d-cgi-vfx",
+  "displayName": "3D / CGI & VFX Compositing Edits",
+  "categoryId": "film",
+  "phase": 8,
+  "toneValues": [
+    "technical",
+    "showcase",
+    "photorealistic",
+    "stylized",
+    "pipeline-aware"
+  ],
+  "visualLanguage": {
+    "composition": "asset-centered",
+    "framing": "turntable-breakdown",
+    "colourPalette": "linear-academy",
+    "lightingApproach": "hdri-studio"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 5,
+      "type": "hero-asset"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "wireframe",
+      "breakdown",
+      "render-passes",
+      "software-shown",
+      "pipeline-transparent"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "1:1",
+      "4:3"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 30,
+      "maxSeconds": 300,
+      "optimalSeconds": 90
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "technical",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 1.0,
+      "beats": [
+        {
+          "id": "hero",
+          "purpose": "hook",
+          "targetShare": 0.15,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "cold-open",
+            "emotional-pause",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "breakdown",
+          "purpose": "demo",
+          "targetShare": 0.55,
+          "minSeconds": 15,
+          "maxSeconds": 200,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut",
+            "j-cut",
+            "l-cut",
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "process",
+          "purpose": "benefits",
+          "targetShare": 0.2,
+          "minSeconds": 10,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "montage",
+            "match-cut",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "integration-check",
+          "purpose": "reinforce",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "continuity-editing"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "demo",
+    "cta"
+  ],
+  "hookTypes": [
+    "hero-asset",
+    "before-after",
+    "simulation-reveal",
+    "breakdown-tease",
+    "technical-flex"
+  ],
+  "ctaStyles": [
+    "hire-artist",
+    "buy-asset",
+    "tutorial",
+    "breakdown-video",
+    "portfolio",
+    "contact"
+  ],
+  "visualStyles": [
+    "beauty-render",
+    "wireframe",
+    "clay-render",
+    "pass-breakdown",
+    "simulation",
+    "turntable",
+    "camera-path",
+    "node-graph"
+  ],
+  "shotTypes": [
+    {
+      "type": "hero-beauty",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "turntable",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "wireframe-overlay",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "pass-breakdown",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "simulation-clip",
+      "purpose": "demo",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "node-graph",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "software-ui",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "contact-screen",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "plate-establishing",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "hero-effect",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "composite-resolve",
+      "purpose": "resolution",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 6,
+    "cutawayOpportunities": [
+      "topology",
+      "uv-layout",
+      "shader-network",
+      "rig-controls",
+      "sim-parameters",
+      "render-stats"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "dissolve",
+      "slide",
+      "cut"
+    ],
+    "avoid": [
+      "wipe",
+      "push",
+      "zoom",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 5,
+  "maximumSceneSeconds": 15,
+  "cutDensityRange": {
+    "minCutsPerMinute": 8,
+    "maxCutsPerMinute": 25
+  },
+  "rhythmProfile": {
+    "type": "music-driven",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "wireframe-reveal",
+        "reason": "Technical clarity"
+      },
+      {
+        "purpose": "pass-isolation",
+        "reason": "Component view"
+      },
+      {
+        "purpose": "node-graph-read",
+        "reason": "Complexity"
+      }
+    ]
+  },
+  "musicRole": "bed",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "pass-transition",
+      "minDurationFrames": 30,
+      "placement": "transition"
+    },
+    {
+      "purpose": "wireframe-hold",
+      "minDurationFrames": 30,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "pre-cta",
+      "minDurationFrames": 20,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 20,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "typewriter",
+    "maxWordsPerFrame": 6
+  },
+  "titleStyle": {
+    "style": "technical-branded",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "technical-spec",
+    "animation": "slide",
+    "background": "semi-transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "linear-srgb",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "beauty-renders",
+      "description": "Final beauty passes (EXR, 16/32-bit, ACES)",
+      "minCount": 1,
+      "tags": [
+        "beauty",
+        "exr",
+        "aces",
+        "16bit",
+        "32bit",
+        "final"
+      ]
+    },
+    {
+      "type": "render-passes",
+      "description": "AO, normal, depth, motion vector, cryptomatte, etc.",
+      "minCount": 8,
+      "tags": [
+        "passes",
+        "ao",
+        "normal",
+        "depth",
+        "motion-vector",
+        "cryptomatte",
+        "exr"
+      ]
+    },
+    {
+      "type": "wireframe-playblasts",
+      "description": "Viewport captures, wireframe, clay, topology",
+      "minCount": 5,
+      "tags": [
+        "wireframe",
+        "clay",
+        "topology",
+        "playblast",
+        "viewport",
+        "turntable"
+      ]
+    },
+    {
+      "type": "simulation-caches",
+      "description": "Flipbook/playblasts of sims (fluid, cloth, particle)",
+      "minCount": 3,
+      "tags": [
+        "simulation",
+        "fluid",
+        "cloth",
+        "particle",
+        "flipbook",
+        "cache"
+      ]
+    },
+    {
+      "type": "project-files",
+      "description": "Scene files, node graphs, shader networks (blend, hip, max, c4d)",
+      "minCount": 1,
+      "tags": [
+        "project",
+        "scene",
+        "nodes",
+        "shaders",
+        "rig",
+        "software"
+      ]
+    },
+    {
+      "type": "reference-plates",
+      "description": "Live-action plates, HDRI, matchmove data (if comp)",
+      "minCount": 3,
+      "tags": [
+        "plates",
+        "hdri",
+        "matchmove",
+        "tracking",
+        "camera",
+        "live-action"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "1:1",
+    "4:3"
+  ],
+  "platformOverrides": {
+    "artstation": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 120,
+      "captionStyle": "technical",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 300,
+      "captionStyle": "technical",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram": {
+      "aspectRatio": "1:1",
+      "maxDurationSeconds": 60,
+      "captionStyle": "technical",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "linkedin": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 180,
+      "captionStyle": "technical",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-color-space",
+      "description": "ACES/linear color space maintained throughout",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-pass-integrity",
+      "description": "All render passes present and aligned",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-frame-rate",
+      "description": "Consistent frame rate (no mixed fps)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-naming-convention",
+      "description": "Asset/pass naming follows pipeline convention",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-software-credits",
+      "description": "Software/tools credited per license terms",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-light-match",
+      "description": "CG light direction/colour match plate at every integration point",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-edge-integrity",
+      "description": "No matte lines, haloing, or grain mismatch at composite edges",
+      "severity": "error",
+      "detector": "validate-inspection"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "pass-transitions",
+        "view-changes",
+        "breakdown-steps",
+        "process-sequence"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "plate-to-CG shape matches"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "technical-clarity",
+        "pipeline-flow",
+        "professional"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "narration-leads",
+        "pass-audio-cue",
+        "sim-sound",
+        "ui-interaction"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-holds",
+        "pass-study",
+        "node-graph-read",
+        "wireframe-detail"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-asset",
+        "variant-comparison",
+        "lod-levels",
+        "before-after"
+      ],
+      "avoidWhen": [
+        "single-asset"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-pass-simultaneous",
+        "comparison-grid"
+      ],
+      "avoidWhen": [
+        "sequential-breakdown"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "pass-cascade",
+        "asset-variants",
+        "lod-sequence",
+        "sim-stages",
+        "process-steps"
+      ],
+      "avoidWhen": [
+        "hero-beauty",
+        "deep-dive"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "turntable-rhythm",
+        "music-bed",
+        "loop-sequence"
+      ],
+      "avoidWhen": [
+        "technical",
+        "narration",
+        "variable-pace"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "plate/action continuity under effects"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-characters",
+        "technical",
+        "asset-focused"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "scene-reveal",
+        "environment",
+        "scale",
+        "context"
+      ],
+      "avoidWhen": [
+        "asset-isolated",
+        "studio"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-dialogue",
+        "technical",
+        "non-narrative"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "hero-returns",
+        "opening-pass-returns",
+        "final-beauty"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "technical",
+        "clear",
+        "educational"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "hero-beauty",
+        "simulation-result",
+        "impressive-render"
+      ],
+      "avoidWhen": [
+        "slow-process",
+        "tutorial"
+      ]
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-to-breakdown",
+        "result-to-process"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "preferred",
+      "useWhen": [
+        "effect acceleration into hero moment"
+      ],
+      "avoidWhen": [
+        "contact frames"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "neutral",
+      "useWhen": [
+        "turntable",
+        "pass-loop",
+        "music-section"
+      ],
+      "avoidWhen": [
+        "narration",
+        "technical",
+        "breakdown"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "technical",
+        "informational",
+        "showcase"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pass-isolation",
+        "wireframe-reveal",
+        "complex-node",
+        "pre-cta"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "preferred",
+      "useWhen": [
+        "beauty-wireframe",
+        "pass-comparison",
+        "viewport-render",
+        "multi-angle-turntable"
+      ],
+      "avoidWhen": [
+        "single-view"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": true,
+    "memoryIntensive": true,
+    "externalTools": [
+      "blender",
+      "houdini",
+      "maya",
+      "cinema4d",
+      "nuke",
+      "after-effects",
+      "davinci-resolve",
+      "deadline"
+    ],
+    "notes": "ACES color pipeline. EXR multi-pass workflow. High bit depth. Render farm integration. Version control for scenes. Software version locking. Plugin compatibility. Large file transfer. Multiple delivery formats (MP4, ProRes, EXR seq). Turntable rig standardization."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Integrate generated/CG elements so lighting and motion match the plate",
+      "Keep the hero effect readable before the spectacle around it",
+      "Finish with clean edges, matched grain and motion blur"
+    ],
+    "audience": "Viewers who forgive stylization but never mismatched light or floating elements",
+    "storytellingApproach": "Effect-as-story-beat: plate establishes reality → integration build (tracking/matchmove) → hero effect moment → composite resolve. Each effect beat must change the scene, not decorate it.",
+    "emotionalProgression": "Belief (plate) → wonder (integration) → awe (hero moment) → seamless return",
+    "visualReferences": [
+      "invisible-effects compositing reels",
+      "matchmove-integrated CG films",
+      "2.5D parallax composite work"
+    ],
+    "mistakesToAvoid": [
+      "CG elements with mismatched light direction/colour temperature",
+      "Missing contact shadows or interaction occlusion",
+      "Render noise/grain mismatch against the plate"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Layered Composition: plate Sequence base, CG/VFX element Sequences, grade/finish pass as final Sequence; alpha elements rendered as separate assets where transparency is needed.",
+    "sequenceOrganization": "Effect-beat Sequences from the EditorialPlan with explicit tracking-data handoffs; hero effect Sequence protected in revisions.",
+    "reusableComponents": [
+      "TrackedInsert (camera-tracked CG element)",
+      "MaskReveal (rotoscoped subject pass)",
+      "ParallaxStack (layered depth composite)",
+      "GrainMatch (plate-matched grain overlay)"
+    ],
+    "timingStrategy": "Effect reveals synced to action peaks in the plate (AudioAnalysis onsets where rhythmic); contact frames held for readability.",
+    "typography": "In-world text only via tracked inserts; UI supers minimal and outside the composite area.",
+    "transitions": "Match-based transitions inside composites; hard cuts only at plate boundaries.",
+    "animation": "Camera-matched CG animation; speed effects via frame mapping at native fps (no frame blending).",
+    "audioIntegration": "Production audio primary; designed whoosh/impact layers synced to effect apex frames; loudness normalized after composite lock.",
+    "responsiveLayout": "Composites framed for the master aspect; derivatives re-render from layered sources, never crop-baked composites blindly.",
+    "renderingConsiderations": "GPU/CPU note: heavy 3D renders may use hardware acceleration where verified (Phase 7 registry); Remotion composites via @remotion/three require that package — declare it as a capability dependency, never assume it. Pre-render heavy CG elements as media assets for iteration speed."
+  }
+}

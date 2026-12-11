@@ -1,0 +1,681 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/digital-signage",
+  "displayName": "Digital Signage & Billboards",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": [
+    "bold",
+    "clear",
+    "instant-readable",
+    "brand-dominant",
+    "action-oriented"
+  ],
+  "visualLanguage": {
+    "composition": "hero-focused",
+    "framing": "center-dominant",
+    "colourPalette": "high-contrast-brand",
+    "lightingApproach": "studio-controlled"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "instant",
+    "hookTiming": {
+      "withinSeconds": 1,
+      "type": "visual-impact"
+    },
+    "informationDensity": "very-low",
+    "credibilitySignals": [
+      "brand-recognition",
+      "clear-offer",
+      "legible-distance",
+      "motion-appropriate",
+      "loop-seamless"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "4:3",
+      "custom"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 5,
+      "bottomPercent": 5,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 5,
+      "maxSeconds": 30,
+      "optimalSeconds": 15
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "none",
+      "syncToleranceFrames": 0
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 1.0,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "message",
+          "purpose": "demo",
+          "targetShare": 0.6,
+          "minSeconds": 3,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "straight-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": [
+            "j-cut",
+            "l-cut",
+            "emotional-pause"
+          ]
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "offer-detail",
+          "purpose": "demo",
+          "targetShare": 0.2,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "continuity-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "wayfinding",
+          "purpose": "cta",
+          "targetShare": 0.2,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "cta"
+  ],
+  "hookTypes": [
+    "visual-impact",
+    "bold-statement",
+    "product-reveal",
+    "offer-highlight",
+    "brand-mark"
+  ],
+  "ctaStyles": [
+    "visit-url",
+    "qr-code",
+    "text-code",
+    "app-download",
+    "location",
+    "phone"
+  ],
+  "visualStyles": [
+    "hero-product",
+    "bold-typography",
+    "motion-graphics",
+    "brand-pattern",
+    "split-message",
+    "countdown"
+  ],
+  "shotTypes": [
+    {
+      "type": "hero-frame",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "message-frame",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "cta-frame",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 150,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "impact-frame",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "detail-proof",
+      "purpose": "demo",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "loop-restart",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 1,
+    "cutawayOpportunities": [],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "slide",
+      "push"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "wipe",
+      "zoom",
+      "cut",
+      "match"
+    ]
+  },
+  "averageSceneSeconds": 5,
+  "maximumSceneSeconds": 15,
+  "cutDensityRange": {
+    "minCutsPerMinute": 2,
+    "maxCutsPerMinute": 8
+  },
+  "rhythmProfile": {
+    "type": "music-driven",
+    "beatSyncPreference": "loop-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "key-message",
+        "reason": "Readability"
+      },
+      {
+        "purpose": "cta-display",
+        "reason": "Action clarity"
+      }
+    ]
+  },
+  "musicRole": "bed",
+  "energyCurveShape": "flat",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "loop-point",
+      "minDurationFrames": 0,
+      "placement": "ending"
+    },
+    {
+      "purpose": "loop-rest",
+      "minDurationFrames": 15,
+      "placement": "pre-loop"
+    }
+  ],
+  "duckingRules": {
+    "enabled": false,
+    "depthDb": 0,
+    "attackFrames": 0,
+    "releaseFrames": 0,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 4
+  },
+  "titleStyle": {
+    "style": "kinetic-super",
+    "animation": "scale-pop",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "none",
+    "animation": "none",
+    "background": "none",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "brand-high-contrast",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "hero-visual",
+      "description": "Primary product/brand visual (4K+)",
+      "minCount": 1,
+      "tags": [
+        "hero",
+        "product",
+        "brand",
+        "4k",
+        "key-visual"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Logo, tagline, brand guidelines, fonts",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "tagline",
+        "guidelines",
+        "fonts"
+      ]
+    },
+    {
+      "type": "motion-graphics",
+      "description": "Animated elements, transitions, particles",
+      "minCount": 5,
+      "tags": [
+        "motion",
+        "graphics",
+        "animation",
+        "particles",
+        "transitions"
+      ]
+    },
+    {
+      "type": "offer-details",
+      "description": "Price, promo code, dates, terms",
+      "minCount": 1,
+      "tags": [
+        "offer",
+        "price",
+        "promo",
+        "dates",
+        "terms",
+        "legal"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "4:3",
+    "custom"
+  ],
+  "platformOverrides": {
+    "indoor-led": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 15,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "outdoor-billboard": {
+      "aspectRatio": "custom",
+      "maxDurationSeconds": 10,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 3,
+        "bottomPercent": 3,
+        "leftPercent": 3,
+        "rightPercent": 3
+      }
+    },
+    "transit": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 30,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "retail-display": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 30,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-legibility-distance",
+      "description": "Text readable at intended viewing distance",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-loop-seamless",
+      "description": "First and last frame match for seamless loop",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-compliance",
+      "description": "Colors, fonts, logo usage per brand guidelines",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-safe-zones",
+      "description": "Content within display safe zones (no bezel cutoff)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-motion-limits",
+      "description": "Motion within display refresh/response limits",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-distance-legibility",
+      "description": "Main message legible at specified viewing distance (type size check)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-loop-seam",
+      "description": "First/last loop frames match; no black flash at seam",
+      "severity": "error",
+      "detector": "validate-inspection"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "loop message changes"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "instant-read",
+        "no-narrative"
+      ]
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "professional",
+        "brand-quality"
+      ]
+    },
+    "j-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-audio",
+        "instant-cut"
+      ]
+    },
+    "l-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-audio",
+        "instant-cut"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-message"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-message"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "feature-cascade",
+        "product-angles",
+        "benefit-stack"
+      ],
+      "avoidWhen": [
+        "single-message"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "music-loop",
+        "animation-rhythm"
+      ],
+      "avoidWhen": [
+        "static-display"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "discrete-frames",
+        "no-narrative"
+      ]
+    },
+    "reaction-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-people",
+        "brand-focused"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "instant-impact"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "loop return to impact frame"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "instant-clarity"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "immediate-impact",
+        "hero-visual"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "neutral",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-narrative-arc"
+      ]
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "large-panel motion — comfort and legibility"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "neutral",
+      "useWhen": [
+        "animation-loop",
+        "music-sync"
+      ],
+      "avoidWhen": [
+        "static"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "instant-read",
+        "action-oriented"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "neutral",
+      "useWhen": [
+        "cta-hold",
+        "brand-mark"
+      ],
+      "avoidWhen": [
+        "continuous-loop"
+      ]
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-layout"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": true,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg",
+      "after-effects",
+      "motion-graphics",
+      "display-calibration"
+    ],
+    "notes": "Display specs critical (resolution, aspect, bezel, refresh). Loop seamless mandatory. Legibility at distance. Brand compliance strict. No audio typically. Motion limits for display tech. Multiple aspect ratios from single project. Color calibration for display."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Communicate one message at viewing distance in under 3 seconds",
+      "Survive bright ambient light and off-axis viewing",
+      "Loop seamlessly with no visible restart or black flash"
+    ],
+    "audience": "Passers-by at 3–30 meters who were not seeking the content",
+    "storytellingApproach": "Single-message loop: impact frame (offer/wayfinding) → supporting proof/detail → return to impact frame. No arcs, no cliffhangers — instant comprehension every loop.",
+    "emotionalProgression": "Attention capture → comprehension → action prompt (repeat each loop)",
+    "visualReferences": [
+      "retail digital signage loops",
+      "transit information displays",
+      "trade-show loop wall content"
+    ],
+    "mistakesToAvoid": [
+      "Fine print below legibility at viewing distance",
+      "Motion so fast it reads as flicker on large panels",
+      "Loop seams/black frames between iterations"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Loop Composition at exact panel resolution (config-driven), designed distance-first: one message hierarchy per screen.",
+    "sequenceOrganization": "Loop Sequences sized to divide the total loop duration evenly; first/last frames match for a seamless restart.",
+    "reusableComponents": [
+      "ImpactFrame (hero offer/message)",
+      "WayfindingArrow (animated directional cue)",
+      "LoopBadge (rotating secondary offers)"
+    ],
+    "timingStrategy": "Hold each message ≥3s (distance-adjusted); transitions ≤0.5s; loop seam frame-perfect.",
+    "typography": "Extra-large type with extreme contrast; minimum character height derived from viewing distance (≥1% of screen height per 3m).",
+    "transitions": "Hard cuts or 6-frame fades only; motion must never strobe on large panels.",
+    "animation": "Slow drifts and arrow pulses only; no rapid zooms (motion sickness/comfort at scale).",
+    "audioIntegration": "Usually silent by design; if audio-equipped, looped bed at low level with no narration dependence (message must read muted).",
+    "responsiveLayout": "Panel-native composition (no generic aspect assumptions); safe margins ≥5% for bezel crop variations.",
+    "renderingConsiderations": "Render at panel native resolution/fps; verify loop seam in inspection (first/last frame hash comparison)."
+  }
+}

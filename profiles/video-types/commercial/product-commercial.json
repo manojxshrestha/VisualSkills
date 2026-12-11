@@ -1,0 +1,940 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "commercial/product-commercial",
+  "displayName": "Product Commercials & Showcase Ads",
+  "categoryId": "commercial",
+  "phase": 8,
+  "toneValues": [
+    "premium",
+    "cinematic",
+    "aspirational",
+    "polished",
+    "confident",
+    "sophisticated"
+  ],
+  "visualLanguage": {
+    "composition": "centered-hero",
+    "framing": "tight-product",
+    "colourPalette": "brand-driven",
+    "lightingApproach": "studio-controlled"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 1.5,
+      "type": "visual"
+    },
+    "informationDensity": "moderate",
+    "credibilitySignals": [
+      "specs-on-screen",
+      "real-footage",
+      "macro-detail",
+      "material-texture"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 10,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 15,
+      "maxSeconds": 90,
+      "optimalSeconds": 30
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "burned-in",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "problem-solution",
+      "weight": 0.6,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "cold-open",
+            "match-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "multicam-edit"
+          ]
+        },
+        {
+          "id": "problem",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": [
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "solution",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "match-cut",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "demo",
+          "purpose": "demo",
+          "targetShare": 0.25,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "cross-cutting"
+          ]
+        },
+        {
+          "id": "benefits",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "montage",
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": [
+            "j-cut",
+            "l-cut"
+          ]
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": [
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "brand-close",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        }
+      ]
+    },
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.3,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "match-cut",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.3,
+          "minSeconds": 6,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "hero-journey",
+      "weight": 0.1,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.25,
+          "minSeconds": 5,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.25,
+          "minSeconds": 5,
+          "maxSeconds": 12,
+          "requiredTechniques": [
+            "continuity-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "problem",
+    "solution",
+    "demo",
+    "benefits",
+    "social-proof",
+    "cta",
+    "brand-close"
+  ],
+  "hookTypes": [
+    "visual",
+    "cold-open",
+    "before-after",
+    "statistic",
+    "bold-claim"
+  ],
+  "ctaStyles": [
+    "direct",
+    "trial",
+    "demo",
+    "learn-more",
+    "purchase",
+    "pre-order"
+  ],
+  "visualStyles": [
+    "cinematic",
+    "macro-photography",
+    "studio-lighting",
+    "clean-minimal",
+    "premium-material"
+  ],
+  "shotTypes": [
+    {
+      "type": "hero-product",
+      "purpose": "solution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "macro-detail",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 60,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "material-closeup",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "product-in-use",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "establishing-environment",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "feature-callout",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "lifestyle-context",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "brand-logo",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "turntable-rotate",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 240,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "in-use-lifestyle",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "scale-comparison",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 3,
+    "cutawayOpportunities": [
+      "material-texture",
+      "light-play",
+      "movement-detail",
+      "interface-closeup"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "match",
+    "secondary": [
+      "cut",
+      "dissolve",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 4.5,
+  "maximumSceneSeconds": 12,
+  "cutDensityRange": {
+    "minCutsPerMinute": 15,
+    "maxCutsPerMinute": 40
+  },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "downbeat",
+    "antiBeatMoments": [
+      {
+        "purpose": "product-reveal",
+        "reason": "Hold on hero shot for emotional impact"
+      },
+      {
+        "purpose": "brand-close",
+        "reason": "Let logo breathe without rhythmic pressure"
+      }
+    ]
+  },
+  "musicRole": "foundation",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "product-reveal-silence",
+      "minDurationFrames": 10,
+      "placement": "pre-cta"
+    },
+    {
+      "purpose": "brand-close-tail",
+      "minDurationFrames": 30,
+      "placement": "ending"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 18,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 6
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "cinematic-commercial",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "hero-product-shot",
+      "description": "Premium hero shot of product on clean background",
+      "minCount": 1,
+      "tags": [
+        "hero",
+        "product",
+        "studio"
+      ]
+    },
+    {
+      "type": "macro-detail-shots",
+      "description": "Extreme close-ups showing material, texture, finish",
+      "minCount": 3,
+      "tags": [
+        "macro",
+        "detail",
+        "texture"
+      ]
+    },
+    {
+      "type": "product-in-use",
+      "description": "Product being used in intended environment",
+      "minCount": 2,
+      "tags": [
+        "lifestyle",
+        "in-use",
+        "context"
+      ]
+    },
+    {
+      "type": "establishing-environment",
+      "description": "Wide shot of environment setting the mood",
+      "minCount": 1,
+      "tags": [
+        "establishing",
+        "environment",
+        "mood"
+      ]
+    },
+    {
+      "type": "brand-logo-animation",
+      "description": "Animated logo with sonic branding",
+      "minCount": 1,
+      "tags": [
+        "logo",
+        "animation",
+        "brand"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "platformOverrides": {
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube-ads": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 60,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "connected-tv": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 30,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 3,
+        "rightPercent": 3
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-hero-shot-present",
+      "description": "Hero product shot exists and meets quality threshold",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-macro-coverage",
+      "description": "Minimum 3 macro detail shots present",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-logo-animation",
+      "description": "Brand logo animation present at close",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-color-continuity",
+      "description": "Color palette consistent across shots",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-product-visibility",
+      "description": "Product clearly visible in >80% of runtime",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-claim-accuracy",
+      "description": "On-screen specs match verified claims",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-safe-zone",
+      "description": "All text/graphics within platform safe zones",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-hero-legibility",
+      "description": "Hero product readable at thumbnail size in first 3 seconds",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-crop-safety",
+      "description": "Product edges and logo survive 9:16 and 1:1 crops",
+      "severity": "error",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "fast-paced-demo"
+      ],
+      "avoidWhen": [
+        "hero-reveal",
+        "brand-close"
+      ]
+    },
+    "match-cut": {
+      "preference": "required",
+      "useWhen": [
+        "material-to-detail macro joins",
+        "colorway-to-colorway transitions"
+      ],
+      "avoidWhen": [
+        "no shared edge/shape between shots"
+      ]
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "premium product presentation — reads cheap"
+      ]
+    },
+    "j-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "dialogue-led-sections"
+      ],
+      "avoidWhen": [
+        "music-led-montage"
+      ]
+    },
+    "l-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "dialogue-led-sections"
+      ],
+      "avoidWhen": [
+        "music-led-montage"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-product-story"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-product-focus"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "benefits-sequence",
+        "lifestyle-montage"
+      ],
+      "avoidWhen": [
+        "hero-product-reveal"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "preferred",
+      "useWhen": [
+        "music-bed-present",
+        "feature-callouts"
+      ],
+      "avoidWhen": [
+        "dialogue-heavy"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "product-in-use",
+        "demo-sequence"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "solution-reveal",
+        "benefit-landing"
+      ],
+      "avoidWhen": [
+        "pure-product-shot"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "opening",
+        "environment-context"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "brand-close",
+        "hook-echo"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "problem-setup"
+      ],
+      "avoidWhen": [
+        "solution-phase"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "opening-hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "preferred",
+      "useWhen": [
+        "hook-to-problem"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "preferred",
+      "useWhen": [
+        "turntable settle into lockup"
+      ],
+      "avoidWhen": [
+        "hero reveal itself — keep it smooth"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "music-led-benefits"
+      ],
+      "avoidWhen": [
+        "dialogue-sections"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "product-reveal",
+        "brand-close",
+        "key-benefit"
+      ],
+      "avoidWhen": [
+        "fast-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-reveal",
+        "post-cta"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-camera-production"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg"
+    ],
+    "notes": "Standard CPU rendering sufficient. Macro shots may require focus-stacking in capture phase."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Make the product's hero qualities legible within 3 seconds",
+      "Create desire through controlled material and light reveals",
+      "End on a clean brand lockup that survives cropping"
+    ],
+    "audience": "Browsing shoppers and brand audiences who judge products visually before reading any copy",
+    "storytellingApproach": "Sculptural showcase: one continuous product-first arc — establishing beauty shot, material/detail escalation, functional demonstration, then a resolved hero lockup. The product is the protagonist; cuts serve reveal rhythm, never narrative distraction.",
+    "emotionalProgression": "Curiosity → admiration (craft/material) → desire (in-use proof) → confidence (clean close)",
+    "visualReferences": [
+      "studio turntable product films with controlled specular sweeps",
+      "premium unboxing cinematography",
+      "minimal tech-launch hero reveals"
+    ],
+    "mistakesToAvoid": [
+      "Shaky handheld framing that cheapens the product",
+      "Cutting to lifestyle footage before the hero quality is established",
+      "Crops that amputate product edges or logos in vertical deliverables"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "One Composition per aspect (16:9 master, 9:16/1:1 derivatives) built from a shared ProductSpot component; scenes are Sequences keyed to the beats of the selected EditorialPlan structure.",
+    "sequenceOrganization": "Sequence per beat with explicit from/durationInFrames from the plan recordRanges; hero reveal and lockup are separate Sequences so re-timing never breaks the end card.",
+    "reusableComponents": [
+      "ProductHero (scale/rotate reveal with specular sweep)",
+      "DetailMacro (slow push-in with focus rack)",
+      "LockupCard (brand end card with logo + CTA)"
+    ],
+    "timingStrategy": "Beat-snapped if musicRelation anchors exist (AudioAnalysis), otherwise sequential allocation by beat targetShares; hero beat front-loaded within the first 15% of runtime.",
+    "typography": "Kinetic super only for the single hero claim; otherwise static, brand-locked type with safe-area margins from platformNorms.",
+    "transitions": "Hard cuts and match cuts on material edges; fades only into/out of the lockup. Never wipe transitions across hero product frames.",
+    "animation": "Spring-based scale/rotation reveals (Remotion spring/interpolate), slow push-ins via scale transforms; no physics-heavy motion that risks frame drops at render time.",
+    "audioIntegration": "Music bed under the full spot with ducking only under voiceover if present; product 'click/thunk' SFX synced to reveal beats via Audio timing.",
+    "responsiveLayout": "Safe-zone-aware centered composition: product subject stays inside 80% center frame so 9:16 crops never amputate the hero.",
+    "renderingConsiderations": "Pre-scale source footage to delivery resolution; avoid browser-side heavy blur filters (render-time cost) — bake macro depth-of-field into source or use opacity gradients."
+  }
+}

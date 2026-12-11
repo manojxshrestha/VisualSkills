@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/real-estate-property-tour",
+  "displayName": "Real Estate & Property Tours",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": ["aspirational", "informative", "immersive", "trustworthy", "lifestyle-focused"],
+  "visualLanguage": {
+    "composition": "spatial-architectural",
+    "framing": "wide-to-detail",
+    "colourPalette": "natural-elevated",
+    "lightingApproach": "natural-golden-hour"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 3, "type": "hero-shot" },
+    "informationDensity": "high",
+    "credibilitySignals": ["accurate-layout", "real-lighting", "neighborhood-context", "feature-specifics", "measurement-graphics"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9", "9:16", "1:1"],
+    "safeZoneMargins": { "topPercent": 8, "bottomPercent": 12, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 60, "maxSeconds": 600, "optimalSeconds": 180 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.8,
+      "beats": [
+        { "id": "hero", "purpose": "hook", "targetShare": 0.1, "minSeconds": 3, "maxSeconds": 10, "requiredTechniques": ["cold-open", "establishing-shot", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "exterior", "purpose": "setup", "targetShare": 0.15, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["continuity-editing", "match-cut"], "prohibitedTechniques": [] },
+        { "id": "entry", "purpose": "solution", "targetShare": 0.1, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["match-cut", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "main-spaces", "purpose": "demo", "targetShare": 0.3, "minSeconds": 30, "maxSeconds": 120, "requiredTechniques": ["continuity-editing", "montage", "j-cut", "l-cut"], "prohibitedTechniques": ["jump-cut"] },
+        { "id": "details", "purpose": "demo", "targetShare": 0.15, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["match-cut", "montage", "rhythmic-editing"], "prohibitedTechniques": [] },
+        { "id": "outdoor", "purpose": "benefits", "targetShare": 0.1, "minSeconds": 8, "maxSeconds": 20, "requiredTechniques": ["establishing-shot", "continuity-editing"], "prohibitedTechniques": [] },
+        { "id": "neighborhood", "purpose": "reinforce", "targetShare": 0.05, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["montage", "match-cut"], "prohibitedTechniques": [] },
+        { "id": "cta", "purpose": "cta", "targetShare": 0.05, "minSeconds": 3, "maxSeconds": 10, "requiredTechniques": ["strategic-silence", "kinetic-text"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["hook", "exterior", "entry", "main-spaces", "details", "outdoor", "neighborhood", "cta"],
+  "hookTypes": ["hero-exterior", "view-reveal", "lifestyle-moment", "architectural-detail"],
+  "ctaStyles": ["schedule-showing", "contact-agent", "virtual-tour", "floor-plans", "apply-now"],
+  "visualStyles": ["cinematic-walkthrough", "drone-aerial", "architectural-detail", "lifestyle-staging", "floor-plan-graphics"],
+  "shotTypes": [
+    { "type": "hero-exterior", "purpose": "hook", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "drone-aerial", "purpose": "exterior", "required": false, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "approach-entry", "purpose": "entry", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 60 } },
+    { "type": "room-walkthrough", "purpose": "main-spaces", "required": true, "durationGuidance": { "minFrames": 120, "maxFrames": 360, "optimalFrames": 180 } },
+    { "type": "feature-detail", "purpose": "details", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 120, "optimalFrames": 60 } },
+    { "type": "outdoor-space", "purpose": "outdoor", "required": true, "durationGuidance": { "minFrames": 45, "maxFrames": 150, "optimalFrames": 90 } },
+    { "type": "neighborhood-broll", "purpose": "neighborhood", "required": false, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 60 } },
+    { "type": "floor-plan-graphic", "purpose": "cta", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } },
+    { "type": "agent-contact", "purpose": "cta", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 8,
+    "cutawayOpportunities": ["kitchen-appliances", "bathroom-fixtures", "smart-home", "storage", "view-windows", "flooring", "lighting", "hardware"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["match", "slide", "fade"],
+    "avoid": ["wipe", "push", "zoom", "dissolve", "jump-cut"]
+  },
+  "averageSceneSeconds": 8,
+  "maximumSceneSeconds": 20,
+  "cutDensityRange": { "minCutsPerMinute": 8, "maxCutsPerMinute": 20 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "room-reveal", "reason": "Let space breathe" },
+      { "purpose": "feature-detail", "reason": "Comprehension over rhythm" },
+      { "purpose": "view-moment", "reason": "Emotional impact" }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 15, "placement": "pre-hook" },
+    { "purpose": "room-transition", "minDurationFrames": 15, "placement": "transition" },
+    { "purpose": "view-hold", "minDurationFrames": 30, "placement": "post-reveal" },
+    { "purpose": "cta-clarity", "minDurationFrames": 15, "placement": "pre-cta" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 15, "attackFrames": 5, "releaseFrames": 10, "onlyDuringDialogue": true },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "real-estate-natural",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    { "type": "exterior-footage", "description": "Property exterior, curb appeal, landscaping", "minCount": 5, "tags": ["exterior", "curb-appeal", "landscaping"] },
+    { "type": "interior-walkthrough", "description": "Continuous walkthrough of all rooms", "minCount": 1, "tags": ["interior", "walkthrough", "continuous"] },
+    { "type": "room-detail", "description": "Key rooms: kitchen, primary bath, primary bedroom, living", "minCount": 8, "tags": ["room", "detail", "key-spaces"] },
+    { "type": "feature-closeups", "description": "Appliances, finishes, hardware, smart features", "minCount": 10, "tags": ["feature", "detail", "finish", "appliance"] },
+    { "type": "outdoor-footage", "description": "Yard, patio, deck, pool, views", "minCount": 5, "tags": ["outdoor", "yard", "view", "patio"] },
+    { "type": "drone-footage", "description": "Aerial property and neighborhood (optional)", "minCount": 0, "tags": ["drone", "aerial", "neighborhood"] },
+    { "type": "floor-plan", "description": "Accurate floor plan graphics", "minCount": 1, "tags": ["floor-plan", "layout", "graphics"] },
+    { "type": "neighborhood-broll", "description": "Surrounding area, amenities, commute (optional)", "minCount": 0, "tags": ["neighborhood", "amenities", "location"] },
+    { "type": "agent-branding", "description": "Agent/brokerage logo, contact, license", "minCount": 1, "tags": ["agent", "branding", "contact", "license"] }
+  ],
+  "deliveryAspects": ["16:9", "9:16", "1:1"],
+  "platformOverrides": {
+    "mls-website": { "aspectRatio": "16:9", "maxDurationSeconds": 600, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "instagram-reels": { "aspectRatio": "9:16", "maxDurationSeconds": 90, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } },
+    "facebook-marketplace": { "aspectRatio": "16:9", "maxDurationSeconds": 180, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 12, "leftPercent": 5, "rightPercent": 5 } },
+    "youtube": { "aspectRatio": "16:9", "maxDurationSeconds": 600, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "tiktok": { "aspectRatio": "9:16", "maxDurationSeconds": 60, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 25, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-layout-accurate", "description": "Walkthrough matches floor plan; no misleading angles", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-lighting-honest", "description": "Lighting represents actual conditions (not over-lit)", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-features-shown", "description": "All marketed features visibly demonstrated", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-measurements-correct", "description": "Any stated sqft, dimensions are accurate", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-agent-compliance", "description": "Agent branding, license, fair housing compliance", "severity": "error", "detector": "validate-claims" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["room-transitions", "feature-sequence", "exterior-to-interior"], "avoidWhen": [] },
+    "match-cut": { "preference": "required", "useWhen": ["exterior-to-interior", "room-to-room", "detail-to-whole", "view-window-to-view"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["spatial-continuity", "walkthrough-flow", "trust"] },
+    "j-cut": { "preference": "required", "useWhen": ["audio-leads-room", "agent-voiceover"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["room-visual-holds", "view-dwell", "detail-explanation"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "avoid", "useWhen": [], "avoidWhen": ["linear-tour"] },
+    "parallel-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-property"] },
+    "montage": { "preference": "preferred", "useWhen": ["detail-cascade", "feature-highlights", "neighborhood-amenities"], "avoidWhen": ["main-walkthrough"] },
+    "rhythmic-editing": { "preference": "neutral", "useWhen": ["detail-montage", "music-bed"], "avoidWhen": ["walkthrough", "dialogue"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["spatial-flow", "walkthrough-continuity", "room-sequence"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["no-characters", "empty-property"] },
+    "establishing-shot": { "preference": "required", "useWhen": ["property-reveal", "neighborhood-context", "view-establishing"], "avoidWhen": [] },
+    "shot-reverse-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["non-dialogue"] },
+    "callback": { "preference": "preferred", "useWhen": ["hero-view-returns", "exterior-echo"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["approach-build-up", "door-reveal"], "avoidWhen": ["revealed"] },
+    "cold-open": { "preference": "required", "useWhen": ["hero-shot-hook", "view-reveal"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["hook-to-entry", "exterior-to-interior"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["spatial-comprehension", "walkthrough-pace"] },
+    "beat-synced-montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["walkthrough", "dialogue", "spatial"] },
+    "emotional-pause": { "preference": "required", "useWhen": ["hero-reveal", "view-moment", "primary-suite", "outdoor-oasis"], "avoidWhen": ["detail-sequence"] },
+    "strategic-silence": { "preference": "preferred", "useWhen": ["view-hold", "room-absorption", "pre-cta"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "preferred", "useWhen": ["drone-and-ground", "wide-and-detail", "agent-and-property"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": ["ffmpeg", "davinci-resolve", "drone"],
+    "notes": "Wide-angle lens essential (16-24mm). Gimbal for smooth walkthrough. Drone for aerial (license required). Golden hour lighting preferred. Accurate color critical. Floor plan graphics need measurements."
+  }
+}

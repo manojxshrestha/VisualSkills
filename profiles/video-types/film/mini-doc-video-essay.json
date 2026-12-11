@@ -1,0 +1,875 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "film/mini-doc-video-essay",
+  "displayName": "Mini-Documentaries & Video Essays",
+  "categoryId": "film",
+  "phase": 8,
+  "toneValues": [
+    "investigative",
+    "thoughtful",
+    "evidence-based",
+    "narrative-driven",
+    "intellectually-honest"
+  ],
+  "visualLanguage": {
+    "composition": "evidence-centered",
+    "framing": "interview-documentary",
+    "colourPalette": "documentary-natural",
+    "lightingApproach": "available-motivated"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 15,
+      "type": "question-hook"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "primary-sources",
+      "expert-interviews",
+      "data-visualization",
+      "transparent-methodology",
+      "corrections-noted"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "4:3"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 300,
+      "maxSeconds": 3600,
+      "optimalSeconds": 1200
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.9,
+      "beats": [
+        {
+          "id": "thesis",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "cold-open",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "context",
+          "purpose": "setup",
+          "targetShare": 0.15,
+          "minSeconds": 45,
+          "maxSeconds": 180,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "evidence",
+          "purpose": "demo",
+          "targetShare": 0.55,
+          "minSeconds": 180,
+          "maxSeconds": 2400,
+          "requiredTechniques": [
+            "continuity-editing",
+            "j-cut",
+            "l-cut",
+            "montage",
+            "shot-reverse-shot"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "counterpoint",
+          "purpose": "reinforce",
+          "targetShare": 0.1,
+          "minSeconds": 30,
+          "maxSeconds": 120,
+          "requiredTechniques": [
+            "continuity-editing",
+            "cross-cutting",
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "synthesis",
+          "purpose": "benefits",
+          "targetShare": 0.1,
+          "minSeconds": 30,
+          "maxSeconds": 120,
+          "requiredTechniques": [
+            "continuity-editing",
+            "emotional-pause",
+            "callback",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "establish",
+    "setup",
+    "reinforce",
+    "development",
+    "resolution",
+    "cta"
+  ],
+  "hookTypes": [
+    "question-hook",
+    "surprising-fact",
+    "personal-stakes",
+    "hidden-history",
+    "myth-busting"
+  ],
+  "ctaStyles": [
+    "sources",
+    "discussion",
+    "related-essay",
+    "support",
+    "newsletter",
+    "patreon"
+  ],
+  "visualStyles": [
+    "interview",
+    "broll-evidence",
+    "archive-footage",
+    "data-visualization",
+    "location-shoot",
+    "recreation",
+    "screen-capture",
+    "annotated-document"
+  ],
+  "shotTypes": [
+    {
+      "type": "thesis-statement",
+      "purpose": "establish",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "context-montage",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 270,
+        "maxFrames": 900,
+        "optimalFrames": 450
+      }
+    },
+    {
+      "type": "expert-interview",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "archive-footage",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "data-graphic",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "location-broll",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "counterpoint-interview",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "synthesis-sequence",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "sources-screen",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "archival-evidence",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 450,
+        "optimalFrames": 270
+      }
+    },
+    {
+      "type": "counterpoint-card",
+      "purpose": "problem",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "synthesis-close",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 8,
+    "cutawayOpportunities": [
+      "document-closeup",
+      "location-detail",
+      "data-point",
+      "archive-text",
+      "subject-environment",
+      "process-step"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "dissolve",
+      "cut",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 12,
+  "maximumSceneSeconds": 45,
+  "cutDensityRange": {
+    "minCutsPerMinute": 3,
+    "maxCutsPerMinute": 12
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "quote-landing",
+        "reason": "Impact"
+      },
+      {
+        "purpose": "data-reveal",
+        "reason": "Comprehension"
+      },
+      {
+        "purpose": "reflection",
+        "reason": "Intellectual space"
+      }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "section-transition",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "quote-hold",
+      "minDurationFrames": 60,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "pre-cta",
+      "minDurationFrames": 30,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 30,
+    "attackFrames": 10,
+    "releaseFrames": 20,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "corporate-brand",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "essay-branded",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "source-citation",
+    "animation": "slide",
+    "background": "semi-transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "documentary-natural",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "interview-footage",
+      "description": "Expert/subject interviews (multi-cam preferred)",
+      "minCount": 3,
+      "tags": [
+        "interview",
+        "expert",
+        "subject",
+        "multicam",
+        "4k",
+        "clean-audio"
+      ]
+    },
+    {
+      "type": "archive-materials",
+      "description": "Photos, footage, documents, news clips",
+      "minCount": 20,
+      "tags": [
+        "archive",
+        "photos",
+        "footage",
+        "documents",
+        "news",
+        "cleared"
+      ]
+    },
+    {
+      "type": "broll-footage",
+      "description": "Location shoots, process footage, observational",
+      "minCount": 30,
+      "tags": [
+        "broll",
+        "location",
+        "process",
+        "observational",
+        "cinematic"
+      ]
+    },
+    {
+      "type": "data-sources",
+      "description": "Datasets, studies, reports, citations",
+      "minCount": 1,
+      "tags": [
+        "data",
+        "studies",
+        "reports",
+        "citations",
+        "verified"
+      ]
+    },
+    {
+      "type": "graphics-assets",
+      "description": "Charts, maps, timelines, diagrams, animations",
+      "minCount": 15,
+      "tags": [
+        "graphics",
+        "charts",
+        "maps",
+        "timelines",
+        "diagrams",
+        "animated"
+      ]
+    },
+    {
+      "type": "music-license",
+      "description": "Licensed score/bed music for documentary",
+      "minCount": 3,
+      "tags": [
+        "music",
+        "licensed",
+        "documentary",
+        "atmospheric",
+        "stems"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "4:3"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "streaming": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "educational": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "festival": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 2400,
+      "captionStyle": "cinematic",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 8,
+        "leftPercent": 3,
+        "rightPercent": 3
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-source-verification",
+      "description": "All claims backed by cited, verifiable sources",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-fair-use",
+      "description": "Archive usage complies with fair use / licensed",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-expert-credentials",
+      "description": "Interview subjects' credentials verified",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-data-accuracy",
+      "description": "Data visualizations accurately represent sources",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-corrections",
+      "description": "Known corrections/updates noted in description",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-citation-coverage",
+      "description": "Every factual claim display carries a source credit",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-archival-rights",
+      "description": "Archival clips documented with licence/provenance before publish",
+      "severity": "error",
+      "detector": "validate-rights"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "interview-segments",
+        "evidence-sequence",
+        "archive-to-broll",
+        "topic-transitions"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "then-now",
+        "claim-evidence",
+        "theme-visual",
+        "location-location"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "interview-continuity",
+        "credibility",
+        "professional"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "interview-audio-leads",
+        "archive-audio",
+        "narration-bridge",
+        "location-sound"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-evidence-holds",
+        "interview-reaction",
+        "document-study",
+        "data-display"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "preferred",
+      "useWhen": [
+        "claim-counterclaim",
+        "past-present",
+        "perspective-contrast",
+        "parallel-investigation"
+      ],
+      "avoidWhen": [
+        "single-narrative"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-thread",
+        "compare-contrast"
+      ],
+      "avoidWhen": [
+        "linear-argument"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "evidence-cascade",
+        "context-establish",
+        "archive-sequence",
+        "data-series",
+        "location-cluster"
+      ],
+      "avoidWhen": [
+        "deep-dive-interview",
+        "nuanced-argument"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "music-sequence",
+        "archive-rhythm"
+      ],
+      "avoidWhen": [
+        "interview",
+        "argument",
+        "data"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "narration continuity"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "evidence beats — proof over faces"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "new-location",
+        "institution",
+        "archive",
+        "landscape",
+        "scale"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "interview-dialogue",
+        "debate",
+        "two-subjects",
+        "interviewer-subject"
+      ],
+      "avoidWhen": [
+        "monologue",
+        "narration"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "thesis-return",
+        "opening-question-answered",
+        "evidence-synthesis",
+        "motif-resolution"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "preferred",
+      "useWhen": [
+        "counterpoint escalation"
+      ],
+      "avoidWhen": [
+        "conclusion — clarity wins"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "provocative-claim",
+        "visual-evidence",
+        "mystery-tease",
+        "personal-stake"
+      ],
+      "avoidWhen": [
+        "expository",
+        "slow-context"
+      ]
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "question-answered",
+        "claim-tested",
+        "mystery-resolved"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "documentary-pace",
+        "credibility",
+        "comprehension"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "dialogue",
+        "argument",
+        "evidence",
+        "intellectual"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "human-impact",
+        "tragedy",
+        "revelation",
+        "justice",
+        "reflection"
+      ],
+      "avoidWhen": [
+        "data-dense",
+        "technical",
+        "procedural"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "quote-weight",
+        "evidence-landing",
+        "moral-weight",
+        "pre-cta",
+        "credits"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "preferred",
+      "useWhen": [
+        "interview-angles",
+        "interview-broll",
+        "two-camera-dialogue",
+        "location-interview"
+      ],
+      "avoidWhen": [
+        "single-camera",
+        "archive-only"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "davinci-resolve",
+      "archive-research",
+      "data-viz-tools",
+      "caption-editor",
+      "fair-use-log"
+    ],
+    "notes": "Archive licensing critical. Source citation system. Fair use documentation. Data viz accuracy. Multi-cam interviews. Long-form caption accuracy. Legal review. Fact-checking workflow. Multiple aspect ratios. Version control for corrections."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Build a sourced argument the viewer can audit",
+      "Give every claim a visible evidence trail",
+      "End with a conclusion the evidence actually earned"
+    ],
+    "audience": "Thoughtful viewers and learners who value sourcing over hot takes",
+    "storytellingApproach": "Thesis-driven essay arc: question → evidence accumulation (with counterpoints addressed) → synthesis → open-close. Narration argues; visuals prove.",
+    "emotionalProgression": "Curiosity → mounting evidence → tension (counterpoint) → clarity/resolution",
+    "visualReferences": [
+      "video-essay formats with citation supers",
+      "documentary argument films",
+      "archival-driven mini-docs"
+    ],
+    "mistakesToAvoid": [
+      "Unsourced superlatives presented as findings",
+      "Cherry-picked clips without context or credit",
+      "Music-driven pacing that rushes complex claims"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Narration-led Composition with persistent sourcing: citation supers, archival windows with borders/credits, and argument chapter markers.",
+    "sequenceOrganization": "Argument-section Sequences (thesis/evidence/counterpoint/synthesis) from the EditorialPlan; archival clips sit inside bordered windows by design.",
+    "reusableComponents": [
+      "CitationSuper (source + timestamp)",
+      "ArchiveWindow (bordered archival clip + credit)",
+      "ThesisCard (argument statement)",
+      "CounterpointCard (steelmanned objection)"
+    ],
+    "timingStrategy": "Narration-paced; evidence holds long enough to read citations; counterpoint beats get equal time.",
+    "typography": "Citation supers small but legible (≥20px at 1080p), thesis cards large; no text over evidence windows.",
+    "transitions": "Straight cuts between evidence items; dissolves only between argument chapters.",
+    "animation": "Highlight/circle annotations on evidence frames; archival treatment (border/grain) never alters evidentiary content.",
+    "audioIntegration": "Narration primary; archival audio ducked under narration with original-audio moments marked; music sparse.",
+    "responsiveLayout": "Evidence windows center-safe; citations bottom-safe but never under platform UI in derivatives.",
+    "renderingConsiderations": "Bundle archival clips at native quality; render citation supers as components for later correction passes."
+  }
+}

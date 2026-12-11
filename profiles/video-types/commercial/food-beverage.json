@@ -1,0 +1,1011 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "commercial/food-beverage",
+  "displayName": "Food & Beverage Promo Videos",
+  "categoryId": "commercial",
+  "phase": 8,
+  "toneValues": [
+    "appetizing",
+    "sensory",
+    "fresh",
+    "indulgent",
+    "authentic",
+    "vibrant"
+  ],
+  "visualLanguage": {
+    "composition": "rule-of-thirds",
+    "framing": "tight-food",
+    "colourPalette": "natural-appetite",
+    "lightingApproach": "soft-diffused"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 1,
+      "type": "visual"
+    },
+    "informationDensity": "moderate",
+    "credibilitySignals": [
+      "real-ingredients",
+      "preparation-process",
+      "steam-movement",
+      "texture-detail"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1",
+      "4:5"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 12,
+      "bottomPercent": 15,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 15,
+      "maxSeconds": 60,
+      "optimalSeconds": 30
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "dynamic-kinetic",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "problem-solution",
+      "weight": 0.4,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "multicam-edit"
+          ]
+        },
+        {
+          "id": "craving",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "establishing-shot",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": [
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "preparation",
+          "purpose": "solution",
+          "targetShare": 0.3,
+          "minSeconds": 5,
+          "maxSeconds": 12,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": [
+            "j-cut",
+            "l-cut"
+          ]
+        },
+        {
+          "id": "reveal",
+          "purpose": "demo",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "match-cut",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "enjoyment",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "reaction-shot",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": [
+            "cross-cutting"
+          ]
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "brand-close",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 1,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "callback",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "hero-journey",
+      "weight": 0.35,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.25,
+          "minSeconds": 5,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.25,
+          "minSeconds": 5,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.25,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.3,
+          "minSeconds": 6,
+          "maxSeconds": 12,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "setup",
+    "reveal",
+    "benefits",
+    "cta",
+    "brand-close"
+  ],
+  "hookTypes": [
+    "visual",
+    "cold-open",
+    "sensory-closeup",
+    "steam-reveal",
+    "sound-first"
+  ],
+  "ctaStyles": [
+    "visit",
+    "order-now",
+    "find-near-you",
+    "learn-more",
+    "limited-time"
+  ],
+  "visualStyles": [
+    "macro-photography",
+    "slow-motion",
+    "natural-lighting",
+    "steam-and-movement",
+    "ingredient-focus",
+    "process-driven"
+  ],
+  "shotTypes": [
+    {
+      "type": "hero-food-shot",
+      "purpose": "reveal",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "ingredient-closeup",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "preparation-action",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "cooking-process",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "pouring-liquid",
+      "purpose": "setup",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 60,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "steam-rising",
+      "purpose": "reveal",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "slice-cut",
+      "purpose": "setup",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "serving-plating",
+      "purpose": "reveal",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "first-bite",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "texture-detail",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "brand-packaging",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 60,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "pour-stream",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 150,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "steam-rise",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 75
+      }
+    },
+    {
+      "type": "bite-moment",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "ingredient-prep",
+      "heat-application",
+      "liquid-movement",
+      "texture-reveal",
+      "enjoyment-reaction"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "dissolve",
+    "secondary": [
+      "cut",
+      "match",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 3.5,
+  "maximumSceneSeconds": 8,
+  "cutDensityRange": {
+    "minCutsPerMinute": 20,
+    "maxCutsPerMinute": 50
+  },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "beat",
+    "antiBeatMoments": [
+      {
+        "purpose": "first-bite",
+        "reason": "Hold on enjoyment moment without rhythmic pressure"
+      },
+      {
+        "purpose": "steam-reveal",
+        "reason": "Let sensory moment breathe"
+      },
+      {
+        "purpose": "brand-close",
+        "reason": "Clean brand resolution"
+      }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "dense",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 10,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "first-bite-silence",
+      "minDurationFrames": 15,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "brand-close-tail",
+      "minDurationFrames": 20,
+      "placement": "ending"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 12,
+    "attackFrames": 3,
+    "releaseFrames": 8,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 4
+  },
+  "titleStyle": {
+    "style": "kinetic-super",
+    "animation": "character-by-character",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "animated-shape",
+    "animation": "reveal",
+    "background": "blur",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "cross-dissolve",
+    "lutCategory": "food-appetizing",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "hero-food-shot",
+      "description": "Perfectly styled hero shot of finished dish/drink",
+      "minCount": 1,
+      "tags": [
+        "hero",
+        "food",
+        "styled"
+      ]
+    },
+    {
+      "type": "ingredient-shots",
+      "description": "Fresh ingredients in natural state",
+      "minCount": 4,
+      "tags": [
+        "ingredients",
+        "fresh",
+        "raw"
+      ]
+    },
+    {
+      "type": "preparation-sequence",
+      "description": "Step-by-step preparation/cooking process",
+      "minCount": 5,
+      "tags": [
+        "process",
+        "cooking",
+        "preparation"
+      ]
+    },
+    {
+      "type": "movement-shots",
+      "description": "Pouring, drizzling, steam, sizzle, slicing",
+      "minCount": 3,
+      "tags": [
+        "movement",
+        "liquid",
+        "steam",
+        "action"
+      ]
+    },
+    {
+      "type": "enjoyment-shots",
+      "description": "Person eating/drinking with genuine enjoyment",
+      "minCount": 2,
+      "tags": [
+        "enjoyment",
+        "reaction",
+        "lifestyle"
+      ]
+    },
+    {
+      "type": "packaging-branding",
+      "description": "Product packaging with clear branding",
+      "minCount": 1,
+      "tags": [
+        "packaging",
+        "brand",
+        "logo"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+  ],
+  "platformOverrides": {
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 25,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 30,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube-shorts": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "facebook-ads": {
+      "aspectRatio": "4:5",
+      "maxDurationSeconds": 30,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 12,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-hero-food-present",
+      "description": "Hero food shot exists and is appetizing",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-ingredient-freshness",
+      "description": "Ingredients appear fresh and high quality",
+      "severity": "warning",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-preparation-continuity",
+      "description": "Preparation sequence is logically continuous",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-steam-movement",
+      "description": "Steam/movement shots present for hot items",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-first-bite-reaction",
+      "description": "Genuine enjoyment reaction captured",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-texture-visibility",
+      "description": "Texture detail visible in closeups",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-packaging",
+      "description": "Brand packaging clearly shown at close",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-caption-sync",
+      "description": "Captions synchronized with audio/visual beats",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-safe-zone",
+      "description": "All text/graphics within platform safe zones",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-appetite-cues",
+      "description": "Steam/gloss/pour cues visible at delivery compression",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-color-accuracy",
+      "description": "Food colours match real product (no hue shifts from LUT)",
+      "severity": "error",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "fast-prep-sequence"
+      ],
+      "avoidWhen": [
+        "sensory-moment",
+        "first-bite"
+      ]
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "ingredient-to-dish",
+        "raw-to-cooked",
+        "prep-to-serve"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "in the bite/payoff window"
+      ]
+    },
+    "j-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "music-led",
+        "sensory-focus"
+      ]
+    },
+    "l-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "music-led",
+        "sensory-focus"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-process"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-dish-focus"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "preparation-sequence",
+        "ingredient-showcase"
+      ],
+      "avoidWhen": [
+        "hero-reveal",
+        "first-bite"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "chopping-sequence",
+        "beat-driven-prep"
+      ],
+      "avoidWhen": [
+        "slow-motion",
+        "sensory-hold"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "cooking-process",
+        "plating-sequence"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "first-bite",
+        "taste-reaction",
+        "aroma-reaction"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "kitchen-environment",
+        "dining-context"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "brand-close-echoes-hook",
+        "ingredient-revisit"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "oven-timer",
+        "simmering"
+      ],
+      "avoidWhen": [
+        "reveal-phase"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "sensory-hook",
+        "sound-first"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "craving-to-satisfaction"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "required",
+      "useWhen": [
+        "pour acceleration into hero serving"
+      ],
+      "avoidWhen": [
+        "bite moment — real-time reads authentic"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "ingredient rhythm montage"
+      ],
+      "avoidWhen": [
+        "hero serving hold"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "hero-reveal",
+        "first-bite",
+        "steam-moment"
+      ],
+      "avoidWhen": [
+        "fast-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-first-bite",
+        "brand-close"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-angle-cooking"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg"
+    ],
+    "notes": "High frame rate capture (60fps+) recommended for slow-motion food movement. Macro lens required for texture detail."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Trigger appetite response within the first two seconds",
+      "Show freshness cues (steam, pour, crunch, gloss) that survive compression",
+      "Close on an abundant hero serving shot with brand lockup"
+    ],
+    "audience": "Hungry scrollers and in-store decision makers evaluating taste before price",
+    "storytellingApproach": "Sensory escalation: raw-ingredient freshness → transformation (cook/pour/sizzle) → the money bite/heroshot → abundance lockup. Cuts are timed to appetite beats, not dialogue.",
+    "emotionalProgression": "Anticipation → sensory pleasure → craving → satisfaction/abundance",
+    "visualReferences": [
+      "high-speed pour and splash food cinematography",
+      "chef-table close-up ingredient films",
+      "fast-food hero bite advertising"
+    ],
+    "mistakesToAvoid": [
+      "Dull flat lighting that kills gloss and steam",
+      "Cutting away before the bite/serving payoff",
+      "Over-styled perfection that reads inedible"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Vertical-first Composition (9:16) with a horizontal derivative; food subject centered in the middle 60% band for safe cropping.",
+    "sequenceOrganization": "Sequence per sensory stage (fresh → transform → hero → lockup); hero serving Sequence is longest and protected from trims during revision passes.",
+    "reusableComponents": [
+      "SteamRise (soft gradient drift for hot dishes)",
+      "PourOverlay (masked liquid reveal)",
+      "HeroPlateLockup (serving + logo + CTA)"
+    ],
+    "timingStrategy": "Cut on pour/sizzle peaks from AudioAnalysis onsets where available; otherwise fixed appetite rhythm (fast legitimate cuts, slow hero hold).",
+    "typography": "Short appetite copy only ('fresh from the oven'); large, high-contrast, bottom-safe placement avoiding the food subject's focal point.",
+    "transitions": "Whip-pan style quick cuts between ingredients; dissolve only into the final abundant wide.",
+    "animation": "Frame-stepped steam/splash accents via layered opacity; no warping of food geometry.",
+    "audioIntegration": "Sizzle/crunch/pour foley is the primary track; music bed ducked under foley peaks; silence only pre-bite for anticipation.",
+    "responsiveLayout": "Center-weighted framing; captions never cover the hero bite zone in the middle third.",
+    "renderingConsiderations": "Downscale masters only after inspection; steam/overlay effects via cheap opacity transforms to keep render times predictable."
+  }
+}

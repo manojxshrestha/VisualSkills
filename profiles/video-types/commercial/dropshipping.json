@@ -1,0 +1,731 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "commercial/dropshipping",
+  "displayName": "Drop-shipping / E-Commerce Problem-Solution Ads",
+  "categoryId": "commercial",
+  "phase": 8,
+  "toneValues": [
+    "urgent",
+    "persuasive",
+    "relatable",
+    "demonstrative",
+    "direct-response"
+  ],
+  "visualLanguage": {
+    "composition": "problem-solution-split",
+    "framing": "tight-product-demo",
+    "colourPalette": "high-contrast-cta",
+    "lightingApproach": "practical-available"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 1,
+      "type": "problem-statement"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "before-after",
+      "real-usage",
+      "price-point",
+      "shipping-speed",
+      "guarantee"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1",
+      "4:5"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 12,
+      "bottomPercent": 15,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 15,
+      "maxSeconds": 60,
+      "optimalSeconds": 30
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "burned-in",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "problem-solution",
+      "weight": 0.8,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "pain",
+          "purpose": "problem",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "reaction-shot",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "match-cut",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demo",
+          "purpose": "demo",
+          "targetShare": 0.3,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "offer",
+          "purpose": "benefits",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "problem",
+    "reveal",
+    "demo",
+    "cta"
+  ],
+  "hookTypes": [
+    "problem-statement",
+    "visual",
+    "before-after",
+    "bold-claim",
+    "statistic"
+  ],
+  "ctaStyles": [
+    "shop-now",
+    "limited-offer",
+    "free-shipping",
+    "buy-now",
+    "get-yours"
+  ],
+  "visualStyles": [
+    "split-screen",
+    "before-after",
+    "demo-heavy",
+    "text-overlay",
+    "price-badge"
+  ],
+  "shotTypes": [
+    {
+      "type": "problem-shot",
+      "purpose": "problem",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "product-reveal",
+      "purpose": "solution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "demo-sequence",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "before-after",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "price-badge",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "cta-button",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 60,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "pain-demonstration",
+      "purpose": "problem",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "before-after-proof",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 240,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "offer-lockup",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 150,
+        "optimalFrames": 105
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 2,
+    "cutawayOpportunities": [
+      "closeup-feature",
+      "satisfied-customer",
+      "packaging",
+      "shipping-box"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "slide",
+      "wipe"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 3,
+  "maximumSceneSeconds": 8,
+  "cutDensityRange": {
+    "minCutsPerMinute": 20,
+    "maxCutsPerMinute": 60
+  },
+  "rhythmProfile": {
+    "type": "hybrid",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "price-reveal",
+        "reason": "Hold on offer for impact"
+      },
+      {
+        "purpose": "cta",
+        "reason": "Clear CTA without rhythmic distraction"
+      }
+    ]
+  },
+  "musicRole": "background-bed",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 10,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "pre-price",
+      "minDurationFrames": 10,
+      "placement": "pre-cta"
+    },
+    {
+      "purpose": "cta-clarity",
+      "minDurationFrames": 15,
+      "placement": "ending"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 18,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 5
+  },
+  "titleStyle": {
+    "style": "kinetic-super",
+    "animation": "character-by-character",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "branded-panel",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "ecommerce-direct",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "problem-footage",
+      "description": "Relatable problem scenario",
+      "minCount": 1,
+      "tags": [
+        "problem",
+        "relatable",
+        "pain-point"
+      ]
+    },
+    {
+      "type": "product-demo",
+      "description": "Product solving the problem",
+      "minCount": 3,
+      "tags": [
+        "demo",
+        "solution",
+        "in-use"
+      ]
+    },
+    {
+      "type": "before-after",
+      "description": "Clear before/after comparison",
+      "minCount": 1,
+      "tags": [
+        "comparison",
+        "results",
+        "transformation"
+      ]
+    },
+    {
+      "type": "offer-graphics",
+      "description": "Price, discount, shipping badges",
+      "minCount": 3,
+      "tags": [
+        "price",
+        "offer",
+        "badge",
+        "urgency"
+      ]
+    },
+    {
+      "type": "cta-assets",
+      "description": "Shop now button, URL, QR code",
+      "minCount": 1,
+      "tags": [
+        "cta",
+        "button",
+        "link"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+  ],
+  "platformOverrides": {
+    "facebook-ads": {
+      "aspectRatio": "4:5",
+      "maxDurationSeconds": 30,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 12,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 30,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 25,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-problem-relatable",
+      "description": "Problem scenario is relatable to target audience",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-solution-clear",
+      "description": "Product clearly solves the stated problem",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-offer-accuracy",
+      "description": "Price, discount, shipping claims are accurate",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-cta-prominence",
+      "description": "CTA is prominent and actionable",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-before-after-honest",
+      "description": "Before/after is genuine and not misleading",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-proof-integrity",
+      "description": "Before/after footage genuinely shows the claimed transformation without misleading edits",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-single-cta",
+      "description": "Exactly one CTA action presented, matching the offer on the landing page",
+      "severity": "error",
+      "detector": "validate-claims"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "problem-solution",
+        "fast-pace"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "required",
+      "useWhen": [
+        "problem-to-solution",
+        "before-after"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "time-compression",
+        "demo-acceleration"
+      ],
+      "avoidWhen": [
+        "continuous-demo"
+      ]
+    },
+    "j-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "voiceover-led"
+      ],
+      "avoidWhen": [
+        "music-only"
+      ]
+    },
+    "l-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "voiceover-led"
+      ],
+      "avoidWhen": [
+        "music-only"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-problem-solution"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-product"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "demo-sequence",
+        "feature-tour"
+      ],
+      "avoidWhen": [
+        "hero-reveal"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "offer-sequence",
+        "badge-cascade"
+      ],
+      "avoidWhen": [
+        "problem-setup"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "demo/proof sequences that must read as one continuous result"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "pain-point",
+        "relief-reaction",
+        "satisfaction"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "problem-context"
+      ],
+      "avoidWhen": [
+        "immediate-hook"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "hook-echo-in-close",
+        "problem-solution-mirror"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "proof beats — clarity beats suspense"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "problem-statement-hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "pain hook paid off by proof"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "preferred",
+      "useWhen": [
+        "demo-acceleration",
+        "transition-to-offer"
+      ],
+      "avoidWhen": [
+        "price-reveal",
+        "cta"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "feature-highlights",
+        "benefits-cascade"
+      ],
+      "avoidWhen": [
+        "problem-phase",
+        "voiceover"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "solution-reveal",
+        "price-drop",
+        "cta"
+      ],
+      "avoidWhen": [
+        "fast-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-offer",
+        "pre-cta"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-camera-production"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg"
+    ],
+    "notes": "Fast turnaround production. Split-screen before/after requires matched framing."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Name a concrete pain in the first 3 seconds",
+      "Demonstrate the before/after transformation with visible proof",
+      "Convert with a single unambiguous offer CTA"
+    ],
+    "audience": "Problem-aware scrollers who have already tried (and failed with) generic solutions",
+    "storytellingApproach": "Problem-solution proof arc: pain dramatization → failed alternatives (often implicit) → product reveal → before/after proof → offer + CTA. Every beat earns the next cut or is removed.",
+    "emotionalProgression": "Frustration/recognition → curiosity (reveal) → relief (proof) → urgency (offer)",
+    "visualReferences": [
+      "direct-response problem-solution UGC ads",
+      "before/after transformation demo formats",
+      "as-seen-on-TV proof sequencing"
+    ],
+    "mistakesToAvoid": [
+      "Burying the problem statement after branding",
+      "Before/after claims the footage cannot actually prove",
+      "Multiple competing CTAs or discount stacks"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Vertical 9:16 direct-response Composition; problem/demo/proof zones stacked so captions never cover the product transformation area.",
+    "sequenceOrganization": "Sequences locked to EditorialPlan beats (hook→problem→solution→demo→proof→cta); proof Sequence is protected from trims.",
+    "reusableComponents": [
+      "PainCaption (kinetic pain-point super)",
+      "BeforeAfterSplit (wipe-free side-by-side proof)",
+      "OfferCard (price/gerantee/CTA lockup)"
+    ],
+    "timingStrategy": "Fast legitimate cuts before the reveal; proof beats hold at natural speed — speed ramps only into the reveal moment.",
+    "typography": "Large high-contrast kinetic captions for pain/proof statements; claims wording must match verified claims register exactly.",
+    "transitions": "Hard cuts only; the before/after proof uses a direct cut, never a dissolve that implies continuity.",
+    "animation": "Caption punch-in animations on pain keywords; product reveal via scale/spring — no decorative motion.",
+    "audioIntegration": "Voiceover-forward mix with music bed ducked −12dB under speech; sound riser into the reveal, silence beat before CTA.",
+    "responsiveLayout": "Center-safe product zone; price/CTA stack in bottom 25% clear of platform UI.",
+    "renderingConsiderations": "Render captions as burned-safe components (not browser overlays) so platform crops cannot remove the offer stack."
+  }
+}

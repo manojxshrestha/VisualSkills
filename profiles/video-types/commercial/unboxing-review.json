@@ -1,0 +1,786 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "commercial/unboxing-review",
+  "displayName": "Unboxing & Tech Reviews",
+  "categoryId": "commercial",
+  "phase": 8,
+  "toneValues": [
+    "authentic",
+    "detailed",
+    "objective",
+    "enthusiastic",
+    "trustworthy"
+  ],
+  "visualLanguage": {
+    "composition": "hands-on-center",
+    "framing": "tight-product-hands",
+    "colourPalette": "natural-accurate",
+    "lightingApproach": "soft-diffused"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 3,
+      "type": "product-reveal"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "hands-on-demo",
+      "honest-critique",
+      "specs-on-screen",
+      "comparison",
+      "real-usage"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 10,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 120,
+      "maxSeconds": 1200,
+      "optimalSeconds": 600
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.6,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "unboxing",
+          "purpose": "demo",
+          "targetShare": 0.2,
+          "minSeconds": 30,
+          "maxSeconds": 120,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "overview",
+          "purpose": "solution",
+          "targetShare": 0.15,
+          "minSeconds": 30,
+          "maxSeconds": 90,
+          "requiredTechniques": [
+            "montage",
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "deep-dive",
+          "purpose": "demo",
+          "targetShare": 0.3,
+          "minSeconds": 60,
+          "maxSeconds": 300,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "pros-cons",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 30,
+          "maxSeconds": 90,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "verdict",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "demo",
+    "intro",
+    "benefits",
+    "close"
+  ],
+  "hookTypes": [
+    "product-reveal",
+    "question",
+    "bold-claim",
+    "comparison-tease"
+  ],
+  "ctaStyles": [
+    "buy-link",
+    "compare",
+    "subscribe",
+    "comment",
+    "timestamp-link"
+  ],
+  "visualStyles": [
+    "hands-on",
+    "macro-detail",
+    "split-screen-compare",
+    "specs-overlay",
+    "benchmarks"
+  ],
+  "shotTypes": [
+    {
+      "type": "box-shot",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "unboxing-sequence",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "product-hero",
+      "purpose": "solution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "macro-details",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "ports-features",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "in-use-demo",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "comparison-shot",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "benchmark-graphic",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "verdict-card",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "affiliate-link",
+      "purpose": "cta",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 60,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "sealed-package",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 150,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "item-by-item",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "verdict-to-camera",
+      "purpose": "cta",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "accessory",
+      "cable",
+      "manual",
+      "packaging-detail",
+      "weight-feel"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "slide",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "push",
+      "zoom",
+      "dissolve"
+    ]
+  },
+  "averageSceneSeconds": 15,
+  "maximumSceneSeconds": 45,
+  "cutDensityRange": {
+    "minCutsPerMinute": 8,
+    "maxCutsPerMinute": 20
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "unboxing-moment",
+        "reason": "Natural unboxing pace"
+      },
+      {
+        "purpose": "verdict",
+        "reason": "Clear verdict without rhythm pressure"
+      }
+    ]
+  },
+  "musicRole": "sparse-or-none",
+  "energyCurveShape": "flat",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "unboxing-sounds",
+      "minDurationFrames": 10,
+      "placement": "transition"
+    },
+    {
+      "purpose": "verdict-pause",
+      "minDurationFrames": 30,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 15,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "explainer-diagram",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-line",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "tech-review-clean",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "box-footage",
+      "description": "Product box sealed",
+      "minCount": 1,
+      "tags": [
+        "box",
+        "sealed",
+        "packaging"
+      ]
+    },
+    {
+      "type": "unboxing-continuous",
+      "description": "Continuous unboxing take",
+      "minCount": 1,
+      "tags": [
+        "unboxing",
+        "continuous",
+        "hands"
+      ]
+    },
+    {
+      "type": "product-shots",
+      "description": "Product from all angles",
+      "minCount": 10,
+      "tags": [
+        "product",
+        "angles",
+        "details"
+      ]
+    },
+    {
+      "type": "macro-shots",
+      "description": "Closeups of ports, buttons, textures",
+      "minCount": 8,
+      "tags": [
+        "macro",
+        "ports",
+        "texture"
+      ]
+    },
+    {
+      "type": "in-use-footage",
+      "description": "Product being used in real scenarios",
+      "minCount": 5,
+      "tags": [
+        "in-use",
+        "real-world",
+        "demo"
+      ]
+    },
+    {
+      "type": "comparison-assets",
+      "description": "Competitor products for comparison",
+      "minCount": 0,
+      "tags": [
+        "comparison",
+        "competitor"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 1200,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 180,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 25,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-unboxing-continuous",
+      "description": "Unboxing appears as continuous authentic take",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-honest-critique",
+      "description": "Review includes genuine pros and cons",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-specs-accurate",
+      "description": "On-screen specs match manufacturer specifications",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-macro-coverage",
+      "description": "Key details (ports, buttons, texture) shown in macro",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-verdict-clear",
+      "description": "Final verdict is clear and justified",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-reveal-chronology",
+      "description": "Unboxing order is chronological; nothing revealed before its layer",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-box-contents",
+      "description": "Every included item shown matches the manufacturer's contents list",
+      "severity": "warning",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "unboxing-steps",
+        "feature-tour",
+        "comparison"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "box-to-product",
+        "feature-to-closeup",
+        "spec-to-visual"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "reveal sequence — breaks trust"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "voiceover-over-broll",
+        "audio-leads-visual"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "product-hold-under-talk"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "neutral",
+      "useWhen": [
+        "side-by-side-comparison"
+      ],
+      "avoidWhen": [
+        "single-product"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "before-after-compare",
+        "competitor-compare"
+      ],
+      "avoidWhen": [
+        "single-product"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "accessories-cascade",
+        "feature-tour",
+        "angle-montage"
+      ],
+      "avoidWhen": [
+        "unboxing-sequence"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "specs-cascade",
+        "benchmark-graphics"
+      ],
+      "avoidWhen": [
+        "voiceover-led"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "unboxing chronology"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "first-impression",
+        "surprise-moment"
+      ],
+      "avoidWhen": [
+        "technical-deep-dive"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "setup-context",
+        "desk-environment"
+      ],
+      "avoidWhen": [
+        "immediate-product"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "verdict echoes the hero reveal"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "pre-reveal",
+        "box-opening"
+      ],
+      "avoidWhen": [
+        "post-reveal"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "product-tease-hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-to-reveal"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "unboxing",
+        "demo",
+        "trust"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "dialogue-led",
+        "authentic"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "verdict",
+        "key-finding",
+        "surprise"
+      ],
+      "avoidWhen": [
+        "continuous-unboxing"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-verdict",
+        "unboxing-sound-moment"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "preferred",
+      "useWhen": [
+        "multi-angle-unboxing",
+        "hands-and-face"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg",
+      "macro-lens"
+    ],
+    "notes": "Macro lens essential for detail shots. Continuous unboxing take preferred for authenticity. Good lighting for accurate colors."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Preserve the sequential discovery experience of opening the package",
+      "Show every included item and its condition on camera",
+      "End with an honest evaluation the viewer can trust"
+    ],
+    "audience": "Consideration-stage buyers researching purchases and creators building review credibility",
+    "storytellingApproach": "Sequential discovery: sealed package → layer-by-layer reveal → item-by-item examination → powered-on demonstration → honest verdict. Chronology is credibility; never reorder the reveal.",
+    "emotionalProgression": "Anticipation (sealed box) → discovery (layers) → scrutiny (details) → judgement (verdict)",
+    "visualReferences": [
+      "top-down unboxing formats",
+      "hands-on tech review B-roll",
+      "ASMR package-opening close-ups"
+    ],
+    "mistakesToAvoid": [
+      "Cutting the reveal out of order or pre-opening before camera",
+      "Skipping included accessories/documentation",
+      "Verdict claims contradicted by the demonstration footage"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Top-down or over-shoulder Sequences per discovery stage; verdict Sequence reuses the hero product shot from the reveal for callback continuity.",
+    "sequenceOrganization": "Strict chronological Sequences (sealed→outer→inner→items→demo→verdict) locked by the EditorialPlan; no Sequence reordering in revisions.",
+    "reusableComponents": [
+      "ItemLowerThird (name + what's in the box checklist)",
+      "DetailMacroPush (slow push-in on controls/ports)",
+      "VerdictCard (pros/cons + score lockup)"
+    ],
+    "timingStrategy": "Real-time opening beats (natural handling speed); detail macros hold ≥1.5s; verdict pacing matches spoken evaluation.",
+    "typography": "What's-in-the-box checklist supers that tick items off as they appear; verdict pros/cons locked after demo completes.",
+    "transitions": "Continuous handling cuts only; no dissolves inside the unboxing chronology.",
+    "animation": "Minimal: checklist ticks and subtle push-ins; hands/package motion is the animation.",
+    "audioIntegration": "Package/foley audio forward (crinkles, clicks); voiceover ducked under handling sounds; music bed low or absent.",
+    "responsiveLayout": "Top-down framing keeps box and hands inside the center safe area for 9:16 crops.",
+    "renderingConsiderations": "Preserve natural motion blur at capture; avoid temporal denoising in render that smears fast hand movements."
+  }
+}

@@ -1,0 +1,804 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/fitness-follow-along",
+  "displayName": "Fitness & Workout Follow-Alongs",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": [
+    "energetic",
+    "motivating",
+    "instructional",
+    "accessible",
+    "results-oriented"
+  ],
+  "visualLanguage": {
+    "composition": "instructor-centered",
+    "framing": "full-body-functional",
+    "colourPalette": "high-energy-clean",
+    "lightingApproach": "bright-even-studio"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 5,
+      "type": "movement-hook"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "certified-trainer",
+      "proper-form",
+      "progression-options",
+      "timer-visible",
+      "modifications-shown"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 10,
+      "bottomPercent": 15,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 300,
+      "maxSeconds": 3600,
+      "optimalSeconds": 1200
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "problem-solution",
+      "weight": 0.95,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "warmup",
+          "purpose": "setup",
+          "targetShare": 0.1,
+          "minSeconds": 60,
+          "maxSeconds": 300,
+          "requiredTechniques": [
+            "continuity-editing",
+            "straight-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "main-set",
+          "purpose": "demo",
+          "targetShare": 0.7,
+          "minSeconds": 240,
+          "maxSeconds": 3000,
+          "requiredTechniques": [
+            "continuity-editing",
+            "shot-reverse-shot",
+            "j-cut",
+            "l-cut",
+            "multicam-edit"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp",
+            "montage"
+          ]
+        },
+        {
+          "id": "cooldown",
+          "purpose": "reinforce",
+          "targetShare": 0.1,
+          "minSeconds": 60,
+          "maxSeconds": 300,
+          "requiredTechniques": [
+            "continuity-editing",
+            "emotional-pause",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "intro",
+    "demo",
+    "resolution",
+    "cta"
+  ],
+  "hookTypes": [
+    "movement-hook",
+    "result-tease",
+    "challenge-promise",
+    "time-promise",
+    "body-part-focus"
+  ],
+  "ctaStyles": [
+    "subscribe",
+    "program-link",
+    "nutrition-guide",
+    "community",
+    "app-download",
+    "next-workout"
+  ],
+  "visualStyles": [
+    "instructor-demo",
+    "form-closeup",
+    "timer-overlay",
+    "modification-split",
+    "progress-bar",
+    "muscle-activation"
+  ],
+  "shotTypes": [
+    {
+      "type": "instructor-intro",
+      "purpose": "intro",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "exercise-demo",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "form-closeup",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "modification-split",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "timer-graphic",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "cooldown-stretch",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "outro-screen",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "form-demonstration",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 150,
+        "maxFrames": 450,
+        "optimalFrames": 270
+      }
+    },
+    {
+      "type": "side-angle-form",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "cool-down-close",
+      "purpose": "resolution",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 180
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "form-cue",
+      "muscle-focus",
+      "breathing",
+      "common-mistake",
+      "progression",
+      "timer"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "cut",
+      "dissolve",
+      "slide"
+    ],
+    "avoid": [
+      "wipe",
+      "push",
+      "zoom",
+      "cut",
+      "match"
+    ]
+  },
+  "averageSceneSeconds": 15,
+  "maximumSceneSeconds": 60,
+  "cutDensityRange": {
+    "minCutsPerMinute": 2,
+    "maxCutsPerMinute": 8
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "exercise-execution",
+        "reason": "Form focus"
+      },
+      {
+        "purpose": "instruction",
+        "reason": "Clarity"
+      },
+      {
+        "purpose": "breathing-cue",
+        "reason": "Pacing"
+      }
+    ]
+  },
+  "musicRole": "bed",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "exercise-transition",
+      "minDurationFrames": 30,
+      "placement": "transition"
+    },
+    {
+      "purpose": "instruction-hold",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "pre-cta",
+      "minDurationFrames": 20,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 25,
+    "attackFrames": 10,
+    "releaseFrames": 20,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "workout-branded",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "exercise-info",
+    "animation": "slide",
+    "background": "semi-transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "cross-dissolve",
+    "lutCategory": "fitness-clean",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "instructor-footage",
+      "description": "Multi-angle instructor footage (wide, closeup, form)",
+      "minCount": 3,
+      "tags": [
+        "instructor",
+        "multicam",
+        "wide",
+        "closeup",
+        "form",
+        "4k"
+      ]
+    },
+    {
+      "type": "timer-assets",
+      "description": "Workout timer graphics, intervals, progress",
+      "minCount": 1,
+      "tags": [
+        "timer",
+        "intervals",
+        "progress",
+        "graphics",
+        "customizable"
+      ]
+    },
+    {
+      "type": "form-graphics",
+      "description": "Muscle activation, form cues, common mistakes",
+      "minCount": 10,
+      "tags": [
+        "graphics",
+        "muscle",
+        "form",
+        "cues",
+        "mistakes",
+        "anatomy"
+      ]
+    },
+    {
+      "type": "music-track",
+      "description": "Licensed workout music (BPM-matched)",
+      "minCount": 3,
+      "tags": [
+        "music",
+        "licensed",
+        "bpm-matched",
+        "energetic",
+        "clean"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Logo, program branding, social handles",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "program",
+        "social",
+        "watermark"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "app": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "website": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-trainer-certified",
+      "description": "Trainer credentials verified and displayed",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-form-accuracy",
+      "description": "Exercise form cues anatomically correct",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-modifications-shown",
+      "description": "Regression/progression options shown for each exercise",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-timer-accuracy",
+      "description": "Interval timers accurate throughout",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-music-licensed",
+      "description": "All music licensed for commercial fitness use",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-form-visibility",
+      "description": "Full body/joints visible front and side references during every exercise",
+      "severity": "error",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "block boundaries"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "exercise-to-muscle",
+        "form-to-full",
+        "warmup-to-main"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "form-continuity",
+        "instructional-clarity",
+        "follow-along"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "cue-audio-leads",
+        "next-exercise-audio",
+        "breathing-cue"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "form-hold",
+        "demonstration-continues",
+        "instruction-overlay"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "neutral",
+      "useWhen": [
+        "modification-comparison",
+        "beginner-advanced",
+        "timer-split"
+      ],
+      "avoidWhen": [
+        "single-track"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "preferred",
+      "useWhen": [
+        "modification-split",
+        "dual-demo",
+        "timer-comparison"
+      ],
+      "avoidWhen": [
+        "single-demo"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "warmup-sequence",
+        "exercise-cluster",
+        "muscle-group-series"
+      ],
+      "avoidWhen": [
+        "main-workout",
+        "form-focus"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "music-cardio",
+        "beat-matched-moves"
+      ],
+      "avoidWhen": [
+        "strength",
+        "instruction",
+        "yoga"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "exercise demonstration continuity"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "participant-reaction",
+        "fatigue-moment",
+        "achievement"
+      ],
+      "avoidWhen": [
+        "instructor-only"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "studio-reveal",
+        "equipment-show",
+        "space-orientation",
+        "new-section"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "instructor-participant",
+        "cue-response",
+        "correction-demo"
+      ],
+      "avoidWhen": [
+        "solo-instructor"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "form-cue-returns",
+        "breathing-pattern",
+        "opening-movement-returns"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "fitness",
+        "accessible",
+        "encouraging"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "first-movement",
+        "result-tease",
+        "challenge-start"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "promise-to-workout",
+        "tease-to-first-set"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "follow-along movement — real-time only"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "neutral",
+      "useWhen": [
+        "cardio-sequence",
+        "warmup-montage",
+        "music-driven"
+      ],
+      "avoidWhen": [
+        "strength",
+        "form-focus",
+        "instruction"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "achievement-moment",
+        "breathing-cue",
+        "mindful-transition",
+        "cooldown"
+      ],
+      "avoidWhen": [
+        "high-intensity"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "breathing-space",
+        "form-focus",
+        "transition-hold",
+        "pre-cta"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "form-angles",
+        "wide-closeup",
+        "modification-split",
+        "timer-instructor"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "davinci-resolve",
+      "multi-cam-setup",
+      "timer-graphics",
+      "form-graphics"
+    ],
+    "notes": "Multi-cam essential (wide, form closeup, modification). Timer graphics system. Form cue graphics library. Music BPM matching. Trainer certification verification. Modifications for all levels. Long duration renders. Caption accuracy critical. Mirror-check for form."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Make every movement safely followable in real time",
+      "Keep form visible from front and side references",
+      "Sustain energy across the full workout without confusing sequencing"
+    ],
+    "audience": "Home exercisers following along on TVs/phones at workout distance",
+    "storytellingApproach": "Instruction-led progression: warm-up → exercise blocks (demo → follow-along reps) → cool-down. Each block: name the move, show form, count reps, cue breathing/rest.",
+    "emotionalProgression": "Readiness → effort (building) → accomplishment → recovery",
+    "visualReferences": [
+      "follow-along workout programming",
+      "physiotherapy exercise videos",
+      "live-class on-screen coaching"
+    ],
+    "mistakesToAvoid": [
+      "Mirror-image confusion (left/right not cued)",
+      "Timer/count overlays obscuring body position",
+      "Unsafe form cues or no modification options"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 follow-along master: full-body instructor zone plus graphic zones for timer, rep counter, and modification inset.",
+    "sequenceOrganization": "Block Sequences (warm-up/each exercise/cool-down) from the EditorialPlan; each block reuses the same component layout for predictability.",
+    "reusableComponents": [
+      "ExerciseTitle (name + target muscles)",
+      "RepCounter (animated count)",
+      "IntervalTimer (work/rest clock)",
+      "ModificationInset (easier/harder variant PiP)"
+    ],
+    "timingStrategy": "Real-time pacing (no compression of follow-along segments); rest intervals explicit; beat only as metronome where helpful.",
+    "typography": "Extra-large counts/timers legible at 3m; exercise names static during execution.",
+    "transitions": "Straight cuts between blocks; countdown transitions into work intervals.",
+    "animation": "Timer/count animations only — the instructor's movement is never altered or sped up.",
+    "audioIntegration": "Cueing voice forward; metronome/music bed subordinate; rest-interval chimes distinct from work cues.",
+    "responsiveLayout": "Full-body framing with headroom; overlays never cover joints/limbs; vertical derivative keeps instructor center.",
+    "renderingConsiderations": "Native fps capture preserved (no frame blending of fast movements); render long-form in block segments."
+  }
+}

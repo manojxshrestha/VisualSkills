@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-current%20LTS-blue" alt="Node.js (current LTS)">
-  <img src="https://img.shields.io/badge/tests-420%20passing-brightgreen" alt="Tests: 420 passing">
+  <img src="https://img.shields.io/badge/tests-772%20passing-brightgreen" alt="Tests: 772 passing">
   <img src="https://img.shields.io/badge/Remotion-4.x%20integration-purple" alt="Remotion 4 integration">
   <img src="https://img.shields.io/badge/workflow-9%20stages-blueviolet" alt="Nine-stage workflow">
   <img src="https://img.shields.io/badge/audio-rights%20pipeline-orange" alt="Audio rights pipeline">
@@ -46,14 +46,23 @@ never treats an asset as licensed merely because it exists in a folder.
 **New here?** Start with the [Usage Guide](docs/USAGE.md) for an end-to-end
 walkthrough, or jump to [Quick start](#quick-start) below.
 
+> **In plain words:** VisualSkills helps an AI agent plan and produce
+> commercial videos (ads, promos, explainers) with Remotion — without
+> inventing claims, using unlicensed music, or guessing quality.
+> **Start:** clone this repo into your Remotion project, copy
+> `visualskills.config.example.json` to `visualskills.config.json`, then
+> ask your agent: *"Use the VisualSkills skill to make a 30-second ad for my product."*
+> (details in [Quick start](#quick-start) and the [Usage Guide](docs/USAGE.md)).
+> **Checking a finished video:** `qa run` (production readiness) and
+> `inspect run` (render inspection) tell you pass/fail with evidence.
+
 ## Status
 
-Implemented and usable: configuration loading, read-only audio inventory,
-catalogue records and writing, rights evaluation, deterministic audio
-selection, palettes, delivery-profile resolution, four QA validators plus a
-QA runner, a nine-stage prompt workflow, and a complete 30-second sample
-SaaS commercial (9:16 + 16:9, Remotion compositions included). The full test
-suite (420 tests) passes.
+Implemented and usable: the full pipeline from brief to QA — configuration,
+audio catalogue/rights/selection, claims evidence discipline, media + audio
+analysis, editorial assembly, all 35 genre profiles, unified production QA
+(`qa run`), render inspection + revision workflow, hardware-aware execution,
+and a complete sample SaaS commercial. **772 tests pass.**
 
 The sample commercial's audio is silent placeholder audio, so its loudness
 checks fail until real mastered audio is supplied — see
@@ -132,8 +141,11 @@ technical Remotion decisions. VisualSkills specifies *what* must appear and
 
 - **Node.js** (current LTS; native ES modules + `node:test`). No third-party
   runtime dependencies for the toolkit itself.
-- **ffmpeg/ffprobe** on `PATH` — required only by the production QA
-  validator (`scripts/qa/validate-production.mjs`).
+- **ffmpeg/ffprobe** on `PATH` — required by media probing/scene
+  detection, the production QA validator, render inspection, and
+  hardware verification/benchmarks.
+- **Python 3** (with `scripts/analyze/requirements.txt`, incl. librosa) —
+  required only for `analyze audio`; everything else is Node-only.
 - For rendering the sample (or your own compositions): a Remotion project —
   the sample's dependencies (Remotion 4, React 18) install via npm.
 - Audio inventory requires `O_NOFOLLOW`; supported on Linux/macOS and
@@ -185,7 +197,11 @@ cd my-video        # your Remotion project directory
 opencode
 ```
 
-Then ask the agent to use the VisualSkills skill/prompts — see
+Then ask the agent to use the VisualSkills skill — you do **not** need to
+feed it the nine prompt files yourself; the skill loads automatically (or
+name its path once, e.g. `~/VisualSkills/.agents/skills/visualskills/SKILL.md`,
+if VisualSkills is cloned outside your project) and the agent reads
+`prompts/01-…09-*.md` on its own. See
 [Using the nine prompts](docs/PROMPTS.md) and the
 [Usage Guide](docs/USAGE.md). `npm run dev`, started in your Remotion
 project directory above, serves the Remotion Studio preview while the
@@ -200,7 +216,7 @@ the dev terminal to open Studio). See the
 
 ```bash
 # 1. Run the test suite (no dependencies needed)
-node --test tests/audio/*.test.mjs tests/delivery/*.test.mjs tests/profiles/*.test.mjs tests/qa/*.test.mjs
+node --test tests/**/*.test.mjs
 
 # 2. Explore the sample project
 cd examples/sample-saas-ad
@@ -210,12 +226,40 @@ node ../../scripts/qa/index.mjs qa-config.json   # QA the 9:16 render (preview m
 node ../../scripts/qa/index.mjs qa-config-16x9.json
 ```
 
-For a real production, configure a consumer project (see
-[Configuration](#configuration)) and follow the nine-stage workflow in the
-[Usage Guide](docs/USAGE.md). The VisualSkills skill
-(`.agents/skills/visualskills/SKILL.md`) orchestrates the stages when your
-agent loads it; the prompt files in `prompts/` can also be run stage by
-stage.
+## Command line (CLI)
+
+One deterministic CLI drives the whole pipeline — no install needed:
+
+```bash
+node scripts/cli/index.mjs [global-flags] <subcommand> [args]
+node scripts/cli/index.mjs <subcommand> --help   # exact flags for any command
+```
+
+Every command prints one JSON object to **stdout (exit 0)** or **stderr
+(exit 1)**. Outputs are deterministic (seed-derived timestamps, sorted
+keys, content hashes). Common global flags: `--project-root=DIR`,
+`--config=PATH`, `--manifest=PATH`, `--seed=STRING`, `--dry-run`,
+`--log-level=LEVEL`. Paths must stay inside the project root.
+Full example sessions are in the [Usage Guide](docs/USAGE.md).
+
+| Command | What it does |
+| --- | --- |
+| `init` | Create `production-manifest.json` |
+| `manifest add / resolve` | Register / look up artefacts by `id:scope` |
+| `brief create / validate` | Create and validate the IntakeBrief |
+| `claims create / validate / resolve` | Claims register lifecycle |
+| `analyze probe` | ffprobe media files → MediaIndex (SHA-256, duration, streams) |
+| `analyze scenes` | FFmpeg scdet shot detection → MediaIndex shots |
+| `analyze audio` | librosa tempo/beats/sections/loudness → AudioAnalysis |
+| `editorial create` | Assemble EditorialPlan from brief+claims+media+audio (**`--genre-id` required**) |
+| `editorial validate / resolve` | Structural + cross-reference gating; resolve registers the plan |
+| `genre list / show / validate` | 35 genre profiles, completeness validation (`--strict`) |
+| `genre resolve / recommend` | Genre↔brief compatibility; genre advice for a plan (advisory) |
+| `qa run` | Unified evidence-based QA → deterministic report, exit 1 iff blocked |
+| `qa freshness` | Exit 1 if a QA report no longer matches its inputs (media bytes included) |
+| `inspect run / validate / resolve` | Stage-08 render inspection (technical/visual/editorial findings) |
+| `revision plan / validate / feedback / check` | RevisionRequest lifecycle with append-only history |
+| `hardware detect / verify / profile / benchmark` | Capability detection, execution verification, `auto/cpu/gpu` profiles, measured benchmarks |
 
 ## Project structure
 
@@ -228,16 +272,25 @@ VisualSkills/
 ├── .agents/skills/visualskills/SKILL.md   # the one production skill
 ├── prompts/                   # nine workflow stage prompts (01–09)
 ├── profiles/                  # industry + video-type profiles, styles, aspects
+│   ├── genre.schema.json      # genre profile schema (schema 1.0, 38 required fields + Phase-8 sections)
+│   ├── video-types/<category>/ # 35 production-complete genre profiles
+│   └── orphaned-genres/     # quarantined non-taxonomy profiles (not loaded)
 ├── config/
 │   ├── audio-policy.json      # rights/selection policy (schema 1.9)
 │   └── delivery-profiles.json # delivery targets (schema 1.0)
 ├── audio/palettes.json        # sonic palettes (schema 1.0)
 ├── runtime/                   # empty by design (no justified runtime helper yet)
 ├── scripts/
+│   ├── analyze/               # media probe, scene detection (Phase 2a), audio analysis (Phase 2b)
 │   ├── audio/                 # config, inventory, catalog, rights, selection, palette, writer
 │   ├── delivery/profile.mjs   # delivery-profile loading/resolution
-│   └── qa/                    # QA validators + runner (+ utils)
-├── tests/                     # 420 tests (audio, delivery, profiles, qa)
+│   ├── cli/                   # deterministic CLI (Phases 1–8: genre, qa, inspect, revision, hardware)
+│   ├── editorial/             # Phase 3 editorial intelligence + plan validation
+│   ├── genre/registry.mjs     # genre taxonomy, loading, completeness validation, enhancer
+│   ├── inspect/               # Phase 6 render inspection + revision workflow
+│   ├── hardware/              # Phase 7 capability detection, registry, execution profiles
+│   └── qa/                    # legacy QA validators + runner, production QA, validate-inspection (+ utils)
+├── tests/                     # 772 tests (audio, delivery, profiles, qa, analyze, cli, lint, genre, hardware, inspect)
 └── examples/
     └── sample-saas-ad/        # complete sample Remotion project + QA configs
 ```
@@ -280,6 +333,7 @@ project root. Relative paths resolve against that root.
 | `projectId`, `seed` | no | Non-empty strings when present. |
 | `visualskillsDir`, `catalogDir`, `publicAssetsDir` | yes | Directories (relative to project root). |
 | `deliveryProfile` | no | Delivery profile id, or `null`. |
+| `executionProfile` | no | `auto` \| `cpu` \| `gpu` hardware execution profile (Phase 7); absent means `auto`. |
 | `audioSources` | yes | Array (may be `[]`); each entry: `id` plus exactly one of `path` / `pathEnv`. |
 
 `pathEnv` names an environment variable holding the **complete** audio-source
@@ -357,6 +411,12 @@ missing context fail closed.
 
 ## Production QA and validation
 
+> The commands below are the **legacy prompt-workflow validators**
+> (storyboard/production-spec artefacts). For CLI-pipeline productions use
+> `qa run` (see [CLI — `qa run`](#qa-run--unified-evidence-based-production-qa-phase-5)),
+> which recomputes readiness from IntakeBrief/Claims/MediaIndex/AudioAnalysis/
+> Genre/EditorialPlan evidence and is the authoritative readiness gate.
+
 ```bash
 node scripts/qa/index.mjs <qa-config.json>           # all four validators
 node scripts/qa/validate-production.mjs <video> <deliveryProfileId> <expectedSeconds> [tolerance]
@@ -407,12 +467,18 @@ or malformed versions.
 - Inventory scanning fails closed on platforms without `O_NOFOLLOW` (Windows).
 - No text-to-speech or voice cloning (v1); use supplied voice recordings or captions.
 - No provider integrations: media generation is prompt/spec only, never at render time.
-- No automated perceived A/V-sync detection (manual inspection, attestation-based).
+- No lip-sync/perceived A/V-sync detection: inspection automates beat-anchor
+  and cut alignment, but lip-sync and perceived sync remain human review.
+- No OCR/text-bbox or composition judgement in inspection: safe-area and
+  readability checks are reported unevaluated, never passed silently.
+- Reviewer attestation for rights is a human approval record, not
+  cryptographic authentication; hash integrity holds at QA/freshness-check
+  time (TOCTOU applies to later rendering).
 - `manual-review` visual restrictions always block — by design, until replaced with structured restrictions in source data.
 
 ## Troubleshooting
 
-- **`schemaVersion … is not supported`** — your document declares a version the consumer doesn't support; align it with the contract's supported set (policy `1.9`, everything else `1.0` today).
+- **`schemaVersion … is not supported`** — your document declares a version the consumer doesn't support; align it with the contract's supported set (audio policy `1.9`, QA report `1.1`, everything else `1.0` today). Pre-1.1 QA reports fail freshness closed and must be regenerated with `qa run`.
 - **QA path not found** — QA config paths resolve relative to the *config file*, not your shell cwd.
 - **Audio source unavailable** — check the `pathEnv` variable is set; see `unavailableAudioSources`.
 - **Selection returns empty** — expected when no declaration covers the requested use; check rights declarations/context rather than loosening statuses.
@@ -429,3 +495,9 @@ or malformed versions.
 - [`.agents/skills/visualskills/SKILL.md`](.agents/skills/visualskills/SKILL.md) — the production orchestrator skill.
 - [`prompts/`](prompts/) — the nine stage prompts (01-intake … 09-final-report).
 - Remotion itself: the official Remotion documentation and the installed official Remotion Agent Skills are authoritative for all Remotion functionality.
+
+---
+
+- Remotion is used under the [Remotion Free License](https://www.remotion.dev/pricing) — check your eligibility before commercial rendering.
+- VisualSkills itself is MIT-licensed (see [LICENSE](LICENSE)).
+- Everything else in this repo is free/open-source (Node standard library, React/TypeScript, NumPy/SciPy/librosa) with no paid services.

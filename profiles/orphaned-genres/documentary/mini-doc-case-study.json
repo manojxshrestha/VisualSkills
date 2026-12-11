@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "documentary/mini-doc-case-study",
+  "displayName": "Mini-Documentaries & Case Studies",
+  "categoryId": "documentary",
+  "phase": 8,
+  "toneValues": ["authentic", "evidence-based", "human-centered", "nuanced", "trustworthy"],
+  "visualLanguage": {
+    "composition": "cinematic-verite",
+    "framing": "environmental-portrait",
+    "colourPalette": "natural-cinematic",
+    "lightingApproach": "available-practical"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 10, "type": "human-story" },
+    "informationDensity": "moderate",
+    "credibilitySignals": ["primary-sources", "data-evidence", "multiple-perspectives", "context", "no-hidden-agenda"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9", "9:16"],
+    "safeZoneMargins": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 180, "maxSeconds": 1800, "optimalSeconds": 600 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.7,
+      "beats": [
+        { "id": "hook", "purpose": "hook", "targetShare": 0.05, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["cold-open", "establishing-shot", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "context", "purpose": "setup", "targetShare": 0.1, "minSeconds": 20, "maxSeconds": 60, "requiredTechniques": ["continuity-editing", "montage", "match-cut"], "prohibitedTechniques": ["jump-cut"] },
+        { "id": "protagonist", "purpose": "problem", "targetShare": 0.15, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["continuity-editing", "reaction-shot", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "challenge", "purpose": "demo", "targetShare": 0.25, "minSeconds": 45, "maxSeconds": 180, "requiredTechniques": ["continuity-editing", "montage", "j-cut", "l-cut"], "prohibitedTechniques": [] },
+        { "id": "resolution", "purpose": "solution", "targetShare": 0.2, "minSeconds": 30, "maxSeconds": 120, "requiredTechniques": ["match-cut", "emotional-pause", "callback"], "prohibitedTechniques": [] },
+        { "id": "implication", "purpose": "reinforce", "targetShare": 0.15, "minSeconds": 20, "maxSeconds": 60, "requiredTechniques": ["continuity-editing", "strategic-silence", "callback"], "prohibitedTechniques": [] },
+        { "id": "close", "purpose": "brand-close", "targetShare": 0.1, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["emotional-pause", "callback"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["hook", "context", "protagonist", "challenge", "resolution", "implication", "close"],
+  "hookTypes": ["human-story", "visual-poetry", "provocative-question", "striking-image", "sound-first"],
+  "ctaStyles": ["learn-more", "support-cause", "read-full-story", "share", "donate", "contact"],
+  "visualStyles": ["verite", "cinematic-broll", "archival", "data-visualization", "environmental-portrait", "detail-insert"],
+  "shotTypes": [
+    { "type": "opening-sequence", "purpose": "hook", "required": true, "durationGuidance": { "minFrames": 90, "maxFrames": 300, "optimalFrames": 180 } },
+    { "type": "environment-establishing", "purpose": "context", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "protagonist-intro", "purpose": "protagonist", "required": true, "durationGuidance": { "minFrames": 90, "maxFrames": 300, "optimalFrames": 180 } },
+    { "type": "verite-scenes", "purpose": "challenge", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "interview", "purpose": "challenge", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "archival-footage", "purpose": "context", "required": false, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "data-graphic", "purpose": "implication", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "resolution-moment", "purpose": "resolution", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "closing-image", "purpose": "close", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 8,
+    "cutawayOpportunities": ["hands-working", "environment-detail", "process-step", "reaction", "time-passage", "community"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["match", "dissolve", "fade", "j-cut", "l-cut"],
+    "avoid": ["wipe", "slide", "push", "zoom", "jump-cut", "speed-ramp"]
+  },
+  "averageSceneSeconds": 15,
+  "maximumSceneSeconds": 45,
+  "cutDensityRange": { "minCutsPerMinute": 5, "maxCutsPerMinute": 15 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "emotional-beat", "reason": "Human moment breathes" },
+      { "purpose": "complex-explanation", "reason": "Comprehension" },
+      { "purpose": "verite-observation", "reason": "Observational pacing" }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 30, "placement": "pre-hook" },
+    { "purpose": "emotional-breath", "minDurationFrames": 60, "placement": "transition" },
+    { "purpose": "verite-hold", "minDurationFrames": 90, "placement": "post-reveal" },
+    { "purpose": "closing-reflection", "minDurationFrames": 60, "placement": "ending" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 25, "attackFrames": 10, "releaseFrames": 20, "onlyDuringDialogue": true },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "documentary-natural",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    { "type": "interview-footage", "description": "Primary subject interviews (multi-cam preferred)", "minCount": 2, "tags": ["interview", "subject", "primary"] },
+    { "type": "verite-footage", "description": "Observational footage of subject in context", "minCount": 20, "tags": ["verite", "observational", "context", "daily-life"] },
+    { "type": "broll-footage", "description": "Environment, process, detail, community", "minCount": 30, "tags": ["broll", "environment", "detail", "process"] },
+    { "type": "archival-assets", "description": "Photos, documents, footage (rights cleared)", "minCount": 5, "tags": ["archival", "photos", "documents", "rights-cleared"] },
+    { "type": "data-sources", "description": "Data, reports, studies for visualization", "minCount": 3, "tags": ["data", "reports", "studies", "evidence"] },
+    { "type": "brand-assets", "description": "Production branding, credits, partner logos", "minCount": 1, "tags": ["brand", "credits", "partners"] }
+  ],
+  "deliveryAspects": ["16:9", "9:16"],
+  "platformOverrides": {
+    "youtube": { "aspectRatio": "16:9", "maxDurationSeconds": 1800, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "streaming": { "aspectRatio": "16:9", "maxDurationSeconds": 1800, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "social-short": { "aspectRatio": "9:16", "maxDurationSeconds": 180, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-subject-consent", "description": "All subjects signed releases; ethical guidelines followed", "severity": "error", "detector": "validate-rights" },
+    { "checkId": "qa-factual-accuracy", "description": "All claims verified with primary sources", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-multiple-perspectives", "description": "Relevant perspectives represented fairly", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-archival-rights", "description": "All archival footage/photos rights cleared", "severity": "error", "detector": "validate-rights" },
+    { "checkId": "qa-no-hidden-agenda", "description": "Editorial independence maintained", "severity": "error", "detector": "manual-review" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["interview-segments", "verite-sequence", "scene-transitions"], "avoidWhen": [] },
+    "match-cut": { "preference": "required", "useWhen": ["visual-echo", "time-passage", "theme-transition", "environment-to-subject"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["verite-authenticity", "interview-continuity", "emotional-flow"] },
+    "j-cut": { "preference": "required", "useWhen": ["audio-leads-visual", "interview-voiceover-broll", "sound-bridge"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["visual-holds-under-audio", "subject-dwell", "environment-linger"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "preferred", "useWhen": ["parallel-stories", "then-now", "perspective-contrast"], "avoidWhen": ["single-protagonist"] },
+    "parallel-editing": { "preference": "neutral", "useWhen": ["multi-character", "cause-effect"], "avoidWhen": ["single-story"] },
+    "montage": { "preference": "required", "useWhen": ["time-compression", "process-sequence", "evidence-cascade", "daily-life"], "avoidWhen": ["intimate-moment", "verite-observation"] },
+    "rhythmic-editing": { "preference": "neutral", "useWhen": ["music-sequence", "poetic-montage"], "avoidWhen": ["dialogue-led", "interview", "verite"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["scene-continuity", "interview-flow", "narrative-arc"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "required", "useWhen": ["subject-reaction", "community-reaction", "expert-response", "emotional-beat"], "avoidWhen": [] },
+    "establishing-shot": { "preference": "required", "useWhen": ["new-location", "time-jump", "scale", "context"], "avoidWhen": [] },
+    "shot-reverse-shot": { "preference": "preferred", "useWhen": ["interview", "conversation", "dialogue"], "avoidWhen": ["verite-observation"] },
+    "callback": { "preference": "required", "useWhen": ["opening-image-returns", "theme-echo", "protagonist-growth"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["uncertain-outcome", "investigation"], "avoidWhen": ["resolution", "reflection"] },
+    "cold-open": { "preference": "required", "useWhen": ["immersive-start", "human-hook", "visual-poetry"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["hook-to-protagonist", "question-to-investigation"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["verite-pace", "emotional-authenticity", "observational"] },
+    "beat-synced-montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["verite", "dialogue", "authentic-pacing"] },
+    "emotional-pause": { "preference": "required", "useWhen": ["revelation", "emotional-peak", "silence-speaks", "closing-image"], "avoidWhen": ["information-dense"] },
+    "strategic-silence": { "preference": "required", "useWhen": ["post-revelation", "subject-reflection", "verite-observation", "ending"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "required", "useWhen": ["multi-cam-interview", "verite-angles", "event-coverage"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": ["ffmpeg", "davinci-resolve", "multi-cam-setup"],
+    "notes": "Ethical documentary practices essential. Subject consent and ongoing consultation. Rights clearance for all archival. Multi-cam interviews. Long-form storage needs. Color grade for natural look. Fact-checking workflow."
+  }
+}

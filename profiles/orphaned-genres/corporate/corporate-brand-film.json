@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/corporate-brand-film",
+  "displayName": "Corporate Brand Films",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": ["professional", "inspiring", "authentic", "premium", "values-driven"],
+  "visualLanguage": {
+    "composition": "cinematic-wide",
+    "framing": "mixed-establishing-intimate",
+    "colourPalette": "brand-sophisticated",
+    "lightingApproach": "cinematic-controlled"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 5, "type": "visual" },
+    "informationDensity": "moderate",
+    "credibilitySignals": ["production-quality", "real-employees", "real-locations", "leadership-presence", "values-in-action"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9"],
+    "safeZoneMargins": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 60, "maxSeconds": 300, "optimalSeconds": 120 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.7,
+      "beats": [
+        { "id": "opening", "purpose": "hook", "targetShare": 0.1, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["cold-open", "establishing-shot"], "prohibitedTechniques": [] },
+        { "id": "purpose", "purpose": "problem", "targetShare": 0.15, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["continuity-editing", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "people", "purpose": "solution", "targetShare": 0.3, "minSeconds": 20, "maxSeconds": 60, "requiredTechniques": ["match-cut", "montage", "reaction-shot"], "prohibitedTechniques": [] },
+        { "id": "impact", "purpose": "demo", "targetShare": 0.2, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["continuity-editing", "callback"], "prohibitedTechniques": [] },
+        { "id": "vision", "purpose": "reinforce", "targetShare": 0.15, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["emotional-pause", "strategic-silence"], "prohibitedTechniques": [] },
+        { "id": "close", "purpose": "brand-close", "targetShare": 0.1, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["callback"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["hook", "purpose", "people", "impact", "vision", "close"],
+  "hookTypes": ["visual", "question", "story", "values-statement"],
+  "ctaStyles": ["learn-more", "contact-us", "join-us", "visit-website", "follow-journey"],
+  "visualStyles": ["cinematic", "employee-focused", "location-based", "detail-craft", "timeless"],
+  "shotTypes": [
+    { "type": "establishing-wide", "purpose": "hook", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "employee-portrait", "purpose": "people", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 120, "optimalFrames": 60 } },
+    { "type": "process-detail", "purpose": "people", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } },
+    { "type": "leadership-moment", "purpose": "purpose", "required": false, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 60 } },
+    { "type": "impact-evidence", "purpose": "impact", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 120, "optimalFrames": 60 } },
+    { "type": "brand-lockup", "purpose": "close", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": ["office-environment", "manufacturing", "customer-interaction", "community", "sustainability"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["match", "dissolve", "fade"],
+    "avoid": ["wipe", "slide", "push", "zoom", "jump-cut"]
+  },
+  "averageSceneSeconds": 8,
+  "maximumSceneSeconds": 20,
+  "cutDensityRange": { "minCutsPerMinute": 6, "maxCutsPerMinute": 15 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "employee-story", "reason": "Authentic pacing for personal stories" },
+      { "purpose": "values-moment", "reason": "Let values land" }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 15, "placement": "pre-hook" },
+    { "purpose": "story-breath", "minDurationFrames": 30, "placement": "transition" },
+    { "purpose": "vision-hold", "minDurationFrames": 30, "placement": "pre-cta" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 20, "attackFrames": 10, "releaseFrames": 20, "onlyDuringDialogue": true },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "corporate-premium",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    { "type": "location-footage", "description": "Company locations, offices, facilities", "minCount": 5, "tags": ["location", "facility", "environment"] },
+    { "type": "employee-footage", "description": "Real employees in authentic moments", "minCount": 10, "tags": ["employee", "authentic", "people"] },
+    { "type": "process-footage", "description": "Work processes, craftsmanship, detail", "minCount": 8, "tags": ["process", "detail", "craft"] },
+    { "type": "leadership-footage", "description": "Leadership speaking/acting (optional)", "minCount": 0, "tags": ["leadership", "executive", "vision"] },
+    { "type": "impact-footage", "description": "Customer/community impact evidence", "minCount": 3, "tags": ["impact", "customer", "community"] },
+    { "type": "brand-assets", "description": "Logo, tagline, brand guidelines", "minCount": 1, "tags": ["brand", "logo", "guidelines"] }
+  ],
+  "deliveryAspects": ["16:9"],
+  "platformOverrides": {
+    "website": { "aspectRatio": "16:9", "maxDurationSeconds": 300, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "linkedin": { "aspectRatio": "16:9", "maxDurationSeconds": 180, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 12, "leftPercent": 5, "rightPercent": 5 } },
+    "internal": { "aspectRatio": "16:9", "maxDurationSeconds": 300, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-authentic-people", "description": "Employees feel real, not acted", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-brand-consistency", "description": "Visuals align with brand guidelines", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-production-quality", "description": "Cinematic production quality throughout", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-message-clear", "description": "Brand purpose and values clearly communicated", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-diversity-inclusion", "description": "Diverse representation in employee footage", "severity": "warning", "detector": "manual-review" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["narrative-flow", "interview-segments"], "avoidWhen": [] },
+    "match-cut": { "preference": "required", "useWhen": ["theme-transition", "visual-echo", "process-to-outcome"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["authentic-stories", "cinematic-flow"] },
+    "j-cut": { "preference": "preferred", "useWhen": ["voiceover-leads-visual", "audio-bridge"], "avoidWhen": [] },
+    "l-cut": { "preference": "preferred", "useWhen": ["visual-holds-under-audio", "reaction-dwell"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-narrative"] },
+    "parallel-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-thread"] },
+    "montage": { "preference": "required", "useWhen": ["people-cascade", "location-tour", "process-sequence"], "avoidWhen": ["intimate-moment"] },
+    "rhythmic-editing": { "preference": "neutral", "useWhen": ["music-montage"], "avoidWhen": ["dialogue-led"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["story-continuity", "process-flow"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "required", "useWhen": ["employee-reaction", "customer-delight", "team-collaboration"], "avoidWhen": [] },
+    "establishing-shot": { "preference": "required", "useWhen": ["new-location", "scale", "context"], "avoidWhen": [] },
+    "shot-reverse-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["non-dialogue"] },
+    "callback": { "preference": "required", "useWhen": ["opening-echoed-in-close", "theme-return"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["challenge-build-up"], "avoidWhen": ["resolution", "values-moment"] },
+    "cold-open": { "preference": "required", "useWhen": ["visual-hook", "immersive-start"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["hook-to-purpose"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["cinematic-pacing", "dialogue"] },
+    "beat-synced-montage": { "preference": "neutral", "useWhen": ["music-driven-sequence"], "avoidWhen": ["dialogue", "authentic-moments"] },
+    "emotional-pause": { "preference": "required", "useWhen": ["values-statement", "impact-reveal", "vision-moment", "close"], "avoidWhen": ["fast-montage"] },
+    "strategic-silence": { "preference": "preferred", "useWhen": ["pre-vision", "post-impact", "transition"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "preferred", "useWhen": ["multi-angle-interview", "event-coverage"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": ["ffmpeg", "davinci-resolve"],
+    "notes": "Cinematic quality expected. Real employees, not actors. Multiple locations. Color grade critical. Approvals needed for employee likeness."
+  }
+}

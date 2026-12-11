@@ -1,0 +1,1164 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://visualskills.example.com/genre.schema.json",
+  "title": "VisualSkills Genre Profile Schema",
+  "description": "Schema for genre-specific video production profiles. Each profile contains 38 required fields organised into 8 hierarchical sections covering identity, editorial characteristics, narrative structure, shot grammar, pacing, audio, motion/continuity, and asset/delivery requirements. Phase 8 added two optional sections (creativeDirection, remotionGuidance) required for completeness validation; profile schemaVersion remains \"1.0\" because the fields are additive and consumers may ignore them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "genreId",
+    "displayName",
+    "categoryId",
+    "phase",
+    "toneValues",
+    "visualLanguage",
+    "audienceExpectations",
+    "platformNorms",
+    "narrativeStructures",
+    "scenePurposeValues",
+    "hookTypes",
+    "ctaStyles",
+    "visualStyles",
+    "shotTypes",
+    "coverageRules",
+    "sequencingConstraints",
+    "transitionStyle",
+    "averageSceneSeconds",
+    "maximumSceneSeconds",
+    "cutDensityRange",
+    "rhythmProfile",
+    "musicRole",
+    "energyCurveShape",
+    "sfxDensity",
+    "silenceWindows",
+    "duckingRules",
+    "motionIdentityRef",
+    "kineticTypographyRules",
+    "titleStyle",
+    "lowerThirdStyle",
+    "colorContinuity",
+    "requiredSourceAssets",
+    "deliveryAspects",
+    "platformOverrides",
+    "genreSpecificQA",
+    "techniquePreferences",
+    "hardwareConstraints"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Genre profile schema version. Must be '1.0'."
+    },
+    "genreId": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+/[a-z0-9-]+$",
+      "description": "Stable, unique identifier in format 'category/video-type' (e.g., 'commercial/product-commercial'). Must match the filename path."
+    },
+    "displayName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "description": "Human-readable display name for the genre."
+    },
+    "categoryId": {
+      "type": "string",
+      "enum": [
+        "commercial",
+        "trailer",
+        "social",
+        "corporate",
+        "education",
+        "film"
+      ],
+      "description": "Category this genre belongs to."
+    },
+    "phase": {
+      "type": "integer",
+      "enum": [
+        4,
+        8
+      ],
+      "description": "Implementation phase: 4 for initial five profiles, 8 for remaining 30."
+    },
+    "toneValues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Allowed tone descriptors for this genre (e.g., 'cinematic', 'premium', 'energetic')."
+    },
+    "visualLanguage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "composition",
+        "framing",
+        "colourPalette",
+        "lightingApproach"
+      ],
+      "properties": {
+        "composition": {
+          "type": "string",
+          "description": "Primary composition approach (e.g., 'centered-hero', 'rule-of-thirds', 'dynamic-asymmetry')."
+        },
+        "framing": {
+          "type": "string",
+          "description": "Default framing style (e.g., 'tight-product', 'wide-establishing', 'mobile-vertical-safe')."
+        },
+        "colourPalette": {
+          "type": "string",
+          "description": "Colour approach (e.g., 'brand-driven', 'natural-appetite', 'high-contrast', 'muted-cinematic')."
+        },
+        "lightingApproach": {
+          "type": "string",
+          "description": "Lighting style (e.g., 'studio-controlled', 'natural-available', 'dramatic-rim', 'flat-even')."
+        }
+      }
+    },
+    "audienceExpectations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "retentionCurve",
+        "hookTiming",
+        "informationDensity",
+        "credibilitySignals"
+      ],
+      "properties": {
+        "retentionCurve": {
+          "type": "string",
+          "enum": [
+            "front-loaded",
+            "steady",
+            "escalating",
+            "climax-heavy"
+          ],
+          "description": "Expected audience retention pattern."
+        },
+        "hookTiming": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "withinSeconds",
+            "type"
+          ],
+          "properties": {
+            "withinSeconds": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 5
+            },
+            "type": {
+              "type": "string",
+              "description": "Hook type (e.g., 'visual', 'question', 'statistic', 'cold-open')."
+            }
+          }
+        },
+        "informationDensity": {
+          "type": "string",
+          "enum": [
+            "low",
+            "moderate",
+            "high",
+            "variable"
+          ],
+          "description": "How much information per second the audience expects."
+        },
+        "credibilitySignals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Signals that build trust (e.g., 'specs-on-screen', 'real-footage', 'expert-testimonial')."
+        }
+      }
+    },
+    "platformNorms": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "primaryAspectRatios",
+        "safeZoneMargins",
+        "durationExpectations",
+        "captionRequirements"
+      ],
+      "properties": {
+        "primaryAspectRatios": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]+:[0-9]+$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "safeZoneMargins": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "topPercent",
+            "bottomPercent",
+            "leftPercent",
+            "rightPercent"
+          ],
+          "properties": {
+            "topPercent": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 20
+            },
+            "bottomPercent": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 20
+            },
+            "leftPercent": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "rightPercent": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            }
+          }
+        },
+        "durationExpectations": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "minSeconds",
+            "maxSeconds",
+            "optimalSeconds"
+          ],
+          "properties": {
+            "minSeconds": {
+              "type": "number",
+              "minimum": 1
+            },
+            "maxSeconds": {
+              "type": "number",
+              "minimum": 1
+            },
+            "optimalSeconds": {
+              "type": "number",
+              "minimum": 1
+            }
+          }
+        },
+        "captionRequirements": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "required",
+            "style",
+            "syncToleranceFrames"
+          ],
+          "properties": {
+            "required": {
+              "type": "boolean"
+            },
+            "style": {
+              "type": "string",
+              "enum": [
+                "burned-in",
+                "sidecar-srt",
+                "platform-native",
+                "dynamic-kinetic"
+              ]
+            },
+            "syncToleranceFrames": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            }
+          }
+        }
+      }
+    },
+    "narrativeStructures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "structureId",
+          "weight",
+          "beats"
+        ],
+        "properties": {
+          "structureId": {
+            "type": "string",
+            "enum": [
+              "problem-solution",
+              "hero-journey",
+              "three-act",
+              "feature-benefit",
+              "comparison",
+              "listicle",
+              "teaser-trailer"
+            ]
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "beats": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "purpose",
+                "targetShare",
+                "minSeconds",
+                "maxSeconds",
+                "requiredTechniques",
+                "prohibitedTechniques"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "purpose": {
+                  "type": "string"
+                },
+                "targetShare": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "minSeconds": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "maxSeconds": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "requiredTechniques": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "prohibitedTechniques": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "minItems": 1
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "scenePurposeValues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Allowed scene purposes for this genre."
+    },
+    "hookTypes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Allowed hook types for this genre."
+    },
+    "ctaStyles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Allowed CTA styles for this genre."
+    },
+    "visualStyles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Allowed visual style descriptors for this genre."
+    },
+    "shotTypes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "purpose",
+          "required",
+          "durationGuidance"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "durationGuidance": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "minFrames",
+              "maxFrames",
+              "optimalFrames"
+            ],
+            "properties": {
+              "minFrames": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "maxFrames": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "optimalFrames": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "coverageRules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "establishingRequired",
+        "heroShotRequired",
+        "detailCoverageMin",
+        "cutawayOpportunities",
+        "missingCoverageWarning"
+      ],
+      "properties": {
+        "establishingRequired": {
+          "type": "boolean"
+        },
+        "heroShotRequired": {
+          "type": "boolean"
+        },
+        "detailCoverageMin": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cutawayOpportunities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "missingCoverageWarning": {
+          "type": "boolean"
+        }
+      }
+    },
+    "sequencingConstraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "openingMustBe",
+        "closingMustBe",
+        "beatOrderFixed",
+        "allowInterleaving"
+      ],
+      "properties": {
+        "openingMustBe": {
+          "type": "string"
+        },
+        "closingMustBe": {
+          "type": "string"
+        },
+        "beatOrderFixed": {
+          "type": "boolean"
+        },
+        "allowInterleaving": {
+          "type": "boolean"
+        }
+      }
+    },
+    "transitionStyle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "primary",
+        "secondary",
+        "avoid"
+      ],
+      "properties": {
+        "primary": {
+          "type": "string",
+          "enum": [
+            "cut",
+            "dissolve",
+            "fade",
+            "wipe",
+            "slide",
+            "push",
+            "zoom",
+            "match"
+          ]
+        },
+        "secondary": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "cut",
+              "dissolve",
+              "fade",
+              "wipe",
+              "slide",
+              "push",
+              "zoom",
+              "match"
+            ]
+          }
+        },
+        "avoid": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "cut",
+              "dissolve",
+              "fade",
+              "wipe",
+              "slide",
+              "push",
+              "zoom",
+              "match"
+            ]
+          }
+        }
+      }
+    },
+    "averageSceneSeconds": {
+      "type": "number",
+      "minimum": 0.5,
+      "description": "Average scene duration in seconds for typical pacing."
+    },
+    "maximumSceneSeconds": {
+      "type": "number",
+      "minimum": 1,
+      "description": "Maximum recommended scene duration before pacing intervention."
+    },
+    "cutDensityRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minCutsPerMinute",
+        "maxCutsPerMinute"
+      ],
+      "properties": {
+        "minCutsPerMinute": {
+          "type": "number",
+          "minimum": 0
+        },
+        "maxCutsPerMinute": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "rhythmProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "beatSyncPreference",
+        "antiBeatMoments"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "music-led",
+            "dialogue-led",
+            "hybrid",
+            "free-form"
+          ]
+        },
+        "beatSyncPreference": {
+          "type": "string",
+          "enum": [
+            "downbeat",
+            "beat",
+            "onset",
+            "section-boundary",
+            "any"
+          ]
+        },
+        "antiBeatMoments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "purpose",
+              "reason"
+            ],
+            "properties": {
+              "purpose": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "musicRole": {
+      "type": "string",
+      "enum": [
+        "foundation",
+        "background-bed",
+        "featured",
+        "sparse-or-none",
+        "driving",
+        "atmospheric",
+        "tension-building"
+      ]
+    },
+    "energyCurveShape": {
+      "type": "string",
+      "enum": [
+        "flat",
+        "ramp-up",
+        "ramp-down",
+        "peak-middle",
+        "peak-end",
+        "oscillating",
+        "escalating",
+        "climax-release"
+      ]
+    },
+    "sfxDensity": {
+      "type": "string",
+      "enum": [
+        "none",
+        "sparse",
+        "moderate",
+        "dense",
+        "rhythmic"
+      ],
+      "description": "Expected density of sound effects."
+    },
+    "silenceWindows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "purpose",
+          "minDurationFrames",
+          "placement"
+        ],
+        "properties": {
+          "purpose": {
+            "type": "string"
+          },
+          "minDurationFrames": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "placement": {
+            "type": "string",
+            "enum": [
+              "pre-hook",
+              "pre-cta",
+              "post-reveal",
+              "transition",
+              "ending"
+            ]
+          }
+        }
+      }
+    },
+    "duckingRules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "depthDb",
+        "attackFrames",
+        "releaseFrames",
+        "onlyDuringDialogue"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "depthDb": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 40
+        },
+        "attackFrames": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "releaseFrames": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "onlyDuringDialogue": {
+          "type": "boolean"
+        }
+      }
+    },
+    "motionIdentityRef": {
+      "type": "string",
+      "description": "Reference to a motion identity from profiles/motion/identities/ (e.g., 'cinematic-luxury', 'ui-clean', 'fast-social', 'explainer-diagram', 'trailer-epic')."
+    },
+    "kineticTypographyRules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "granularity",
+        "animationStyle",
+        "maxWordsPerFrame"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "granularity": {
+          "type": "string",
+          "enum": [
+            "per-word",
+            "per-line",
+            "per-phrase",
+            "per-sentence"
+          ]
+        },
+        "animationStyle": {
+          "type": "string",
+          "enum": [
+            "fade-slide",
+            "scale-pop",
+            "typewriter",
+            "morph",
+            "elastic",
+            "minimal"
+          ]
+        },
+        "maxWordsPerFrame": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        }
+      }
+    },
+    "titleStyle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "style",
+        "animation",
+        "safeZoneCompliant"
+      ],
+      "properties": {
+        "style": {
+          "type": "string",
+          "enum": [
+            "cinematic-title-card",
+            "kinetic-super",
+            "lower-third",
+            "centered-billboard",
+            "minimal-type",
+            "branded-lockup"
+          ]
+        },
+        "animation": {
+          "type": "string",
+          "enum": [
+            "fade",
+            "slide-up",
+            "scale",
+            "reveal-mask",
+            "character-by-character",
+            "none"
+          ]
+        },
+        "safeZoneCompliant": {
+          "type": "boolean"
+        }
+      }
+    },
+    "lowerThirdStyle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "style",
+        "animation",
+        "background",
+        "safeZoneCompliant"
+      ],
+      "properties": {
+        "style": {
+          "type": "string",
+          "enum": [
+            "clean-bar",
+            "branded-panel",
+            "animated-shape",
+            "minimal-text",
+            "social-handle"
+          ]
+        },
+        "animation": {
+          "type": "string",
+          "enum": [
+            "slide",
+            "fade",
+            "reveal",
+            "push",
+            "none"
+          ]
+        },
+        "background": {
+          "type": "string",
+          "enum": [
+            "solid",
+            "gradient",
+            "blur",
+            "transparent",
+            "branded"
+          ]
+        },
+        "safeZoneCompliant": {
+          "type": "boolean"
+        }
+      }
+    },
+    "colorContinuity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enforcePalette",
+        "transitionMethod",
+        "lutCategory",
+        "allowCreativeShift"
+      ],
+      "properties": {
+        "enforcePalette": {
+          "type": "boolean"
+        },
+        "transitionMethod": {
+          "type": "string",
+          "enum": [
+            "hard-cut",
+            "cross-dissolve",
+            "color-match-cut",
+            "lut-morph"
+          ]
+        },
+        "lutCategory": {
+          "type": "string"
+        },
+        "allowCreativeShift": {
+          "type": "boolean"
+        }
+      }
+    },
+    "requiredSourceAssets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "description",
+          "minCount",
+          "tags"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "minCount": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "deliveryAspects": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9]+:[0-9]+$"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "Recommended delivery aspect ratios for this genre."
+    },
+    "platformOverrides": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "aspectRatio": {
+            "type": "string",
+            "pattern": "^[0-9]+:[0-9]+$"
+          },
+          "maxDurationSeconds": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "captionStyle": {
+            "type": "string"
+          },
+          "safeZoneAdjustment": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "topPercent": {
+                "type": "number"
+              },
+              "bottomPercent": {
+                "type": "number"
+              },
+              "leftPercent": {
+                "type": "number"
+              },
+              "rightPercent": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    },
+    "genreSpecificQA": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "checkId",
+          "description",
+          "severity",
+          "detector"
+        ],
+        "properties": {
+          "checkId": {
+            "type": "string",
+            "pattern": "^qa-[a-z0-9-]+$"
+          },
+          "description": {
+            "type": "string"
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "error",
+              "warning",
+              "info"
+            ]
+          },
+          "detector": {
+            "type": "string",
+            "description": "Reference to validator or check implementation (e.g., 'validate-production', 'validate-sync', 'manual-review')."
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "techniquePreferences": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Mapping of 22 editorial techniques to useWhen/avoidWhen rules for this genre.",
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "preference",
+            "useWhen",
+            "avoidWhen"
+          ],
+          "properties": {
+            "preference": {
+              "type": "string",
+              "enum": [
+                "preferred",
+                "neutral",
+                "avoid",
+                "required"
+              ]
+            },
+            "useWhen": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "avoidWhen": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "hardwareConstraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gpuRequired",
+        "memoryIntensive",
+        "externalTools",
+        "notes"
+      ],
+      "properties": {
+        "gpuRequired": {
+          "type": "boolean"
+        },
+        "memoryIntensive": {
+          "type": "boolean"
+        },
+        "externalTools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "creativeDirection": {
+      "type": "object",
+      "description": "Creative direction intelligence (Phase 8): objectives, audience, storytelling approach, emotional progression, visual references, and mistakes to avoid. Additive optional field; completeness validation in scripts/genre/registry.mjs requires it for a profile to count as implemented.",
+      "additionalProperties": false,
+      "properties": {
+        "objectives": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        },
+        "audience": {
+          "type": "string",
+          "minLength": 10
+        },
+        "storytellingApproach": {
+          "type": "string",
+          "minLength": 20
+        },
+        "emotionalProgression": {
+          "type": "string",
+          "minLength": 10
+        },
+        "visualReferences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        },
+        "mistakesToAvoid": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        }
+      }
+    },
+    "remotionGuidance": {
+      "type": "object",
+      "description": "Actionable Remotion implementation guidance (Phase 8): composition structure, sequence organization, reusable components, timing, typography, transitions, animation, audio integration, responsive layout, rendering considerations. Additive optional field; completeness validation requires at least 8 of 10 keys substantive.",
+      "additionalProperties": false,
+      "properties": {
+        "compositionStructure": {
+          "type": "string",
+          "minLength": 20
+        },
+        "sequenceOrganization": {
+          "type": "string",
+          "minLength": 20
+        },
+        "reusableComponents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        },
+        "timingStrategy": {
+          "type": "string",
+          "minLength": 20
+        },
+        "typography": {
+          "type": "string",
+          "minLength": 20
+        },
+        "transitions": {
+          "type": "string",
+          "minLength": 20
+        },
+        "animation": {
+          "type": "string",
+          "minLength": 20
+        },
+        "audioIntegration": {
+          "type": "string",
+          "minLength": 20
+        },
+        "responsiveLayout": {
+          "type": "string",
+          "minLength": 20
+        },
+        "renderingConsiderations": {
+          "type": "string",
+          "minLength": 20
+        }
+      }
+    }
+  }
+}

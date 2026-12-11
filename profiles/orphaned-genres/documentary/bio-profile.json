@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "documentary/bio-profile",
+  "displayName": "Biographical Profiles & Character Studies",
+  "categoryId": "documentary",
+  "phase": 8,
+  "toneValues": ["intimate", "revealing", "balanced", "human", "legacy-focused"],
+  "visualLanguage": {
+    "composition": "character-centered",
+    "framing": "intimate-portrait",
+    "colourPalette": "subject-driven",
+    "lightingApproach": "natural-cinematic"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 10, "type": "character-reveal" },
+    "informationDensity": "moderate",
+    "credibilitySignals": ["subject-access", "inner-circle", "archival-personal", "vulnerability", "complexity", "no-hagiography"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9", "9:16"],
+    "safeZoneMargins": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 300, "maxSeconds": 3600, "optimalSeconds": 1200 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.8,
+      "beats": [
+        { "id": "essence", "purpose": "hook", "targetShare": 0.05, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["cold-open", "emotional-pause", "establishing-shot"], "prohibitedTechniques": [] },
+        { "id": "origins", "purpose": "setup", "targetShare": 0.15, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["continuity-editing", "montage", "archival", "match-cut"], "prohibitedTechniques": ["jump-cut"] },
+        { "id": "crucible", "purpose": "problem", "targetShare": 0.2, "minSeconds": 45, "maxSeconds": 150, "requiredTechniques": ["continuity-editing", "verite", "emotional-pause", "reaction-shot"], "prohibitedTechniques": [] },
+        { "id": "ascent", "purpose": "demo", "targetShare": 0.2, "minSeconds": 45, "maxSeconds": 150, "requiredTechniques": ["continuity-editing", "match-cut", "montage", "j-cut", "l-cut"], "prohibitedTechniques": [] },
+        { "id": "complexity", "purpose": "climax", "targetShare": 0.15, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["emotional-pause", "verite", "callback", "cross-cutting"], "prohibitedTechniques": [] },
+        { "id": "legacy", "purpose": "solution", "targetShare": 0.15, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["match-cut", "strategic-silence", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "reflection", "purpose": "reinforce", "targetShare": 0.05, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["callback", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "close", "purpose": "brand-close", "targetShare": 0.05, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["emotional-pause", "callback"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["essence", "origins", "crucible", "ascent", "complexity", "legacy", "reflection", "close"],
+  "hookTypes": ["character-reveal", "defining-moment", "paradox", "voice-first", "intimate-detail"],
+  "ctaStyles": ["learn-more", "support-cause", "read-memoir", "watch-full-doc", "discuss"],
+  "visualStyles": ["intimate-interview", "verite-daily-life", "personal-archive", "environmental-portrait", "detail-hands", "then-now"],
+  "shotTypes": [
+    { "type": "essence-shot", "purpose": "essence", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "origins-archive", "purpose": "origins", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "intimate-interview", "purpose": "crucible", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "verite-daily", "purpose": "ascent", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "inner-circle", "purpose": "complexity", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "legacy-montage", "purpose": "legacy", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "reflection-moment", "purpose": "reflection", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "closing-portrait", "purpose": "close", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 8,
+    "cutawayOpportunities": ["hands-working", "personal-space", "artifact", "location-meaning", "relationship", "creative-process"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["match", "dissolve", "fade", "j-cut", "l-cut"],
+    "avoid": ["wipe", "slide", "push", "zoom", "jump-cut", "speed-ramp"]
+  },
+  "averageSceneSeconds": 15,
+  "maximumSceneSeconds": 45,
+  "cutDensityRange": { "minCutsPerMinute": 5, "maxCutsPerMinute": 15 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "vulnerable-moment", "reason": "Emotional authenticity" },
+      { "purpose": "complex-revelation", "reason": "Processing time" },
+      { "purpose": "verite-observation", "reason": "Natural pacing" }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 30, "placement": "pre-hook" },
+    { "purpose": "emotional-breath", "minDurationFrames": 60, "placement": "transition" },
+    { "purpose": "revelation-hold", "minDurationFrames": 90, "placement": "post-reveal" },
+    { "purpose": "closing-silence", "minDurationFrames": 60, "placement": "ending" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 30, "attackFrames": 10, "releaseFrames": 20, "onlyDuringDialogue": true },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "biographical-intimate",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    { "type": "subject-interviews", "description": "Multiple in-depth interviews with subject", "minCount": 3, "tags": ["interview", "subject", "in-depth", "multiple"] },
+    { "type": "inner-circle-interviews", "description": "Family, friends, mentors, rivals, colleagues", "minCount": 5, "tags": ["interview", "family", "friends", "colleagues", "rivals"] },
+    { "type": "verite-footage", "description": "Subject in daily life, work, creative process", "minCount": 20, "tags": ["verite", "daily-life", "work", "process", "observational"] },
+    { "type": "personal-archive", "description": "Home movies, photos, letters, journals (rights cleared)", "minCount": 30, "tags": ["archive", "personal", "home-movies", "photos", "letters"] },
+    { "type": "environment-footage", "description": "Meaningful locations: childhood home, studio, nature", "minCount": 8, "tags": ["environment", "location", "meaningful", "childhood"] },
+    { "type": "work-artifacts", "description": "Art, writing, music, code, buildings - their creations", "minCount": 10, "tags": ["work", "creations", "art", "legacy", "artifacts"] },
+    { "type": "brand-assets", "description": "Production credits, subject branding", "minCount": 1, "tags": ["brand", "credits", "subject"] }
+  ],
+  "deliveryAspects": ["16:9", "9:16"],
+  "platformOverrides": {
+    "streaming": { "aspectRatio": "16:9", "maxDurationSeconds": 3600, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "broadcast": { "aspectRatio": "16:9", "maxDurationSeconds": 3600, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "youtube": { "aspectRatio": "16:9", "maxDurationSeconds": 3600, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "social-clips": { "aspectRatio": "9:16", "maxDurationSeconds": 180, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-subject-agency", "description": "Subject has editorial input; not exploitative", "severity": "error", "detector": "validate-rights" },
+    { "checkId": "qa-complexity-honored", "description": "Flaws, contradictions, failures included honestly", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-inner-circle-access", "description": "Multiple close perspectives, not just admirers", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-archive-rights", "description": "Personal archive rights cleared with subject/family", "severity": "error", "detector": "validate-rights" },
+    { "checkId": "qa-no-hagiography", "description": "Avoids uncritical celebration; shows full human", "severity": "error", "detector": "manual-review" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["interview-segments", "verite-flow", "chronological"], "avoidWhen": [] },
+    "match-cut": { "preference": "required", "useWhen": ["then-now", "childhood-adult", "hands-working", "artifact-to-story", "generation-echo"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["intimacy", "emotional-continuity", "verite-authenticity"] },
+    "j-cut": { "preference": "required", "useWhen": ["subject-voiceover-verite", "inner-circle-narration", "archive-voice"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["subject-dwell", "environment-holds", "artifact-linger", "silence-speaks"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "preferred", "useWhen": ["public-private", "then-now", "self-perception-vs-other", "work-life"], "avoidWhen": [] },
+    "parallel-editing": { "preference": "neutral", "useWhen": ["dual-timeline", "parallel-lives", "generation-mirror"], "avoidWhen": ["single-subject"] },
+    "montage": { "preference": "required", "useWhen": ["achievement-cascade", "daily-life", "creative-process", "relationship-tapestry", "time-passage"], "avoidWhen": ["intimate-revelation", "vulnerable-moment"] },
+    "rhythmic-editing": { "preference": "neutral", "useWhen": ["music-life", "poetic-sequence"], "avoidWhen": ["dialogue", "verite", "interview"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["life-arc", "narrative-flow", "interview-continuity"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "required", "useWhen": ["subject-reaction", "loved-one-reaction", "audience-reaction", "peer-respect"], "avoidWhen": [] },
+    "establishing-shot": { "preference": "required", "useWhen": ["meaningful-location", "childhood-home", "studio", "nature-sanctuary", "workplace"], "avoidWhen": [] },
+    "shot-reverse-shot": { "preference": "preferred", "useWhen": ["interview", "conversation", "subject-interlocutor"], "avoidWhen": ["verite-observation"] },
+    "callback": { "preference": "required", "useWhen": ["essence-returns", "childhood-echoes-in-adult", "flaw-rooted-in-origins", "legacy-traced"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["turning-point", "risk-taken", "unknown-outcome"], "avoidWhen": ["reflection", "legacy", "known-life"] },
+    "cold-open": { "preference": "required", "useWhen": ["character-essence", "defining-moment", "voice-intimacy"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["essence-to-origins", "paradox-to-exploration"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["intimate-pace", "emotional-authenticity", "verite"] },
+    "beat-synced-montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["dialogue", "verite", "intimate", "no-music"] },
+    "emotional-pause": { "preference": "required", "useWhen": ["vulnerability", "revelation", "loss", "triumph", "reflection", "silence-honors"], "avoidWhen": ["information"] },
+    "strategic-silence": { "preference": "required", "useWhen": ["subject-thinks", "unspoken", "legacy-lands", "ending"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "preferred", "useWhen": ["multi-cam-interview", "subject-environment", "verite-angles"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": ["ffmpeg", "davinci-resolve", "multi-cam-setup"],
+    "notes": "Subject trust and ongoing consent essential. Editorial agreement often needed. Personal archive rights with family. Longitudinal access for verite. Multi-cam interviews. Intimate lighting. Ethical documentary practices. Legacy considerations."
+  }
+}

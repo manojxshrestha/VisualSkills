@@ -1,0 +1,768 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "social/long-form-vlog",
+  "displayName": "Long-Form YouTube Vlogs & Storytelling",
+  "categoryId": "social",
+  "phase": 8,
+  "toneValues": [
+    "authentic",
+    "personal",
+    "engaging",
+    "relatable",
+    "story-driven"
+  ],
+  "visualLanguage": {
+    "composition": "host-centered-journey",
+    "framing": "mixed-selfie-broll",
+    "colourPalette": "natural-personal",
+    "lightingApproach": "available-mixed"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 5,
+      "type": "story-tease"
+    },
+    "informationDensity": "moderate",
+    "credibilitySignals": [
+      "host-authenticity",
+      "real-locations",
+      "unscripted-moments",
+      "personal-growth"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 10,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 300,
+      "maxSeconds": 3600,
+      "optimalSeconds": 1200
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.7,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.1,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "establishing-shot",
+            "continuity-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "journey",
+          "purpose": "demo",
+          "targetShare": 0.5,
+          "minSeconds": 60,
+          "maxSeconds": 300,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "climax",
+          "purpose": "climax",
+          "targetShare": 0.15,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "emotional-pause",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reflection",
+          "purpose": "reinforce",
+          "targetShare": 0.1,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "callback",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "setup",
+    "development",
+    "climax",
+    "resolution",
+    "cta",
+    "close"
+  ],
+  "hookTypes": [
+    "story-tease",
+    "question",
+    "visual",
+    "bold-claim",
+    "cold-open"
+  ],
+  "ctaStyles": [
+    "subscribe",
+    "comment",
+    "watch-next",
+    "follow-social",
+    "join-community"
+  ],
+  "visualStyles": [
+    "cinematic-vlog",
+    "handheld-authentic",
+    "drone-establishing",
+    "time-lapse",
+    "intimate-closeup"
+  ],
+  "shotTypes": [
+    {
+      "type": "cold-open-tease",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 150,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "host-talking",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "location-broll",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "activity-footage",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "drone-establishing",
+      "purpose": "development",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "time-lapse",
+      "purpose": "development",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "reflection-moment",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "cta-graphic",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "end-screen",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "cold-open-moment",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "journey-broll",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 360,
+        "optimalFrames": 210
+      }
+    },
+    {
+      "type": "next-tease",
+      "purpose": "cta",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "detail-insert",
+      "reaction",
+      "environment",
+      "time-passage"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "dissolve",
+      "fade",
+      "cut"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 10,
+  "maximumSceneSeconds": 30,
+  "cutDensityRange": {
+    "minCutsPerMinute": 8,
+    "maxCutsPerMinute": 20
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "host-reflection",
+        "reason": "Natural pacing for personal thoughts"
+      },
+      {
+        "purpose": "emotional-moment",
+        "reason": "Let emotion breathe"
+      }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "reflection-pause",
+      "minDurationFrames": 30,
+      "placement": "transition"
+    },
+    {
+      "purpose": "cta-clarity",
+      "minDurationFrames": 15,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 18,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "explainer-diagram",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": false,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "vlog-natural",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "host-footage",
+      "description": "Host talking to camera, authentic moments",
+      "minCount": 1,
+      "tags": [
+        "host",
+        "authentic",
+        "talking-head"
+      ]
+    },
+    {
+      "type": "location-broll",
+      "description": "Environment, travel, activity footage",
+      "minCount": 20,
+      "tags": [
+        "broll",
+        "location",
+        "activity"
+      ]
+    },
+    {
+      "type": "drone-footage",
+      "description": "Aerial establishing shots (optional)",
+      "minCount": 0,
+      "tags": [
+        "drone",
+        "aerial",
+        "establishing"
+      ]
+    },
+    {
+      "type": "time-lapse",
+      "description": "Time passage sequences (optional)",
+      "minCount": 0,
+      "tags": [
+        "timelapse",
+        "time",
+        "passage"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Channel logo, end screen, social handles",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "graphics"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-host-authentic",
+      "description": "Host feels genuine, not scripted",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-story-arc",
+      "description": "Clear narrative arc with beginning, middle, end",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-pacing-sustainable",
+      "description": "Pacing sustainable for long-form retention",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-cta-natural",
+      "description": "CTAs feel natural, not forced",
+      "severity": "warning",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-brand-consistency",
+      "description": "Visual style consistent with channel",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-arc-resolution",
+      "description": "Opening question/promise is resolved or explicitly carried forward",
+      "severity": "warning",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-dialogue-clarity",
+      "description": "Dialogue intelligible over ambience/music at platform loudness",
+      "severity": "error",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "host-segments",
+        "natural-flow"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "location-transition",
+        "visual-echo",
+        "time-passage"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "time-compression",
+        "talking-head-pace",
+        "energy"
+      ],
+      "avoidWhen": [
+        "emotional-moment",
+        "scenic"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "narration leading into B-roll scenes"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "visual-holds-under-audio"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-journey"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "journey compression"
+      ],
+      "avoidWhen": [
+        "emotional resolution beats"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "music-montage",
+        "beat-synced"
+      ],
+      "avoidWhen": [
+        "dialogue-led"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "journey-flow",
+        "activity-sequence"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "genuine-reaction",
+        "discovery-moment",
+        "emotional-beat"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "new-location",
+        "day-transition",
+        "scale"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "opening-echo",
+        "theme-return",
+        "growth-reflection"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "anticipation-build",
+        "challenge-approach"
+      ],
+      "avoidWhen": [
+        "resolution"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "opening moment before titles"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-to-journey"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "neutral",
+      "useWhen": [
+        "travel-acceleration",
+        "time-lapse-ramp"
+      ],
+      "avoidWhen": [
+        "dialogue",
+        "emotional"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "neutral",
+      "useWhen": [
+        "music-montage"
+      ],
+      "avoidWhen": [
+        "dialogue",
+        "authentic-moments"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "reflection",
+        "realization",
+        "emotional-peak",
+        "cta"
+      ],
+      "avoidWhen": [
+        "fast-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-reflection",
+        "post-climax",
+        "transition"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-angle-activity"
+      ],
+      "avoidWhen": [
+        "single-camera-vlog"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "davinci-resolve"
+    ],
+    "notes": "Large volume of footage. Authenticity over polish. Drone footage optional but valued. Good audio critical."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Sustain a personal narrative across a full sitting",
+      "Make the viewer feel present (process, places, people)",
+      "End with a resolved arc that earns the next video"
+    ],
+    "audience": "Loyal viewers and discovery audiences choosing a longer watch over shorts",
+    "storytellingApproach": "Episodic arc with chaptered scenes: cold open moment → setup/context → journey with texture (B-roll, encounters) → turning point → resolution + next-episode tease. Pacing breathes; retention comes from story, not cuts.",
+    "emotionalProgression": "Intrigue → immersion → warmth/humor texture → payoff → quiet satisfaction",
+    "visualReferences": [
+      "cinematic travel/creator vlogs",
+      "day-in-the-life documentary vlogs",
+      "challenge-journey vlog formats"
+    ],
+    "mistakesToAvoid": [
+      "Dead-air stretches with no information or texture",
+      "B-roll that repeats the same angle/scene",
+      "Ending that simply stops instead of resolving"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 chaptered Composition; chapters are separate Sequences fed from the EditorialPlan so sections can be re-cut independently.",
+    "sequenceOrganization": "Chapter Sequences (cold-open/setup/journey/turning-point/resolution) with title cards; b-roll Sequences intercut under narration.",
+    "reusableComponents": [
+      "ChapterTitle",
+      "LocationLowerThird",
+      "MapRoute (animated route overlay)",
+      "EndTease (next-episode preview card)"
+    ],
+    "timingStrategy": "Dialogue/narration-paced; cuts on natural speech pauses from AudioAnalysis dialogue intervals; held scenic beats ≥3s.",
+    "typography": "Persistent clean captions + chapter titles; location supers with brief dwell time.",
+    "transitions": "Straight cuts within scenes; soft dissolves only between chapters/locations.",
+    "animation": "Restrained push-ins on scenic beats; map/route animations for journey segments.",
+    "audioIntegration": "Production dialogue/narration forward; ambience beds per location; music only in transitions and scenic passages, ducked under speech.",
+    "responsiveLayout": "16:9 master; 9:16 derivative recenters subject per chapter (no blind crop of two-shots).",
+    "renderingConsiderations": "Long runtime: render chapter segments for iteration, assemble final; proxy media for review cuts."
+  }
+}

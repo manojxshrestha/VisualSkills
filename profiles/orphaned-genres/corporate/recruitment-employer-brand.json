@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/recruitment-employer-brand",
+  "displayName": "Recruitment & Employer Brand Videos",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": ["authentic", "inviting", "inclusive", "growth-oriented", "culture-revealing"],
+  "visualLanguage": {
+    "composition": "employee-centered",
+    "framing": "mixed-environment-portrait",
+    "colourPalette": "warm-authentic",
+    "lightingApproach": "natural-available"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": { "withinSeconds": 3, "type": "employee-voice" },
+    "informationDensity": "moderate",
+    "credibilitySignals": ["real-employees", "unguarded-moments", "diverse-voices", "specific-benefits", "career-stories"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9", "9:16", "1:1", "4:5"],
+    "safeZoneMargins": { "topPercent": 10, "bottomPercent": 15, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 30, "maxSeconds": 180, "optimalSeconds": 90 },
+    "captionRequirements": { "required": true, "style": "burned-in", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.6,
+      "beats": [
+        { "id": "hook", "purpose": "hook", "targetShare": 0.1, "minSeconds": 3, "maxSeconds": 10, "requiredTechniques": ["cold-open", "hook-payoff"], "prohibitedTechniques": [] },
+        { "id": "culture", "purpose": "problem", "targetShare": 0.2, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["montage", "reaction-shot", "match-cut"], "prohibitedTechniques": [] },
+        { "id": "growth", "purpose": "solution", "targetShare": 0.25, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["continuity-editing", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "benefits", "purpose": "demo", "targetShare": 0.15, "minSeconds": 8, "maxSeconds": 20, "requiredTechniques": ["kinetic-text", "rhythmic-editing", "montage"], "prohibitedTechniques": [] },
+        { "id": "voice", "purpose": "reinforce", "targetShare": 0.15, "minSeconds": 8, "maxSeconds": 25, "requiredTechniques": ["straight-cut", "callback"], "prohibitedTechniques": [] },
+        { "id": "cta", "purpose": "cta", "targetShare": 0.1, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["strategic-silence", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "close", "purpose": "brand-close", "targetShare": 0.05, "minSeconds": 3, "maxSeconds": 10, "requiredTechniques": ["callback"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["hook", "culture", "growth", "benefits", "voice", "cta", "close"],
+  "hookTypes": ["employee-voice", "day-in-life", "culture-moment", "growth-story", "mission-statement"],
+  "ctaStyles": ["apply-now", "view-roles", "meet-team", "join-talent-network", "campus-event"],
+  "visualStyles": ["employee-stories", "workspace-tour", "collaboration-moments", "learning-growth", "celebration-inclusion"],
+  "shotTypes": [
+    { "type": "employee-intro", "purpose": "hook", "required": true, "durationGuidance": { "minFrames": 45, "maxFrames": 150, "optimalFrames": 90 } },
+    { "type": "workspace-broll", "purpose": "culture", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "collaboration-shot", "purpose": "culture", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 60 } },
+    { "type": "growth-moment", "purpose": "growth", "required": true, "durationGuidance": { "minFrames": 45, "maxFrames": 150, "optimalFrames": 90 } },
+    { "type": "benefits-graphic", "purpose": "benefits", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } },
+    { "type": "diverse-voices", "purpose": "voice", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "apply-graphic", "purpose": "cta", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } },
+    { "type": "brand-close", "purpose": "close", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 4,
+    "cutawayOpportunities": ["learning-session", "social-event", "wellness-space", "remote-work", "community-service", "hackathon"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["match", "slide", "fade"],
+    "avoid": ["wipe", "push", "zoom", "dissolve", "jump-cut"]
+  },
+  "averageSceneSeconds": 5,
+  "maximumSceneSeconds": 15,
+  "cutDensityRange": { "minCutsPerMinute": 12, "maxCutsPerMinute": 30 },
+  "rhythmProfile": {
+    "type": "hybrid",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "personal-story", "reason": "Authentic pacing for employee stories" },
+      { "purpose": "benefits-list", "reason": "Readability over rhythm" },
+      { "purpose": "cta", "reason": "Clear action" }
+    ]
+  },
+  "musicRole": "background-bed",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 10, "placement": "pre-hook" },
+    { "purpose": "story-breath", "minDurationFrames": 20, "placement": "transition" },
+    { "purpose": "cta-clarity", "minDurationFrames": 15, "placement": "pre-cta" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 15, "attackFrames": 5, "releaseFrames": 10, "onlyDuringDialogue": true },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "recruitment-warm",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    { "type": "employee-testimonials", "description": "Diverse employees sharing authentic experiences", "minCount": 5, "tags": ["employee", "testimonial", "authentic", "diverse"] },
+    { "type": "workspace-footage", "description": "Office, labs, collaboration spaces, remote setups", "minCount": 10, "tags": ["workspace", "office", "environment", "culture"] },
+    { "type": "activity-footage", "description": "Team events, learning, hackathons, celebrations", "minCount": 8, "tags": ["activity", "team", "learning", "celebration"] },
+    { "type": "benefits-data", "description": "Benefits, perks, growth programs, data points", "minCount": 5, "tags": ["benefits", "perks", "growth", "data"] },
+    { "type": "brand-assets", "description": "Logo, careers site, social handles", "minCount": 1, "tags": ["brand", "careers", "graphics"] }
+  ],
+  "deliveryAspects": ["16:9", "9:16", "1:1", "4:5"],
+  "platformOverrides": {
+    "linkedin": { "aspectRatio": "16:9", "maxDurationSeconds": 180, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 12, "leftPercent": 5, "rightPercent": 5 } },
+    "instagram": { "aspectRatio": "9:16", "maxDurationSeconds": 90, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } },
+    "careers-site": { "aspectRatio": "16:9", "maxDurationSeconds": 180, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "tiktok": { "aspectRatio": "9:16", "maxDurationSeconds": 60, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 25, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-employees-real", "description": "Employees are real, not actors; diversity is genuine", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-culture-authentic", "description": "Culture shown matches reality (Glassdoor check)", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-benefits-accurate", "description": "Benefits and perks accurately represented", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-cta-functional", "description": "Apply link/QR code works and tracks", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-inclusive-language", "description": "Language and visuals are inclusive", "severity": "warning", "detector": "manual-review" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["employee-segments", "benefits-list", "cta"], "avoidWhen": [] },
+    "match-cut": { "preference": "preferred", "useWhen": ["employee-to-workspace", "story-to-environment", "growth-visual-echo"], "avoidWhen": [] },
+    "jump-cut": { "preference": "neutral", "useWhen": ["energy-montage", "fast-pace-culture"], "avoidWhen": ["personal-story", "emotional-moment"] },
+    "j-cut": { "preference": "preferred", "useWhen": ["voiceover-over-broll", "employee-voice-leads"], "avoidWhen": [] },
+    "l-cut": { "preference": "preferred", "useWhen": ["visual-holds-under-voice", "workspace-dwell"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-narrative"] },
+    "parallel-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-thread"] },
+    "montage": { "preference": "required", "useWhen": ["culture-cascade", "workspace-tour", "activity-highlights", "diverse-voices"], "avoidWhen": ["intimate-story"] },
+    "rhythmic-editing": { "preference": "preferred", "useWhen": ["benefits-cascade", "perks-montage", "music-bed"], "avoidWhen": ["dialogue-led"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["employee-story-arc", "day-in-life"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "required", "useWhen": ["peer-reaction", "mentor-moment", "team-celebration"], "avoidWhen": [] },
+    "establishing-shot": { "preference": "preferred", "useWhen": ["workspace-reveal", "campus-scale", "remote-context"], "avoidWhen": [] },
+    "shot-reverse-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["non-dialogue"] },
+    "callback": { "preference": "preferred", "useWhen": ["opening-employee-returns", "mission-echoed"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "avoid", "useWhen": [], "avoidWhen": ["positive-culture"] },
+    "cold-open": { "preference": "required", "useWhen": ["employee-voice-hook", "culture-moment"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["hook-to-culture", "voice-to-workspace"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "neutral", "useWhen": ["energy-shift", "montage-acceleration"], "avoidWhen": ["story", "dialogue"] },
+    "beat-synced-montage": { "preference": "neutral", "useWhen": ["music-culture-montage"], "avoidWhen": ["dialogue", "testimonial"] },
+    "emotional-pause": { "preference": "preferred", "useWhen": ["personal-growth-moment", "inclusion-highlight", "mission-statement", "cta"], "avoidWhen": ["fast-montage"] },
+    "strategic-silence": { "preference": "preferred", "useWhen": ["pre-cta", "post-story", "benefits-absorption"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "neutral", "useWhen": ["multi-angle-employee", "event-coverage"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": ["ffmpeg"],
+    "notes": "Authenticity is everything - real employees, real stories. Diversity must be genuine. Fast turnaround for seasonal campaigns. Employee consent and approval process required."
+  }
+}

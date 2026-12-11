@@ -1,0 +1,733 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "commercial/vsl",
+  "displayName": "Video Sales Letters (VSLs)",
+  "categoryId": "commercial",
+  "phase": 8,
+  "toneValues": [
+    "authoritative",
+    "persuasive",
+    "empathetic",
+    "urgent",
+    "trust-building"
+  ],
+  "visualLanguage": {
+    "composition": "text-on-screen-sync",
+    "framing": "talking-head-or-slides",
+    "colourPalette": "brand-driven",
+    "lightingApproach": "studio-even"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 3,
+      "type": "question"
+    },
+    "informationDensity": "very-high",
+    "credibilitySignals": [
+      "expert-presence",
+      "proof-elements",
+      "testimonials",
+      "guarantees",
+      "data"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 10,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 300,
+      "maxSeconds": 3600,
+      "optimalSeconds": 1200
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "problem-solution",
+      "weight": 0.6,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "pain",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 30,
+          "maxSeconds": 120,
+          "requiredTechniques": [
+            "continuity-editing",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": [
+            "montage",
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "agitate",
+          "purpose": "problem",
+          "targetShare": 0.1,
+          "minSeconds": 20,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "suspense-tension",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "solution",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 60,
+          "maxSeconds": 240,
+          "requiredTechniques": [
+            "match-cut",
+            "continuity-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "proof",
+          "purpose": "social-proof",
+          "targetShare": 0.15,
+          "minSeconds": 45,
+          "maxSeconds": 180,
+          "requiredTechniques": [
+            "straight-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "offer",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 45,
+          "maxSeconds": 180,
+          "requiredTechniques": [
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 15,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "emotional-pause",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "guarantee",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 15,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "problem",
+    "solution",
+    "reinforce",
+    "cta",
+    "social-proof"
+  ],
+  "hookTypes": [
+    "question",
+    "story",
+    "shocking-fact",
+    "promise",
+    "identification"
+  ],
+  "ctaStyles": [
+    "buy-now",
+    "add-to-cart",
+    "schedule-call",
+    "claim-offer",
+    "limited-spots"
+  ],
+  "visualStyles": [
+    "talking-head",
+    "text-slides",
+    "screen-share",
+    "whiteboard",
+    "testimonial-clips"
+  ],
+  "shotTypes": [
+    {
+      "type": "speaker-intro",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "text-slide",
+      "purpose": "solution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "proof-element",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "offer-stack",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "guarantee-badge",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "cta-screen",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "presenter-address",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 150,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "proof-broll",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "offer-stack-card",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 150,
+        "maxFrames": 450,
+        "optimalFrames": 300
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 0,
+    "cutawayOpportunities": [
+      "b-roll",
+      "screen-recording",
+      "graphic-overlay"
+    ],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "fade",
+      "slide"
+    ],
+    "avoid": [
+      "wipe",
+      "push",
+      "zoom",
+      "dissolve",
+      "match"
+    ]
+  },
+  "averageSceneSeconds": 30,
+  "maximumSceneSeconds": 120,
+  "cutDensityRange": {
+    "minCutsPerMinute": 2,
+    "maxCutsPerMinute": 10
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "key-point",
+        "reason": "Let important points land"
+      },
+      {
+        "purpose": "cta",
+        "reason": "CTA clarity over rhythm"
+      }
+    ]
+  },
+  "musicRole": "sparse-or-none",
+  "energyCurveShape": "escalating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "key-point-absorption",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "pre-cta",
+      "minDurationFrames": 30,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 25,
+    "attackFrames": 10,
+    "releaseFrames": 20,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "explainer-diagram",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 12
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "vsl-direct",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "speaker-footage",
+      "description": "Expert/spokesperson on camera",
+      "minCount": 1,
+      "tags": [
+        "speaker",
+        "expert",
+        "talking-head"
+      ]
+    },
+    {
+      "type": "slide-deck",
+      "description": "Full VSL slide deck as images/video",
+      "minCount": 50,
+      "tags": [
+        "slides",
+        "text",
+        "graphics"
+      ]
+    },
+    {
+      "type": "proof-assets",
+      "description": "Testimonials, screenshots, data",
+      "minCount": 10,
+      "tags": [
+        "proof",
+        "testimonial",
+        "data"
+      ]
+    },
+    {
+      "type": "offer-graphics",
+      "description": "Price, bonuses, guarantee badges",
+      "minCount": 5,
+      "tags": [
+        "offer",
+        "price",
+        "guarantee"
+      ]
+    },
+    {
+      "type": "cta-assets",
+      "description": "Order button, form, phone number",
+      "minCount": 1,
+      "tags": [
+        "cta",
+        "order",
+        "contact"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9"
+  ],
+  "platformOverrides": {
+    "youtube-ads": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "facebook-ads": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-hook-retention",
+      "description": "Hook retains attention past 30 seconds",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-script-sync",
+      "description": "Visuals perfectly synchronized to voiceover",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-text-readability",
+      "description": "All text readable at target resolution",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-offer-clarity",
+      "description": "Offer terms, price, guarantee clearly stated",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-cta-actionability",
+      "description": "CTA is immediately actionable",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-objection-coverage",
+      "description": "Top objections from the brief are each addressed before the offer",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-claim-wording",
+      "description": "Every on-screen claim matches verified claims-register wording",
+      "severity": "error",
+      "detector": "validate-claims"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "slide-transition",
+        "speaker-cut"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "visual-echo"
+      ],
+      "avoidWhen": [
+        "text-heavy"
+      ]
+    },
+    "jump-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "tightening pauses in talking-head delivery"
+      ],
+      "avoidWhen": [
+        "proof statements"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "voiceover-leads-visual"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "visual-holds-under-audio"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-argument"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-speaker"
+      ]
+    },
+    "montage": {
+      "preference": "neutral",
+      "useWhen": [
+        "proof-sequence",
+        "testimonial-cascade"
+      ],
+      "avoidWhen": [
+        "core-argument"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "offer-stack",
+        "bonus-cascade"
+      ],
+      "avoidWhen": [
+        "speech-led"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "presenter argument continuity"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "testimonial-reaction"
+      ],
+      "avoidWhen": [
+        "speaker-only"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "talking-head-format"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "hook-revisit",
+        "pain-point-echo",
+        "guarantee-callback"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "preferred",
+      "useWhen": [
+        "agitation-phase",
+        "before-reveal"
+      ],
+      "avoidWhen": [
+        "solution-phase"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "immediate-hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "hook-to-pain"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "speech-pacing",
+        "comprehension"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "argument/proof sections — comprehension first"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "key-realization",
+        "offer-reveal",
+        "guarantee"
+      ],
+      "avoidWhen": []
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "pre-cta",
+        "post-guarantee"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-angle-speaker"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg",
+      "teleprompter"
+    ],
+    "notes": "Long-form content. Teleprompter recommended for speaker. Slide sync critical."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Walk a cold viewer through a complete persuasion argument in one sitting",
+      "Handle the top objections before the offer appears",
+      "Present the offer hierarchy (value stack) and a single decisive CTA"
+    ],
+    "audience": "Consideration-stage buyers who need education + proof before committing",
+    "storytellingApproach": "Long-form argument arc: hook → problem agitation → mechanism → proof/testimonials → objection handling → offer stack → final CTA with urgency. Talking-head or b-roll led; pacing serves comprehension over excitement.",
+    "emotionalProgression": "Curiosity → recognition → understanding (mechanism) → trust (proof) → confidence (offer)",
+    "visualReferences": [
+      "long-form webinar/VSL presenter formats",
+      "documentary-proof persuasive videos",
+      "structured sales-page video walkthroughs"
+    ],
+    "mistakesToAvoid": [
+      "Pacing cuts faster than the argument can be absorbed",
+      "Offer/price reveal before proof and objections are handled",
+      "Unsubstantiated superlatives the claims register cannot support"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 presenter-led Composition with lower-third claims and b-roll Sequences; vertical derivative reframes presenter + captions, never crops the offer stack.",
+    "sequenceOrganization": "Chapter Sequences mirroring the argument beats (hook/agitate/mechanism/proof/objections/offer/cta) so chapters can be re-cut without breaking the argument order.",
+    "reusableComponents": [
+      "ClaimLowerThird (verified wording only)",
+      "ProofStatCard (metric with source qualifier)",
+      "OfferStack (value-stack + price + CTA lockup)",
+      "ChapterTitle (argument section markers)"
+    ],
+    "timingStrategy": "Dialogue-paced: cuts on natural pauses per AudioAnalysis dialogue intervals; long holds for proof and offer beats; no beat-snapping against speech.",
+    "typography": "Legible persistent captions + chapter titles; proof numbers large with mandatory qualifiers from the claims register burned in.",
+    "transitions": "Straight cuts within the argument; fades only at chapter boundaries.",
+    "animation": "Minimal: lower-third slides and stat counters only — motion serves comprehension, never decoration.",
+    "audioIntegration": "Speech-first mix; music bed low under voiceover and out during proof statements; silence only before the final CTA.",
+    "responsiveLayout": "Presenter left/right thirds with b-roll opposite; offer stack bottom-safe for mobile derivatives.",
+    "renderingConsiderations": "Long runtime: segment rendering per chapter Sequence is preferred during iteration; final render asserts total duration against the plan."
+  }
+}

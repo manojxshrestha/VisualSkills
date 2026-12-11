@@ -1,0 +1,710 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "trailer/event-festival",
+  "displayName": "Event & Festival Teasers / Aftermovies",
+  "categoryId": "trailer",
+  "phase": 8,
+  "toneValues": [
+    "energetic",
+    "immersive",
+    "celebratory",
+    "atmospheric",
+    "hype-building"
+  ],
+  "visualLanguage": {
+    "composition": "dynamic-crowd",
+    "framing": "wide-to-intimate",
+    "colourPalette": "event-branded",
+    "lightingApproach": "stage-lighting-natural"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 1,
+      "type": "visual"
+    },
+    "informationDensity": "moderate",
+    "credibilitySignals": [
+      "real-attendees",
+      "artist-performances",
+      "crowd-energy",
+      "venue-scale"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 10,
+      "bottomPercent": 15,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 30,
+      "maxSeconds": 180,
+      "optimalSeconds": 90
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "dynamic-kinetic",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "teaser-trailer",
+      "weight": 0.6,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "buildup",
+          "purpose": "setup",
+          "targetShare": 0.2,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "montage",
+            "rhythmic-editing",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "climax",
+          "purpose": "demonstrate",
+          "targetShare": 0.4,
+          "minSeconds": 15,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "beat-synced-montage",
+            "cross-cutting",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "afterglow",
+          "purpose": "reinforce",
+          "targetShare": 0.2,
+          "minSeconds": 5,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "speed-ramp",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "details",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 10,
+          "requiredTechniques": [],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "setup",
+    "climax",
+    "resolution",
+    "demo",
+    "cta"
+  ],
+  "hookTypes": [
+    "visual",
+    "sound-first",
+    "crowd-roar",
+    "artist-reveal"
+  ],
+  "ctaStyles": [
+    "get-tickets",
+    "save-date",
+    "lineup-reveal",
+    "aftermovie",
+    "next-year"
+  ],
+  "visualStyles": [
+    "high-energy",
+    "slow-motion-crowd",
+    "stage-lighting",
+    "aerial-venue",
+    "intimate-moments"
+  ],
+  "shotTypes": [
+    {
+      "type": "venue-establishing",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "crowd-energy",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "artist-performance",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "detail-moment",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "aerial-venue",
+      "purpose": "setup",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "info-graphic",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "aerial-establishing",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 240,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "date-lockup",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 240,
+        "optimalFrames": 150
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 3,
+    "cutawayOpportunities": [
+      "vip-area",
+      "food-vendors",
+      "art-installations",
+      "merch",
+      "afterparty"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": false,
+    "allowInterleaving": true
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "cut",
+      "dissolve"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom",
+      "fade"
+    ]
+  },
+  "averageSceneSeconds": 2,
+  "maximumSceneSeconds": 5,
+  "cutDensityRange": {
+    "minCutsPerMinute": 30,
+    "maxCutsPerMinute": 80
+  },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "downbeat",
+    "antiBeatMoments": [
+      {
+        "purpose": "emotional-moment",
+        "reason": "Let crowd emotion breathe"
+      },
+      {
+        "purpose": "info-graphic",
+        "reason": "Readability over rhythm"
+      }
+    ]
+  },
+  "musicRole": "driving",
+  "energyCurveShape": "peak-middle",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "emotional-breath",
+      "minDurationFrames": 15,
+      "placement": "post-reveal"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 20,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "trailer-epic",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 4
+  },
+  "titleStyle": {
+    "style": "kinetic-super",
+    "animation": "character-by-character",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "animated-shape",
+    "animation": "reveal",
+    "background": "blur",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "event-vibrant",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "crowd-footage",
+      "description": "High-energy crowd shots",
+      "minCount": 10,
+      "tags": [
+        "crowd",
+        "energy",
+        "dancing"
+      ]
+    },
+    {
+      "type": "performance-footage",
+      "description": "Artist/stage performances",
+      "minCount": 8,
+      "tags": [
+        "performance",
+        "stage",
+        "artist"
+      ]
+    },
+    {
+      "type": "venue-shots",
+      "description": "Venue establishing and aerial",
+      "minCount": 3,
+      "tags": [
+        "venue",
+        "aerial",
+        "scale"
+      ]
+    },
+    {
+      "type": "detail-moments",
+      "description": "Intimate attendee moments",
+      "minCount": 5,
+      "tags": [
+        "detail",
+        "intimate",
+        "reaction"
+      ]
+    },
+    {
+      "type": "branding-assets",
+      "description": "Event logo, dates, lineup graphics",
+      "minCount": 3,
+      "tags": [
+        "branding",
+        "info",
+        "graphics"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "platformOverrides": {
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 25,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 180,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-energy-match",
+      "description": "Edit energy matches event energy",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-artist-clearance",
+      "description": "Artist performance footage cleared for use",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-music-licensing",
+      "description": "Music licensed for commercial/promo use",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-info-accuracy",
+      "description": "Dates, lineup, venue info accurate",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-brand-visibility",
+      "description": "Event branding visible throughout",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-event-facts",
+      "description": "Dates, venue and ticket URL spelled exactly as published",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-music-edit",
+      "description": "Performance audio rights cover the exact track edit used",
+      "severity": "error",
+      "detector": "validate-rights"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "high-energy-montage",
+        "beat-driven"
+      ],
+      "avoidWhen": [
+        "emotional-moment"
+      ]
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "movement-match",
+        "color-match",
+        "energy-match"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "performance phrases"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "audio-leads-visual",
+        "crowd-sound-bridge"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "visual-continues-under-audio"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "required",
+      "useWhen": [
+        "multi-stage",
+        "parallel-experiences",
+        "crowd-stage-intercut"
+      ],
+      "avoidWhen": [
+        "single-stage"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "preferred",
+      "useWhen": [
+        "day-night",
+        "arrival-departure",
+        "vip-ga"
+      ],
+      "avoidWhen": []
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "highlight-reel",
+        "experience-cascade",
+        "venue-tour"
+      ],
+      "avoidWhen": [
+        "single-moment-focus"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "energy-build cutting"
+      ],
+      "avoidWhen": []
+    },
+    "continuity-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "performance-continuity"
+      ],
+      "avoidWhen": [
+        "montage-sequences"
+      ]
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "crowd-reaction",
+        "artist-crowd-exchange",
+        "emotional-moment"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "venue-reveal",
+        "scale-establishing",
+        "new-area"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "opening-energy-return",
+        "hook-echo"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "headliner-build-up"
+      ],
+      "avoidWhen": [
+        "performance"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "energy-hook",
+        "sound-first"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "hook-to-first-drop"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "required",
+      "useWhen": [
+        "drop-impact",
+        "slow-mo-crowd",
+        "energy-shift"
+      ],
+      "avoidWhen": [
+        "steady-performance"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "performance highlights on drops"
+      ],
+      "avoidWhen": []
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "special-moment",
+        "crowd-unity",
+        "artist-tribute"
+      ],
+      "avoidWhen": [
+        "high-energy-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-drop",
+        "emotional-breath",
+        "info-display"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "multi-camera-performance",
+        "stage-crowd-angles"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "davinci-resolve"
+    ],
+    "notes": "High volume of multi-cam footage. Music licensing critical. Fast turnaround often needed."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Sell the atmosphere and scale of the event, not the lineup alone",
+      "Build from establishing grandeur to peak crowd energy",
+      "End on date/place/ticket urgency with the brand lockup"
+    ],
+    "audience": "Prospective attendees deciding whether this event deserves their time and money",
+    "storytellingApproach": "Atmosphere escalation: arrival/air­ey establishing → crowd energy build → performance highlights → communal peak moment → dates/CTA lockup. Music structure drives the cut map.",
+    "emotionalProgression": "Wonder (scale) → belonging (crowd) → exhilaration (peaks) → FOMO-driven intent",
+    "visualReferences": [
+      "festival aftermovie films",
+      "sports-event sizzle reels",
+      "concert tour recap films"
+    ],
+    "mistakesToAvoid": [
+      "Static wide shots with no crowd energy build",
+      "Cutting performances mid-phrase against the music edit",
+      "Dates/venue information illegible or wrong"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 master with 9:16 derivative reframed per-shot (crowd faces/performer center); date/venue super band protected bottom-safe.",
+    "sequenceOrganization": "Sequences follow the music edit sections (intro/build/drop/peak/outro) mapped from AudioAnalysis sections; performance highlights sit on sectional peaks.",
+    "reusableComponents": [
+      "DateVenueSuper (animated date/place lockup)",
+      "CrowdPan (slow crowd drift)",
+      "PeakTitle (headliner/act supers)"
+    ],
+    "timingStrategy": "Cut density escalates with energy curve: sparse establishing → dense highlights → held peak wide → lockup hold.",
+    "typography": "Bold condensed supers for acts/dates; never over faces at peaks.",
+    "transitions": "Hard cuts and whip transitions on the beat; dissolves only into the lockup.",
+    "animation": "Crowd-energy scale/zoom accents on drops; title animations synced to downbeats.",
+    "audioIntegration": "Live-event mix: crowd bed rises through the piece, performance audio ducked under headline moments, master loudness to delivery profile.",
+    "responsiveLayout": "Performer faces and stage center-safe for vertical crops; date super above platform UI zones.",
+    "renderingConsiderations": "High-motion crowd footage: preserve shutter motion blur; avoid temporal filters that smear confetti/crowd detail."
+  }
+}

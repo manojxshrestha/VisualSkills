@@ -1,0 +1,985 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "commercial/app-saas",
+  "displayName": "App & SaaS Promo Videos",
+  "categoryId": "commercial",
+  "phase": 4,
+  "toneValues": [
+    "professional",
+    "confident",
+    "innovative",
+    "clean",
+    "efficient",
+    "trustworthy"
+  ],
+  "visualLanguage": {
+    "composition": "centered-ui",
+    "framing": "screen-capture-safe",
+    "colourPalette": "brand-driven",
+    "lightingApproach": "flat-even"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 2,
+      "type": "problem-statement"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "real-ui",
+      "workflow-demo",
+      "metrics-on-screen",
+      "integration-logos",
+      "security-badges"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 10,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 15,
+      "maxSeconds": 120,
+      "optimalSeconds": 60
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "problem-solution",
+      "weight": 0.5,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "problem",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "establishing-shot",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": [
+            "montage"
+          ]
+        },
+        {
+          "id": "solution",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 4,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "match-cut",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "demo",
+          "purpose": "demo",
+          "targetShare": 0.3,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "cross-cutting"
+          ]
+        },
+        {
+          "id": "benefits",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": [
+            "j-cut",
+            "l-cut"
+          ]
+        },
+        {
+          "id": "social-proof",
+          "purpose": "social-proof",
+          "targetShare": 0.05,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.35,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 4,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.35,
+          "minSeconds": 12,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "comparison",
+      "weight": 0.15,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.2,
+          "minSeconds": 4,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "establishing-shot",
+            "parallel-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 4,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "match-cut",
+            "parallel-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.3,
+          "minSeconds": 10,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "continuity-editing",
+            "parallel-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 2,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "problem",
+    "solution",
+    "demo",
+    "benefits",
+    "social-proof",
+    "cta",
+    "brand-close"
+  ],
+  "hookTypes": [
+    "problem-statement",
+    "visual",
+    "statistic",
+    "question",
+    "before-after",
+    "bold-claim"
+  ],
+  "ctaStyles": [
+    "trial",
+    "demo",
+    "learn-more",
+    "signup",
+    "contact-sales",
+    "free-tier",
+    "github-star"
+  ],
+  "visualStyles": [
+    "screen-capture",
+    "animated-mockup",
+    "motion-graphics",
+    "diagram-animation",
+    "clean-minimal",
+    "dark-mode"
+  ],
+  "shotTypes": [
+    {
+      "type": "problem-illustration",
+      "purpose": "problem",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "product-reveal",
+      "purpose": "solution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "ui-workflow",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 300,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "feature-closeup",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "integration-logos",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "metric-counter",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "dashboard-view",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "code-snippet",
+      "purpose": "demo",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "team-collaboration",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "security-badge",
+      "purpose": "social-proof",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 30,
+        "optimalFrames": 20
+      }
+    },
+    {
+      "type": "cta-button",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 60,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "logo-animation",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 60,
+        "optimalFrames": 45
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 4,
+    "cutawayOpportunities": [
+      "cursor-action",
+      "click-highlight",
+      "zoom-pan",
+      "notification-toast",
+      "loading-state"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "match",
+    "secondary": [
+      "cut",
+      "slide",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "push",
+      "zoom",
+      "dissolve"
+    ]
+  },
+  "averageSceneSeconds": 5,
+  "maximumSceneSeconds": 15,
+  "cutDensityRange": {
+    "minCutsPerMinute": 10,
+    "maxCutsPerMinute": 30
+  },
+  "rhythmProfile": {
+    "type": "hybrid",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "ui-workflow",
+        "reason": "Workflow demo follows natural interaction timing, not music beats"
+      },
+      {
+        "purpose": "code-snippet",
+        "reason": "Code reading needs natural pacing"
+      },
+      {
+        "purpose": "cta",
+        "reason": "Clear CTA without rhythmic distraction"
+      }
+    ]
+  },
+  "musicRole": "background-bed",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "workflow-pause",
+      "minDurationFrames": 10,
+      "placement": "transition"
+    },
+    {
+      "purpose": "cta-clarity",
+      "minDurationFrames": 15,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 15,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-line",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "tech-clean",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "screen-recording",
+      "description": "High-quality screen recording of actual product workflow",
+      "minCount": 1,
+      "tags": [
+        "screen",
+        "workflow",
+        "real-ui"
+      ]
+    },
+    {
+      "type": "ui-mockups",
+      "description": "Animated Figma/design mockups for features not yet built",
+      "minCount": 3,
+      "tags": [
+        "mockup",
+        "animated",
+        "design"
+      ]
+    },
+    {
+      "type": "logo-animation",
+      "description": "Animated logo with brand colors",
+      "minCount": 1,
+      "tags": [
+        "logo",
+        "animation",
+        "brand"
+      ]
+    },
+    {
+      "type": "integration-assets",
+      "description": "Partner logos, integration badges",
+      "minCount": 0,
+      "tags": [
+        "integration",
+        "partner",
+        "badge"
+      ]
+    },
+    {
+      "type": "team-footage",
+      "description": "Real team collaboration footage (optional)",
+      "minCount": 0,
+      "tags": [
+        "team",
+        "lifestyle",
+        "collaboration"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "platformOverrides": {
+    "linkedin-ads": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 30,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube-ads": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 60,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "twitter-ads": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 45,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-ui-fidelity",
+      "description": "UI shown matches current product version",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-workflow-accuracy",
+      "description": "Demo workflow is achievable in actual product",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-metric-claims",
+      "description": "On-screen metrics match verified claims",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-cursor-visibility",
+      "description": "Cursor visible and highlighted during interactions",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-text-readability",
+      "description": "UI text readable at delivery resolution",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-integration-permission",
+      "description": "Partner logos used with permission",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-caption-sync",
+      "description": "Captions synchronized with voiceover/demo narration",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-cta-clarity",
+      "description": "CTA button/text clear and actionable",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-consistency",
+      "description": "Colors, fonts, logo match brand guidelines",
+      "severity": "warning",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "ui-sequence",
+        "clean-transition"
+      ],
+      "avoidWhen": [
+        "match-cut-opportunity"
+      ]
+    },
+    "match-cut": {
+      "preference": "required",
+      "useWhen": [
+        "problem-to-solution-ui",
+        "feature-to-benefit",
+        "before-after-ui"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [
+        "time-compression-in-workflow"
+      ],
+      "avoidWhen": [
+        "continuous-workflow",
+        "tutorial"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "voiceover-led-demo",
+        "narration-over-ui"
+      ],
+      "avoidWhen": [
+        "music-only"
+      ]
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "voiceover-led-demo",
+        "ui-continues-under-narration"
+      ],
+      "avoidWhen": [
+        "music-only"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-workflow"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "comparison-mode",
+        "before-after-split"
+      ],
+      "avoidWhen": [
+        "single-product"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "feature-tour",
+        "integration-showcase",
+        "benefits-sequence"
+      ],
+      "avoidWhen": [
+        "core-workflow-demo"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "preferred",
+      "useWhen": [
+        "metric-counters",
+        "feature-highlights",
+        "music-bed"
+      ],
+      "avoidWhen": [
+        "voiceover-workflow"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "ui-workflow",
+        "tutorial-sequence",
+        "step-by-step"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "testimonial",
+        "team-reaction"
+      ],
+      "avoidWhen": [
+        "pure-ui-demo"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "dashboard-overview",
+        "workspace-context"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "hook-echo-in-close",
+        "problem-solution-mirror"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "clarity-focus"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "problem-statement-hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "problem-to-solution"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "neutral",
+      "useWhen": [
+        "workflow-acceleration",
+        "loading-to-ready"
+      ],
+      "avoidWhen": [
+        "tutorial",
+        "precision-demo"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "feature-montage",
+        "benefits-sequence"
+      ],
+      "avoidWhen": [
+        "workflow-demo",
+        "voiceover"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "key-feature-reveal",
+        "cta",
+        "metric-landing"
+      ],
+      "avoidWhen": [
+        "fast-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-cta",
+        "post-reveal"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "screen-capture-primary"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg",
+      "screen-recorder"
+    ],
+    "notes": "High-res screen recording (4K) recommended for zoom/pan flexibility. Cursor tracking data useful for click highlights. Dark/light mode variants may be needed."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Convert evaluation into trial signups with proof over polish",
+      "Show the actual workflow succeeding, not a staged mockup",
+      "Make integrations and security credentials visible at decision moments"
+    ],
+    "audience": "Technical evaluators and team leads comparing SaaS tools on workflow fit",
+    "storytellingApproach": "Problem-solution demonstration: hook on the pain moment, reveal the real UI workflow end-to-end, quantify the benefit on screen, then social proof and a trial CTA. Screen recordings are evidence, not decoration.",
+    "emotionalProgression": "Frustration (status quo) → relief (workflow clicks) → confidence (metrics/proof) → intent (trial)",
+    "visualReferences": [
+      "product-led SaaS demo films",
+      "workflow screen-capture assessments",
+      "clean B2B explainer formats"
+    ],
+    "mistakesToAvoid": [
+      "Fake/stale UI that doesn't match the shipped product",
+      "Cursor wandering without highlighting the action",
+      "Metric supers the claims register cannot support"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 master with 9:16/1:1 derivatives; screen-capture Sequences full-bleed with cursor-safe margins, presenter/B-roll only where the plan calls for it.",
+    "sequenceOrganization": "Beat Sequences (hook/problem/solution/demo/benefits/proof/cta) locked to EditorialPlan recordRanges; demo Sequence is protected from trims.",
+    "reusableComponents": [
+      "CursorHighlight (screen-recording action pointer)",
+      "MetricCounter (animated benefit stat)",
+      "IntegrationLogoRow",
+      "TrialCtaCard"
+    ],
+    "timingStrategy": "Workflow-real-time pacing with speed ramps only between UI states (loading→done); beat anchors used only for segment transitions, never inside workflow steps.",
+    "typography": "Brand-locked supers for benefit claims; UI text in captures must remain legible — no downscale below readability at delivery resolution.",
+    "transitions": "Match cuts UI-state to UI-state; hard cuts elsewhere; no wipes over screen recordings.",
+    "animation": "Cursor paths and UI-state highlights animated as overlays; product UI itself is never warped or sped beyond readable.",
+    "audioIntegration": "Voiceover-forward; UI click/success sounds synced to cursor actions; music bed ducked under narration.",
+    "responsiveLayout": "Screen content center-safe; vertical derivative stacks UI capture above benefit supers.",
+    "renderingConsiderations": "Lossless-ish capture handling: avoid recompression halos on UI text; render derivatives from the master timeline, not from re-crops of exports."
+  }
+}

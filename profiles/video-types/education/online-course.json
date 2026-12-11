@@ -1,0 +1,799 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "education/online-course",
+  "displayName": "Online Courses & Tutorials",
+  "categoryId": "education",
+  "phase": 8,
+  "toneValues": [
+    "authoritative",
+    "structured",
+    "encouraging",
+    "clear",
+    "progressive"
+  ],
+  "visualLanguage": {
+    "composition": "lesson-centered",
+    "framing": "instructor-content-split",
+    "colourPalette": "academic-clean",
+    "lightingApproach": "studio-even"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 10,
+      "type": "outcome-hook"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "expert-instructor",
+      "learning-objectives",
+      "progress-tracking",
+      "resources-provided",
+      "assessment-integrated"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 300,
+      "maxSeconds": 7200,
+      "optimalSeconds": 1800
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 1.0,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 15,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "objectives",
+          "purpose": "setup",
+          "targetShare": 0.05,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "continuity-editing",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "lessons",
+          "purpose": "demo",
+          "targetShare": 0.8,
+          "minSeconds": 240,
+          "maxSeconds": 6000,
+          "requiredTechniques": [
+            "continuity-editing",
+            "shot-reverse-shot",
+            "j-cut",
+            "l-cut",
+            "multicam-edit"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp",
+            "montage"
+          ]
+        },
+        {
+          "id": "summary",
+          "purpose": "reinforce",
+          "targetShare": 0.05,
+          "minSeconds": 15,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "continuity-editing",
+            "callback",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "intro",
+    "demo",
+    "close",
+    "cta"
+  ],
+  "hookTypes": [
+    "outcome-hook",
+    "problem-promise",
+    "skill-gap",
+    "career-impact",
+    "certification-tease"
+  ],
+  "ctaStyles": [
+    "next-lesson",
+    "resources",
+    "assessment",
+    "community",
+    "certificate",
+    "advanced-course"
+  ],
+  "visualStyles": [
+    "instructor-talking",
+    "screen-capture",
+    "slide-deck",
+    "whiteboard",
+    "code-editor",
+    "diagram-animation",
+    "resource-panel"
+  ],
+  "shotTypes": [
+    {
+      "type": "course-intro",
+      "purpose": "intro",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 270,
+        "maxFrames": 900,
+        "optimalFrames": 450
+      }
+    },
+    {
+      "type": "objectives-slide",
+      "purpose": "intro",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "instructor-segment",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "screen-capture",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "slide-deck",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "animation-diagram",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "resource-overlay",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "summary-screen",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "cta-screen",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "worked-example",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 300,
+        "maxFrames": 1200,
+        "optimalFrames": 600
+      }
+    },
+    {
+      "type": "practice-prompt",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 150,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "recap-card",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "key-concept",
+      "code-example",
+      "diagram",
+      "resource-link",
+      "quiz-prompt",
+      "progress-indicator"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "cut",
+      "dissolve",
+      "slide",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "push",
+      "zoom",
+      "cut",
+      "match"
+    ]
+  },
+  "averageSceneSeconds": 20,
+  "maximumSceneSeconds": 120,
+  "cutDensityRange": {
+    "minCutsPerMinute": 1,
+    "maxCutsPerMinute": 6
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "complex-explanation",
+        "reason": "Cognitive load"
+      },
+      {
+        "purpose": "code-walkthrough",
+        "reason": "Reading time"
+      },
+      {
+        "purpose": "key-takeaway",
+        "reason": "Retention"
+      }
+    ]
+  },
+  "musicRole": "bed",
+  "energyCurveShape": "flat",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "lesson-transition",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "concept-landing",
+      "minDurationFrames": 60,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "pre-cta",
+      "minDurationFrames": 30,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 30,
+    "attackFrames": 10,
+    "releaseFrames": 20,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "course-branded",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "lesson-info",
+    "animation": "slide",
+    "background": "semi-transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "cross-dissolve",
+    "lutCategory": "academic-clean",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "instructor-footage",
+      "description": "Instructor recordings (talking head, green screen)",
+      "minCount": 1,
+      "tags": [
+        "instructor",
+        "talking-head",
+        "green-screen",
+        "4k",
+        "clean-audio"
+      ]
+    },
+    {
+      "type": "screen-recordings",
+      "description": "Software demos, code walkthroughs, tutorials",
+      "minCount": 10,
+      "tags": [
+        "screen-capture",
+        "demo",
+        "code",
+        "tutorial",
+        "high-res",
+        "cursor-visible"
+      ]
+    },
+    {
+      "type": "slide-decks",
+      "description": "Presentation slides, diagrams, key concepts",
+      "minCount": 20,
+      "tags": [
+        "slides",
+        "diagrams",
+        "concepts",
+        "animations",
+        "branded"
+      ]
+    },
+    {
+      "type": "supplementary-materials",
+      "description": "PDFs, code files, worksheets, cheat sheets",
+      "minCount": 5,
+      "tags": [
+        "resources",
+        "pdf",
+        "code",
+        "worksheets",
+        "downloads"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Course branding, platform lower thirds, watermarks",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "lower-thirds",
+        "watermark",
+        "platform"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9"
+  ],
+  "platformOverrides": {
+    "lms": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 7200,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 7200,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "mobile-app": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-learning-objectives",
+      "description": "Clear learning objectives stated and met",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-content-accuracy",
+      "description": "Technical content verified by subject expert",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-caption-accuracy",
+      "description": "Captions accurate for technical terminology",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-resource-links",
+      "description": "All referenced resources accessible and current",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-progression-logical",
+      "description": "Lesson sequence builds logically",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-prerequisite-chain",
+      "description": "Every step's prerequisites were taught in earlier segments",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-example-accuracy",
+      "description": "Worked examples verified against the claims/content register",
+      "severity": "error",
+      "detector": "validate-claims"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "topic-transitions",
+        "slide-changes",
+        "instructor-to-screen"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "theory-to-diagram joins"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "instructional-continuity",
+        "cognitive-flow",
+        "professional"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "audio-leads-visual",
+        "next-topic-audio",
+        "code-explanation-audio"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-holds",
+        "code-display",
+        "diagram-study",
+        "instructor-speaking"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-learning",
+        "single-thread"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-instructor",
+        "sequential"
+      ]
+    },
+    "montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "instructional steps — sequence matters"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "dialogue-led",
+        "educational",
+        "variable-pace"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "worked-example continuity"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "student-perspective",
+        "aha-moment",
+        "confusion-check"
+      ],
+      "avoidWhen": [
+        "instructor-only"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "module-start",
+        "new-environment",
+        "tool-intro"
+      ],
+      "avoidWhen": [
+        "continuous-lesson"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "instructor-learner",
+        "dialogue-simulation",
+        "qa-format"
+      ],
+      "avoidWhen": [
+        "monologue",
+        "screen-capture"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "prerequisite-return",
+        "concept-reinforcement",
+        "objective-achieved"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "educational",
+        "clear",
+        "supportive"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "outcome-preview",
+        "problem-statement",
+        "result-tease"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "objective-to-lesson",
+        "promise-to-delivery"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "educational-pace",
+        "comprehension",
+        "variable-speed"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-music-bed",
+        "educational",
+        "dialogue"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "key-insight",
+        "complex-concept",
+        "reflection-prompt",
+        "summary"
+      ],
+      "avoidWhen": [
+        "dense-instruction"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "thinking-time",
+        "code-reading",
+        "diagram-study",
+        "pre-cta"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "instructor-screen",
+        "instructor-slides",
+        "talking-head-code",
+        "multi-angle"
+      ],
+      "avoidWhen": [
+        "single-source"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "davinci-resolve",
+      "screen-recorder",
+      "slide-software",
+      "caption-editor"
+    ],
+    "notes": "Screen capture quality critical (cursor, text legibility). Caption accuracy for technical terms. Chapter markers for navigation. Resource packaging. Multi-cam sync (instructor + screen). Long render times. Platform-specific exports (LMS, YouTube, app). Accessibility compliance (WCAG)."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Advance one learning objective per lesson segment",
+      "Make abstract steps concrete with demonstrations",
+      "Reinforce through recap, practice prompts and next steps"
+    ],
+    "audience": "Self-paced learners who need structure to finish, not motivation alone",
+    "storytellingApproach": "Instructional hierarchy: objective → concept → worked example → guided practice → recap/checkpoint. Chapters map 1:1 to learning objectives; nothing decorative outranks comprehension.",
+    "emotionalProgression": "Orientation → understanding → confidence (practice) → momentum (next lesson)",
+    "visualReferences": [
+      "structured online course lessons",
+      "professorial studio lectures with graphics",
+      "worked-example tutorial formats"
+    ],
+    "mistakesToAvoid": [
+      "Covering the worked example with the instructor PiP",
+      "Skipping prerequisite steps learners cannot infer",
+      "Decorative B-roll during explanations"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Lesson Composition: instructor zone + content zone (slides/screen/diagram) with persistent objective header per chapter.",
+    "sequenceOrganization": "Chapter Sequences from the EditorialPlan (objective/concept/example/practice/recap); chapters render independently for course assembly.",
+    "reusableComponents": [
+      "ObjectiveHeader (lesson goal)",
+      "WorkedExample (step-build panel)",
+      "PracticePrompt (exercise card)",
+      "RecapStrip (key takeaways)"
+    ],
+    "timingStrategy": "Narration-paced; worked examples build step-by-step synced to speech; practice holds without rushing.",
+    "typography": "Instructional hierarchy: chapter titles > key terms > body; code/steps monospace where applicable; captions persistent.",
+    "transitions": "Straight cuts; fades only between chapters.",
+    "animation": "Step-build diagram animations synced to narration; no decorative motion during explanations.",
+    "audioIntegration": "Narration-first; music only in intro/outro stings; silence acceptable in practice holds.",
+    "responsiveLayout": "Content zone survives 9:16 derivative (stacked layout variant), instructor PiP never covers worked area.",
+    "renderingConsiderations": "Render per-lesson segments; burn no platform UI assumptions into masters (captions as components)."
+  }
+}

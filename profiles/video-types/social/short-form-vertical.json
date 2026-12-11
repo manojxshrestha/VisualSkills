@@ -1,0 +1,941 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "social/short-form-vertical",
+  "displayName": "Short-Form Vertical Videos (Reels, TikTok, Shorts)",
+  "categoryId": "social",
+  "phase": 8,
+  "toneValues": [
+    "energetic",
+    "authentic",
+    "relatable",
+    "fast-paced",
+    "trendy",
+    "engaging"
+  ],
+  "visualLanguage": {
+    "composition": "mobile-vertical-safe",
+    "framing": "centered-subject",
+    "colourPalette": "high-contrast",
+    "lightingApproach": "ring-light-even"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 0.5,
+      "type": "visual"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "real-person",
+      "unfiltered",
+      "trend-participation",
+      "native-format"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "9:16"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 15,
+      "bottomPercent": 25,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 5,
+      "maxSeconds": 90,
+      "optimalSeconds": 15
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "dynamic-kinetic",
+      "syncToleranceFrames": 1
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "teaser-trailer",
+      "weight": 0.4,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.2,
+          "minSeconds": 0.5,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": [
+            "speed-ramp",
+            "emotional-pause"
+          ]
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "jump-cut",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": [
+            "emotional-pause"
+          ]
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.3,
+          "minSeconds": 2,
+          "maxSeconds": 6,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "beat-synced-montage",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": [
+            "continuity-editing",
+            "match-cut"
+          ]
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.15,
+          "minSeconds": 1,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "montage",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 2,
+          "requiredTechniques": [],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 0.5,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "listicle",
+      "weight": 0.35,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.15,
+          "minSeconds": 0.5,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "item-1",
+          "purpose": "demo",
+          "targetShare": 0.17,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "jump-cut",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "item-2",
+          "purpose": "demo",
+          "targetShare": 0.17,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "jump-cut",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "item-3",
+          "purpose": "demo",
+          "targetShare": 0.17,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "jump-cut",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "item-4",
+          "purpose": "demo",
+          "targetShare": 0.17,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "jump-cut",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "item-5",
+          "purpose": "demo",
+          "targetShare": 0.12,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "jump-cut",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 0.5,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "hero-journey",
+      "weight": 0.25,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.2,
+          "minSeconds": 0.5,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "setup",
+          "purpose": "problem",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "jump-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.3,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demo",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 4,
+          "requiredTechniques": [
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reinforce",
+          "purpose": "benefits",
+          "targetShare": 0.05,
+          "minSeconds": 0.5,
+          "maxSeconds": 1,
+          "requiredTechniques": [],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 0.5,
+          "maxSeconds": 1,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "setup",
+    "reveal",
+    "demo",
+    "reinforce",
+    "close",
+    "cta"
+  ],
+  "hookTypes": [
+    "visual",
+    "question",
+    "bold-claim",
+    "trend-sound",
+    "before-after",
+    "pov",
+    "shock"
+  ],
+  "ctaStyles": [
+    "follow",
+    "comment",
+    "share",
+    "link-in-bio",
+    "duet",
+    "stitch",
+    "sound-on"
+  ],
+  "visualStyles": [
+    "native-vertical",
+    "face-cam",
+    "pov",
+    "screen-recording",
+    "text-heavy",
+    "trend-aesthetic",
+    "lo-fi"
+  ],
+  "shotTypes": [
+    {
+      "type": "hook-visual",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 60,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "face-cam-reaction",
+      "purpose": "hook",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "pov-action",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "screen-recording",
+      "purpose": "demo",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "kinetic-text-card",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "b-roll-cut",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 10,
+        "maxFrames": 30,
+        "optimalFrames": 15
+      }
+    },
+    {
+      "type": "transition-effect",
+      "purpose": "demo",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 5,
+        "maxFrames": 15,
+        "optimalFrames": 8
+      }
+    },
+    {
+      "type": "cta-graphic",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "hook-frame",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 60,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "payoff-beat",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 180,
+        "optimalFrames": 105
+      }
+    },
+    {
+      "type": "loop-endcard",
+      "purpose": "cta",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 0,
+    "cutawayOpportunities": [
+      "reaction-cutaway",
+      "text-overlay",
+      "screen-closeup",
+      "hand-gesture"
+    ],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": false,
+    "allowInterleaving": true
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "cut",
+      "match",
+      "slide"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "wipe",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 1.5,
+  "maximumSceneSeconds": 4,
+  "cutDensityRange": {
+    "minCutsPerMinute": 40,
+    "maxCutsPerMinute": 120
+  },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "beat",
+    "antiBeatMoments": [
+      {
+        "purpose": "hook",
+        "reason": "Hook must land immediately, not wait for beat"
+      },
+      {
+        "purpose": "cta",
+        "reason": "CTA clarity over rhythm"
+      }
+    ]
+  },
+  "musicRole": "driving",
+  "energyCurveShape": "peak-end",
+  "sfxDensity": "rhythmic",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 5,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "pattern-interrupt",
+      "minDurationFrames": 3,
+      "placement": "transition"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 20,
+    "attackFrames": 2,
+    "releaseFrames": 5,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "fast-social",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 3
+  },
+  "titleStyle": {
+    "style": "kinetic-super",
+    "animation": "character-by-character",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "social-handle",
+    "animation": "slide",
+    "background": "transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": false,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "social-vibrant",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "hook-shot",
+      "description": "Immediate visual hook within first 0.5s",
+      "minCount": 1,
+      "tags": [
+        "hook",
+        "immediate",
+        "vertical"
+      ]
+    },
+    {
+      "type": "vertical-footage",
+      "description": "Native 9:16 footage or safely crop-able",
+      "minCount": 5,
+      "tags": [
+        "vertical",
+        "native",
+        "mobile"
+      ]
+    },
+    {
+      "type": "face-cam",
+      "description": "Creator on camera (optional but recommended)",
+      "minCount": 0,
+      "tags": [
+        "face",
+        "creator",
+        "authentic"
+      ]
+    },
+    {
+      "type": "screen-recording",
+      "description": "Phone/app screen recording for demos",
+      "minCount": 0,
+      "tags": [
+        "screen",
+        "demo",
+        "app"
+      ]
+    },
+    {
+      "type": "trend-audio",
+      "description": "Platform-trending audio track (rights-cleared)",
+      "minCount": 1,
+      "tags": [
+        "audio",
+        "trend",
+        "music"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "9:16"
+  ],
+  "platformOverrides": {
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 25,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 30,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube-shorts": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-hook-within-half-second",
+      "description": "Visual hook present within first 0.5 seconds",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-vertical-aspect",
+      "description": "All footage 9:16 or safely crop-able",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-safe-zones",
+      "description": "All text/graphics within platform safe zones (top 15%, bottom 25%)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-caption-accuracy",
+      "description": "Captions accurate and synced to audio",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-caption-readability",
+      "description": "Captions readable at mobile sizes (min 48px)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-audio-rights",
+      "description": "Trend audio rights cleared for commercial use",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-cta-visibility",
+      "description": "CTA clearly visible and readable",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-retention-hooks",
+      "description": "Pattern interrupts every 2-3 seconds",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-native-feel",
+      "description": "Feels native to platform, not repurposed horizontal",
+      "severity": "warning",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-hook-strength",
+      "description": "First 1.5s understandable with sound off",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-ui-safe-zones",
+      "description": "No captions/subject under platform UI zones (top/bottom)",
+      "severity": "error",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "default",
+        "fast-pace"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "visual-echo",
+        "transition-match"
+      ],
+      "avoidWhen": [
+        "different-context"
+      ]
+    },
+    "jump-cut": {
+      "preference": "required",
+      "useWhen": [
+        "comedy/payoff compression in talking formats"
+      ],
+      "avoidWhen": [
+        "product proof beats"
+      ]
+    },
+    "j-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "fast-pace",
+        "music-led"
+      ]
+    },
+    "l-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "fast-pace",
+        "music-led"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "listicle-items",
+        "transformation",
+        "process"
+      ],
+      "avoidWhen": [
+        "single-moment"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "trend-audio",
+        "beat-driven"
+      ],
+      "avoidWhen": [
+        "voiceover-led"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "jump-cut-style",
+        "non-linear"
+      ]
+    },
+    "reaction-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "pov-reaction",
+        "genuine-response"
+      ],
+      "avoidWhen": [
+        "pure-demo"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "short-duration",
+        "immediate-hook"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "loop ending echoes opening frame"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "cliffhanger",
+        "wait-for-it"
+      ],
+      "avoidWhen": [
+        "immediate-payoff"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "frame-0 hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "hook-to-content"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "required",
+      "useWhen": [
+        "energy-shift",
+        "transition",
+        "slow-mo-burst"
+      ],
+      "avoidWhen": [
+        "steady-talking"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "trend-audio",
+        "listicle"
+      ],
+      "avoidWhen": [
+        "voiceover",
+        "dialogue"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "fast-pace",
+        "retention-focus"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pattern-interrupt",
+        "pre-cta"
+      ],
+      "avoidWhen": [
+        "continuous-audio"
+      ]
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-phone-capture"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg"
+    ],
+    "notes": "Native vertical capture strongly preferred. Horizontal repurposing requires safe-zone verification. Platform-native editing tools (CapCut, in-app) often used for trend participation."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Stop the scroll in the first 1.5 seconds",
+      "Deliver one complete idea per video",
+      "End on a loopable or shareable beat that earns replay/save"
+    ],
+    "audience": "Feed browsers giving vertical video under two seconds of grace",
+    "storytellingApproach": "Hook-first micro-arc: pattern-interrupt hook → single-idea payoff → loopable ending that recontextualizes the start. Three beats maximum.",
+    "emotionalProgression": "Surprise/curiosity → payoff → impulse to replay or share",
+    "visualReferences": [
+      "native TikTok/Reels hook formats",
+      "loopable transformation shorts",
+      "punchy talking-head verticals"
+    ],
+    "mistakesToAvoid": [
+      "Slow logo/opening before the hook",
+      "Platform UI zones covered by captions or subject",
+      "More than one idea competing per video"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "9:16 Composition with center-weighted subject layout and platform safe zones (top ~14%, bottom ~20% reserved) baked into layout constants.",
+    "sequenceOrganization": "Two-to-four Sequences max (hook/payoff/endcard); end card designed to loop into the first frame.",
+    "reusableComponents": [
+      "HookSuper (oversized opening claim)",
+      "CaptionStack (word-by-word kinetic captions)",
+      "LoopEndcard (replay prompt)"
+    ],
+    "timingStrategy": "Frame-precise hook at frame 0; cuts on speech/music accents; total runtime inside genre duration expectations unless the brief dictates otherwise.",
+    "typography": "Oversized mobile-first type, karaoke captions synced to speech within 2 frames, never over faces.",
+    "transitions": "Hard cuts and jump cuts only; the loop point is a match cut from endcard to hook frame.",
+    "animation": "Punch-in zooms on payoff words; no slow fades anywhere.",
+    "audioIntegration": "Native trending bed or speech-forward mix; loudness to platform norms; first 0.5s audio hook (riser/pop) synced to visual hook.",
+    "responsiveLayout": "All critical content inside center-safe; captions above bottom UI; 1:1 derivative recenters subject.",
+    "renderingConsiderations": "Render vertical masters at platform resolution; keep file sizes upload-friendly without visible compression artifacts on faces/text."
+  }
+}

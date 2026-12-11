@@ -1,0 +1,806 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/brand-testimonial",
+  "displayName": "Corporate Brand Stories & Testimonials",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": [
+    "authentic",
+    "emotional",
+    "credible",
+    "human-centered",
+    "trust-building"
+  ],
+  "visualLanguage": {
+    "composition": "subject-centered",
+    "framing": "intimate-interview",
+    "colourPalette": "brand-warm",
+    "lightingApproach": "natural-cinematic"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 8,
+      "type": "human-hook"
+    },
+    "informationDensity": "low",
+    "credibilitySignals": [
+      "real-customers",
+      "unscripted",
+      "specific-results",
+      "diverse-voices",
+      "verifiable-claims"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 60,
+      "maxSeconds": 300,
+      "optimalSeconds": 120
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.85,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "cold-open",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "before",
+          "purpose": "problem",
+          "targetShare": 0.2,
+          "minSeconds": 15,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "discovery",
+          "purpose": "demo",
+          "targetShare": 0.2,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "continuity-editing",
+            "j-cut",
+            "l-cut",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "experience",
+          "purpose": "solution",
+          "targetShare": 0.25,
+          "minSeconds": 20,
+          "maxSeconds": 90,
+          "requiredTechniques": [
+            "continuity-editing",
+            "shot-reverse-shot",
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "results",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 10,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "match-cut",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 5,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 3,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "callback",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "problem",
+    "reveal",
+    "demo",
+    "benefits",
+    "cta",
+    "close"
+  ],
+  "hookTypes": [
+    "human-hook",
+    "pain-point",
+    "surprising-result",
+    "relatable-struggle",
+    "emotional-moment"
+  ],
+  "ctaStyles": [
+    "learn-more",
+    "contact-sales",
+    "free-trial",
+    "case-study",
+    "demo-request",
+    "talk-to-peer"
+  ],
+  "visualStyles": [
+    "intimate-interview",
+    "broll-context",
+    "detail-hands",
+    "environment-portrait",
+    "before-after-split",
+    "data-graphic"
+  ],
+  "shotTypes": [
+    {
+      "type": "opening-moment",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "before-broll",
+      "purpose": "problem",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "interview-main",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "context-broll",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "results-graphic",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "product-in-use",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "closing-portrait",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "customer-establishing",
+      "purpose": "intro",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "outcome-proof",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "brand-close-card",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "product-detail",
+      "workspace",
+      "team-interaction",
+      "result-metric",
+      "emotional-beat"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "dissolve",
+      "cut",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 10,
+  "maximumSceneSeconds": 30,
+  "cutDensityRange": {
+    "minCutsPerMinute": 4,
+    "maxCutsPerMinute": 12
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "emotional-peak",
+        "reason": "Authenticity"
+      },
+      {
+        "purpose": "key-result",
+        "reason": "Impact"
+      },
+      {
+        "purpose": "personal-reflection",
+        "reason": "Connection"
+      }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 20,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "emotional-breath",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "result-landing",
+      "minDurationFrames": 30,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "pre-cta",
+      "minDurationFrames": 20,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 30,
+    "attackFrames": 10,
+    "releaseFrames": 20,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "corporate-brand",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "brand-warm",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "interview-footage",
+      "description": "Customer/employee interviews (multi-cam preferred)",
+      "minCount": 2,
+      "tags": [
+        "interview",
+        "testimonial",
+        "customer",
+        "employee",
+        "multicam"
+      ]
+    },
+    {
+      "type": "broll-footage",
+      "description": "Subject in context: work, life, product use",
+      "minCount": 15,
+      "tags": [
+        "broll",
+        "context",
+        "workspace",
+        "lifestyle",
+        "product-use"
+      ]
+    },
+    {
+      "type": "result-data",
+      "description": "Metrics, charts, before/after comparisons",
+      "minCount": 5,
+      "tags": [
+        "data",
+        "metrics",
+        "results",
+        "charts",
+        "kpis"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Logo, brand guidelines, lower thirds",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "guidelines",
+        "lower-thirds"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "platformOverrides": {
+    "website": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 300,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "linkedin": {
+      "aspectRatio": "1:1",
+      "maxDurationSeconds": 180,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "social": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "email": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 180,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-authenticity",
+      "description": "Unscripted, genuine responses (no teleprompter)",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-release-forms",
+      "description": "Signed release forms from all subjects",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-claims-verified",
+      "description": "All specific results verified with data",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-diversity",
+      "description": "Diverse representation in testimonials",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-brand-consistency",
+      "description": "Visual/audio aligns with brand guidelines",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-claim-specificity",
+      "description": "Outcome claims are specific (metric + timeframe) and register-verified",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-speaker-consent",
+      "description": "Release/consent on file for every testimonial speaker",
+      "severity": "error",
+      "detector": "validate-rights"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "interview-segments",
+        "broll-sequence",
+        "speaker-changes"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "problem-to-solution",
+        "before-after",
+        "words-to-visuals",
+        "emotion-to-action"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "authenticity",
+        "emotional-flow",
+        "professional"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "narration into proof B-roll"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-holds",
+        "reaction-dwell",
+        "environment-linger",
+        "subject-speaking"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-subject",
+        "parallel-stories",
+        "then-now"
+      ],
+      "avoidWhen": [
+        "single-subject"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-narrative"
+      ]
+    },
+    "montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "testimony delivery — credibility first"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "music-montage",
+        "energy-sequence"
+      ],
+      "avoidWhen": [
+        "dialogue",
+        "interview",
+        "emotional"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "interview-flow",
+        "story-arc",
+        "segment-continuity"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "subject-emotion",
+        "listener-response",
+        "aha-moment",
+        "gratitude"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "location-context",
+        "workplace",
+        "scale"
+      ],
+      "avoidWhen": [
+        "intimate-interview"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "interview coverage"
+      ],
+      "avoidWhen": [
+        "single-speaker direct address"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "opening-pain-resolved",
+        "journey-complete",
+        "promise-fulfilled"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "build-to-reveal",
+        "decision-moment"
+      ],
+      "avoidWhen": [
+        "resolution",
+        "celebration"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "emotional-hook",
+        "result-tease",
+        "human-moment"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "hook-to-story",
+        "tease-to-journey"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "natural-pace",
+        "emotional",
+        "testimonial"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "dialogue",
+        "emotional",
+        "authentic"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "vulnerability",
+        "breakthrough",
+        "gratitude",
+        "transformation",
+        "closing"
+      ],
+      "avoidWhen": []
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "emotional-weight",
+        "result-impact",
+        "pre-cta",
+        "closing"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "preferred",
+      "useWhen": [
+        "multi-cam-interview",
+        "subject-broll",
+        "reaction-angles"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg",
+      "davinci-resolve",
+      "multi-cam-setup"
+    ],
+    "notes": "Subject comfort paramount. Release forms before shoot. Unscripted approach. Multi-cam for interview depth. Broll shot after interview for relevance. Color grade for warmth/trust. Legal review for claims."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Earn trust through specific, believable customer outcomes",
+      "Let the customer's voice and setting carry credibility",
+      "Close on the brand promise the testimony just proved"
+    ],
+    "audience": "B2B/procurement decision makers validating shortlist choices",
+    "storytellingApproach": "Problem → journey → outcome arc in the customer's own words: context (their world), the friction, the working proof, the result in numbers. B-roll corroborates claims; it never decorates randomly.",
+    "emotionalProgression": "Recognition (their problem) → credibility (specifics) → confidence (outcome) → intent",
+    "visualReferences": [
+      "B2B customer story films",
+      "documentary-style case-study interviews",
+      "proof-led brand testimonial formats"
+    ],
+    "mistakesToAvoid": [
+      "Generic praise with no specific outcome or timeframe",
+      "Staged office B-roll that contradicts the spoken story",
+      "Claims the claims register cannot support"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 interview-led Composition: speaker two-thirds frame, outcome lower-thirds and proof B-roll Sequences opposite.",
+    "sequenceOrganization": "Sequences follow the story beats (context/problem/journey/outcome/close) from the EditorialPlan; B-roll Sequences align to the claims they illustrate.",
+    "reusableComponents": [
+      "SpeakerLowerThird (name/role/company)",
+      "OutcomeStat (verified metric + qualifier)",
+      "ProofBrollWindow (claim-aligned cutaway)",
+      "BrandClose (promise lockup)"
+    ],
+    "timingStrategy": "Speech-paced (dialogue intervals); proof B-roll enters on the claim it illustrates, holds for comprehension.",
+    "typography": "Outcome stats large with mandatory qualifiers; speaker identification persistent at first appearance per chapter.",
+    "transitions": "Straight cuts; J-cuts lead narration into B-roll proof.",
+    "animation": "Restrained: stat counters and lower-third slides only; speaker untouched.",
+    "audioIntegration": "Interview audio forward and consistent; room tone matched across angles; music only in transitions/close, ducked under speech.",
+    "responsiveLayout": "Speaker face upper-third safe; stat supers bottom-safe in vertical derivative.",
+    "renderingConsiderations": "Chapter-segment rendering for interview pickups; loudness normalized to delivery profile."
+  }
+}

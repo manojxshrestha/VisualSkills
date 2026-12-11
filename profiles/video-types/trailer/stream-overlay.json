@@ -1,0 +1,667 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "trailer/stream-overlay",
+  "displayName": "Stream Overlays, Alerts & Stinger Transitions",
+  "categoryId": "trailer",
+  "phase": 8,
+  "toneValues": [
+    "branded",
+    "functional",
+    "non-intrusive",
+    "recognizable",
+    "community-focused"
+  ],
+  "visualLanguage": {
+    "composition": "edge-safe",
+    "framing": "overlay-safe",
+    "colourPalette": "streamer-branded",
+    "lightingApproach": "transparent-overlay"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 0,
+      "type": "none"
+    },
+    "informationDensity": "low",
+    "credibilitySignals": [
+      "brand-consistency",
+      "readability",
+      "animation-smoothness",
+      "non-distracting"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 5,
+      "bottomPercent": 5,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 1,
+      "maxSeconds": 10,
+      "optimalSeconds": 3
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "none",
+      "syncToleranceFrames": 0
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "teaser-trailer",
+      "weight": 1.0,
+      "beats": [
+        {
+          "id": "trigger",
+          "purpose": "hook",
+          "targetShare": 0.2,
+          "minSeconds": 0,
+          "maxSeconds": 0.5,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "animation",
+          "purpose": "solution",
+          "targetShare": 0.6,
+          "minSeconds": 0.5,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "match-cut",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "cross-cutting"
+          ]
+        },
+        {
+          "id": "hold",
+          "purpose": "brand-close",
+          "targetShare": 0.2,
+          "minSeconds": 0.5,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "alert-read",
+          "purpose": "cta",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "goal-update",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "break-state",
+          "purpose": "resolution",
+          "targetShare": 0.25,
+          "minSeconds": 3,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "demonstrate",
+    "resolution"
+  ],
+  "hookTypes": [
+    "event-trigger",
+    "alert-sound"
+  ],
+  "ctaStyles": [
+    "none"
+  ],
+  "visualStyles": [
+    "clean-minimal",
+    "themed-animated",
+    "particle-effects",
+    "hand-drawn",
+    "pixel-art",
+    "retro"
+  ],
+  "shotTypes": [
+    {
+      "type": "webcam-frame",
+      "purpose": "demonstrate",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "alert-animation",
+      "purpose": "demonstrate",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 150,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "stinger-transition",
+      "purpose": "demonstrate",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 60,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "starting-soon",
+      "purpose": "demonstrate",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "brb-screen",
+      "purpose": "demonstrate",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "end-screen",
+      "purpose": "demonstrate",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "alert-burst",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "goal-progress",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "break-slate",
+      "purpose": "resolution",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 150,
+        "maxFrames": 900,
+        "optimalFrames": 300
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 0,
+    "cutawayOpportunities": [
+      "variant-alerts",
+      "tiered-subs",
+      "bits-cheers",
+      "raid-host"
+    ],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "trigger",
+    "closingMustBe": "hold",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "match",
+    "secondary": [
+      "cut",
+      "slide",
+      "push"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "wipe",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 2,
+  "maximumSceneSeconds": 5,
+  "cutDensityRange": {
+    "minCutsPerMinute": 0,
+    "maxCutsPerMinute": 0
+  },
+  "rhythmProfile": {
+    "type": "free-form",
+    "beatSyncPreference": "any",
+    "antiBeatMoments": []
+  },
+  "musicRole": "sparse-or-none",
+  "energyCurveShape": "flat",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-alert",
+      "minDurationFrames": 2,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "post-alert",
+      "minDurationFrames": 5,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "stinger-gap",
+      "minDurationFrames": 3,
+      "placement": "transition"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 20,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 6
+  },
+  "titleStyle": {
+    "style": "lower-third",
+    "animation": "slide",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "animated-shape",
+    "animation": "slide",
+    "background": "branded",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "streamer-branded",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "brand-assets",
+      "description": "Logo, colors, fonts, mascots",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "guidelines"
+      ]
+    },
+    {
+      "type": "alert-sounds",
+      "description": "Custom alert sound effects",
+      "minCount": 5,
+      "tags": [
+        "audio",
+        "alerts",
+        "sfx"
+      ]
+    },
+    {
+      "type": "animation-references",
+      "description": "Style references for animations",
+      "minCount": 1,
+      "tags": [
+        "reference",
+        "style",
+        "animation"
+      ]
+    },
+    {
+      "type": "font-files",
+      "description": "Brand fonts (TTF/OTF)",
+      "minCount": 1,
+      "tags": [
+        "fonts",
+        "typography",
+        "brand"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9"
+  ],
+  "platformOverrides": {
+    "twitch": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 10,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube-gaming": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 10,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "kick": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 10,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-safe-zones",
+      "description": "All elements within OBS safe zones (5% edges)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-readability",
+      "description": "Text readable at 480p stream quality",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-consistency",
+      "description": "All overlays match streamer branding",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-animation-smooth",
+      "description": "Animations smooth at 60fps",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-transparent-delivery",
+      "description": "Delivered as WebM/APNG with transparency",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-gameplay-safe",
+      "description": "Overlay never covers gameplay-critical areas in any state",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-alert-legibility",
+      "description": "Alert name/amount readable at mobile size within 1s",
+      "severity": "error",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "state changes on live overlay"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "alert-to-alert state joins"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "animation"
+      ]
+    },
+    "j-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-audio-lead"
+      ]
+    },
+    "l-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-audio-lead"
+      ]
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-element"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-element"
+      ]
+    },
+    "montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-animation"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "beat-synced-alert"
+      ],
+      "avoidWhen": []
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "animation-flow"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-characters"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "overlay-only"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "goal completion echoes alert grammar"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "functional-overlay"
+      ]
+    },
+    "cold-open": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "event-triggered"
+      ]
+    },
+    "hook-payoff": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "functional"
+      ]
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "alert animations — live readability first"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-rhythmic"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "neutral",
+      "useWhen": [
+        "alert-hold",
+        "stinger-hold"
+      ],
+      "avoidWhen": []
+    },
+    "strategic-silence": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "audio-alerts"
+      ]
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-animation"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "after-effects",
+      "obs-studio",
+      "streamlabs"
+    ],
+    "notes": "Must deliver as transparent WebM or APNG. Test in OBS at multiple resolutions. Non-intrusive design critical."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Frame the live content without competing with it",
+      "Make alerts/state changes readable in under a second",
+      "Stay reusable across sessions with zero per-stream rebuilds"
+    ],
+    "audience": "Live viewers on desktop and mobile watching the streamer plus overlay composition",
+    "storytellingApproach": "State-driven design, not narrative: idle → alert → goal-progress → break states, each with its own animation grammar. The overlay serves the stream; it never takes focus from gameplay or the host.",
+    "emotionalProgression": "Neutral readiness → alert acknowledgment (brief peak) → calm return to content",
+    "visualReferences": [
+      "broadcast lower-third systems",
+      "esports broadcast graphic packages",
+      "creator stream overlay kits"
+    ],
+    "mistakesToAvoid": [
+      "Covering gameplay-critical screen areas",
+      "Alert animations longer than the moment they celebrate",
+      "Unreadable text at mobile sizes"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Transparent-background overlay Composition (alpha) parameterised by streamer brand props (logo, colors, name); alert Sequences are reusable components triggered by props/events.",
+    "sequenceOrganization": "Independent alert Sequences (follow/subscribe/donation/raid) that can overlay without disturbing the base loop Sequence.",
+    "reusableComponents": [
+      "AlertBurst (name + amount pop with sound sync)",
+      "GoalBar (animated progress to goal)",
+      "BreakScreen (intermission slate)",
+      "LowerThird (host name/socials)"
+    ],
+    "timingStrategy": "Alert animations ≤3s with 0.3s attack; goal updates animate on data change only; break screen holds indefinitely by design.",
+    "typography": "Minimum 24px-equivalent at 1080p for alert names; high contrast with backing plate.",
+    "transitions": "Slide/fade state changes ≤300ms; no wipes across gameplay.",
+    "animation": "Spring pop for alerts, eased width for goal bar; idle state fully static (zero motion distraction).",
+    "audioIntegration": "Alert sounds triggered with the visual hit frame; master ducking avoided — alerts sit at program level.",
+    "responsiveLayout": "Gameplay-safe zones: corners/edges only, center 70% never covered; mobile portrait variant repositions alerts to top corners.",
+    "renderingConsiderations": "Render overlay loop as transparent ProRes/WebM with alpha where the streaming setup requires baked assets, or as live Remotion Player components where the setup supports it; never bake overlays into gameplay recordings burned-in unless intended."
+  }
+}

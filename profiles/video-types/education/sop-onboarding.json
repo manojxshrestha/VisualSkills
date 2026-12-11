@@ -1,0 +1,795 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "education/sop-onboarding",
+  "displayName": "SOP (Standard Operating Procedure) & Onboarding Videos",
+  "categoryId": "education",
+  "phase": 8,
+  "toneValues": [
+    "procedural",
+    "precise",
+    "compliance-ready",
+    "accessible",
+    "reference-quality"
+  ],
+  "visualLanguage": {
+    "composition": "process-centered",
+    "framing": "step-by-step",
+    "colourPalette": "corporate-functional",
+    "lightingApproach": "clinical-even"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 5,
+      "type": "procedure-hook"
+    },
+    "informationDensity": "very-high",
+    "credibilitySignals": [
+      "version-controlled",
+      "approved-by-qc",
+      "searchable-chapters",
+      "assessment-integrated",
+      "audit-trail"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "4:3"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 60,
+      "maxSeconds": 1800,
+      "optimalSeconds": 600
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 1
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "problem-solution",
+      "weight": 1.0,
+      "beats": [
+        {
+          "id": "purpose",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "cold-open",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "scope",
+          "purpose": "setup",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "continuity-editing",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "prerequisites",
+          "purpose": "problem",
+          "targetShare": 0.1,
+          "minSeconds": 10,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "steps",
+          "purpose": "demo",
+          "targetShare": 0.65,
+          "minSeconds": 30,
+          "maxSeconds": 1200,
+          "requiredTechniques": [
+            "continuity-editing",
+            "straight-cut",
+            "j-cut",
+            "l-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp",
+            "emotional-pause"
+          ]
+        },
+        {
+          "id": "verification",
+          "purpose": "solution",
+          "targetShare": 0.1,
+          "minSeconds": 10,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "continuity-editing",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "references",
+          "purpose": "reinforce",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "intro",
+    "setup",
+    "demo",
+    "reinforce",
+    "resolution"
+  ],
+  "hookTypes": [
+    "procedure-hook",
+    "critical-step",
+    "safety-warning",
+    "efficiency-gain",
+    "compliance-need"
+  ],
+  "ctaStyles": [
+    "reference-doc",
+    "assessment",
+    "next-procedure",
+    "help-desk",
+    "feedback",
+    "version-check"
+  ],
+  "visualStyles": [
+    "overhead-process",
+    "closeup-detail",
+    "split-screen-compare",
+    "annotation-overlay",
+    "checklist-graphic",
+    "warning-callout",
+    "decision-tree"
+  ],
+  "shotTypes": [
+    {
+      "type": "purpose-statement",
+      "purpose": "intro",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "scope-graphic",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "prerequisite-check",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "step-demonstration",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "detail-closeup",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "annotation-overlay",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "verification-step",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "reference-screen",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "warning-callout",
+      "purpose": "problem",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "completion-checklist",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 3,
+    "cutawayOpportunities": [
+      "tool-detail",
+      "setting-value",
+      "safety-label",
+      "measurement",
+      "pass-fail",
+      "decision-point"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "reinforce",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "cut",
+      "slide"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "wipe",
+      "push",
+      "zoom",
+      "cut",
+      "match"
+    ]
+  },
+  "averageSceneSeconds": 10,
+  "maximumSceneSeconds": 30,
+  "cutDensityRange": {
+    "minCutsPerMinute": 3,
+    "maxCutsPerMinute": 10
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "critical-step",
+        "reason": "Safety/compliance"
+      },
+      {
+        "purpose": "measurement-read",
+        "reason": "Precision"
+      },
+      {
+        "purpose": "decision-point",
+        "reason": "Clarity"
+      }
+    ]
+  },
+  "musicRole": "none",
+  "energyCurveShape": "flat",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "step-transition",
+      "minDurationFrames": 30,
+      "placement": "transition"
+    },
+    {
+      "purpose": "critical-hold",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "reading-time",
+      "minDurationFrames": 60,
+      "placement": "post-reveal"
+    }
+  ],
+  "duckingRules": {
+    "enabled": false,
+    "depthDb": 0,
+    "attackFrames": 0,
+    "releaseFrames": 0,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "typewriter",
+    "maxWordsPerFrame": 6
+  },
+  "titleStyle": {
+    "style": "sop-header",
+    "animation": "none",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "step-counter",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "clinical-neutral",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "procedure-footage",
+      "description": "Step-by-step process capture (overhead, closeup)",
+      "minCount": 1,
+      "tags": [
+        "procedure",
+        "overhead",
+        "closeup",
+        "sequential",
+        "complete"
+      ]
+    },
+    {
+      "type": "reference-documents",
+      "description": "SOP document, checklists, forms, specs",
+      "minCount": 1,
+      "tags": [
+        "sop",
+        "document",
+        "checklist",
+        "form",
+        "spec",
+        "versioned"
+      ]
+    },
+    {
+      "type": "annotation-assets",
+      "description": "Callouts, arrows, measurements, warnings",
+      "minCount": 20,
+      "tags": [
+        "annotations",
+        "callouts",
+        "arrows",
+        "measurements",
+        "warnings",
+        "branded"
+      ]
+    },
+    {
+      "type": "verification-assets",
+      "description": "Pass/fail criteria, gauges, test results",
+      "minCount": 5,
+      "tags": [
+        "verification",
+        "pass-fail",
+        "gauges",
+        "criteria",
+        "qc"
+      ]
+    },
+    {
+      "type": "brand-compliance",
+      "description": "Company branding, version watermarks, classification",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "version",
+        "watermark",
+        "classification",
+        "compliance"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "4:3"
+  ],
+  "platformOverrides": {
+    "lms": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 1800,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "intranet": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 1800,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tablet-floor": {
+      "aspectRatio": "4:3",
+      "maxDurationSeconds": 600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "mobile": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-version-match",
+      "description": "Video matches current SOP document version",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-step-complete",
+      "description": "All procedure steps shown in correct order",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-safety-warnings",
+      "description": "All safety/critical steps highlighted per policy",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-measurement-visible",
+      "description": "Critical measurements/values clearly readable",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-accessibility",
+      "description": "Captions meet WCAG AA for technical content",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-step-fidelity",
+      "description": "Video steps match the controlled SOP revision exactly (order + wording)",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-warning-visibility",
+      "description": "Every safety warning present, legible, and before its step",
+      "severity": "error",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "step boundaries"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "procedural",
+        "literal",
+        "no-metaphor"
+      ]
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "procedural-continuity",
+        "compliance",
+        "audit-trail"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "narration-leads",
+        "next-step-audio",
+        "warning-audio"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-holds",
+        "detail-study",
+        "measurement-read",
+        "narration-continues"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-procedure",
+        "single-thread"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "correct-vs-incorrect",
+        "before-after",
+        "multi-angle-verification"
+      ],
+      "avoidWhen": [
+        "standard-procedure"
+      ]
+    },
+    "montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "procedure steps — order is safety"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "procedural",
+        "variable-pace",
+        "no-music"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "procedure chronology"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "procedural",
+        "impersonal",
+        "compliance"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "workstation-reveal",
+        "area-orientation",
+        "equipment-layout"
+      ],
+      "avoidWhen": [
+        "close-procedure"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-dialogue",
+        "demonstration"
+      ]
+    },
+    "callback": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "procedure steps — callbacks confuse step order and completion state"
+      ]
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "procedural",
+        "clear",
+        "deterministic"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "critical-outcome",
+        "safety-first",
+        "efficiency-hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "hook-to-procedure",
+        "outcome-to-steps"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "procedural-pace",
+        "precision",
+        "compliance"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-music",
+        "procedural",
+        "variable-timing"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "factual",
+        "procedural",
+        "compliance"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "reading-time",
+        "measurement",
+        "decision-point",
+        "safety-hold"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "preferred",
+      "useWhen": [
+        "overhead-closeup",
+        "multi-angle-verification",
+        "demonstration-annotation"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg",
+      "screen-recorder",
+      "annotation-tool",
+      "version-control"
+    ],
+    "notes": "Version control mandatory. Annotation overlay system. No music (distraction). Caption precision critical (technical terms). Chapter markers for each step. Audit trail metadata. Multi-language caption support. Compliance watermark. Searchable transcript."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Enable a new hire to perform the procedure correctly on first attempt",
+      "Make warnings and verification steps unmissable",
+      "Keep every step repeatable and auditable"
+    ],
+    "audience": "New employees and operators following a standard procedure under supervision",
+    "storytellingApproach": "Strict task sequence: purpose/scope → prerequisites & safety warnings → numbered steps (do → check) → common errors → completion checklist. Chronology is safety-critical and never reordered.",
+    "emotionalProgression": "Orientation → careful confidence → diligence (checks) → completion assurance",
+    "visualReferences": [
+      "industrial SOP training videos",
+      "compliance onboarding modules",
+      "step-validated workstation tutorials"
+    ],
+    "mistakesToAvoid": [
+      "Skipping verification/warning steps for pace",
+      "Ambiguous visuals where hand/tool position matters",
+      "Version drift between video and the written SOP"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Step-led Composition: persistent step counter + instruction zone (screen capture/demo) + warning band; version footer on every chapter.",
+    "sequenceOrganization": "One Sequence per SOP step in documented order from the EditorialPlan; step order is locked (no reordering in revision passes).",
+    "reusableComponents": [
+      "StepHeader (number + action verb)",
+      "WarningBand (safety callouts)",
+      "CheckPrompt (verification checkbox animation)",
+      "VersionFooter (SOP id/version/date)"
+    ],
+    "timingStrategy": "Task-real-time pacing; pauses at verification steps; no compression around safety-critical actions.",
+    "typography": "Instructional clarity over style: numbered steps, high-contrast warnings, verbatim tool/part names.",
+    "transitions": "Straight cuts only; fades prohibited around warnings.",
+    "animation": "Highlight rings/arrows track the exact action point; checklist ticks on completion cues.",
+    "audioIntegration": "Narration leads; worksite/equipment sounds at natural level under speech; alert tone only for warnings.",
+    "responsiveLayout": "Hand/tool action zone center-safe; step text bottom-safe on mobile derivatives.",
+    "renderingConsiderations": "Render per-step segments for SOP version updates; footer version must match the controlled document."
+  }
+}

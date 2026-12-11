@@ -1,0 +1,693 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "trailer/youtube-podcast-intro",
+  "displayName": "YouTube & Podcast Intros / Cold Opens",
+  "categoryId": "trailer",
+  "phase": 8,
+  "toneValues": [
+    "engaging",
+    "branded",
+    "consistent",
+    "hook-driven",
+    "personality-driven"
+  ],
+  "visualLanguage": {
+    "composition": "centered-brand",
+    "framing": "host-centered",
+    "colourPalette": "channel-branded",
+    "lightingApproach": "studio-consistent"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 1,
+      "type": "cold-open"
+    },
+    "informationDensity": "moderate",
+    "credibilitySignals": [
+      "host-presence",
+      "consistent-branding",
+      "teaser-content",
+      "series-markers"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 10,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 5,
+      "maxSeconds": 30,
+      "optimalSeconds": 10
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "burned-in",
+      "syncToleranceFrames": 1
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "teaser-trailer",
+      "weight": 0.7,
+      "beats": [
+        {
+          "id": "cold-open",
+          "purpose": "hook",
+          "targetShare": 0.3,
+          "minSeconds": 1,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": [
+            "speed-ramp",
+            "emotional-pause"
+          ]
+        },
+        {
+          "id": "brand-reveal",
+          "purpose": "solution",
+          "targetShare": 0.3,
+          "minSeconds": 2,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "match-cut",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "teaser",
+          "purpose": "demo",
+          "targetShare": 0.3,
+          "minSeconds": 2,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "montage",
+            "rhythmic-editing",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "host-intro",
+          "purpose": "intro",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "tease-next",
+          "purpose": "cta",
+          "targetShare": 0.15,
+          "minSeconds": 2,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "hook-payoff"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "reveal",
+    "tease",
+    "cta"
+  ],
+  "hookTypes": [
+    "cold-open",
+    "visual",
+    "question",
+    "bold-claim",
+    "teaser-clip"
+  ],
+  "ctaStyles": [
+    "subscribe",
+    "watch-full",
+    "listen-now",
+    "hit-bell",
+    "join-community"
+  ],
+  "visualStyles": [
+    "branded-sequence",
+    "fast-montage",
+    "host-personality",
+    "series-consistent",
+    "motion-graphics"
+  ],
+  "shotTypes": [
+    {
+      "type": "cold-open-clip",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 90,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "brand-animation",
+      "purpose": "reveal",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 60,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "content-teaser",
+      "purpose": "tease",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "host-moment",
+      "purpose": "tease",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "subscribe-graphic",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "logo-sting",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "episode-title",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "host-introduction",
+      "purpose": "demo",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 1,
+    "cutawayOpportunities": [
+      "b-roll-teaser",
+      "graphic-elements",
+      "previous-episode"
+    ],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "slide",
+      "cut"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "wipe",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 2,
+  "maximumSceneSeconds": 5,
+  "cutDensityRange": {
+    "minCutsPerMinute": 30,
+    "maxCutsPerMinute": 60
+  },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "beat",
+    "antiBeatMoments": [
+      {
+        "purpose": "brand-reveal",
+        "reason": "Brand moment holds for recognition"
+      },
+      {
+        "purpose": "cta",
+        "reason": "Clear CTA"
+      }
+    ]
+  },
+  "musicRole": "foundation",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 5,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "brand-hold",
+      "minDurationFrames": 10,
+      "placement": "transition"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 18,
+    "attackFrames": 3,
+    "releaseFrames": 8,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "fast-social",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 4
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "social-handle",
+    "animation": "slide",
+    "background": "transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "channel-branded",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "cold-open-clips",
+      "description": "Best moments from episode for cold open",
+      "minCount": 3,
+      "tags": [
+        "cold-open",
+        "teaser",
+        "highlights"
+      ]
+    },
+    {
+      "type": "brand-animation",
+      "description": "Channel/logo animation with sonic branding",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "animation",
+        "sonic"
+      ]
+    },
+    {
+      "type": "host-footage",
+      "description": "Host reaction/hosting moments",
+      "minCount": 1,
+      "tags": [
+        "host",
+        "personality",
+        "reaction"
+      ]
+    },
+    {
+      "type": "subscribe-assets",
+      "description": "Subscribe button, bell, channel graphics",
+      "minCount": 1,
+      "tags": [
+        "subscribe",
+        "cta",
+        "graphics"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 30,
+      "captionStyle": "burned-in",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube-shorts": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 15,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 15,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 25,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-hook-immediate",
+      "description": "Cold open hooks within 1 second",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-consistency",
+      "description": "Brand animation matches channel identity",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-duration-compliance",
+      "description": "Duration fits platform norms (5-30s)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-cta-clear",
+      "description": "Subscribe/follow CTA is clear and prominent",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-series-marker",
+      "description": "Episode/series number visible if applicable",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-intro-duration",
+      "description": "Intro sting ≤5s and hands off without dead air",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-sound-logo-level",
+      "description": "Sound logo loudness matches channel target (no clip/spike)",
+      "severity": "error",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "sting-to-content handoff"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "cold-open-to-brand",
+        "visual-echo"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "teaser-pace",
+        "energy"
+      ],
+      "avoidWhen": [
+        "brand-moment"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "audio-bridge",
+        "host-voice-leads"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "visual-holds-under-audio"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "content-teaser",
+        "highlight-reel"
+      ],
+      "avoidWhen": [
+        "brand-reveal"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "music-synced-teaser",
+        "beat-driven"
+      ],
+      "avoidWhen": [
+        "host-speaking"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-linear-teaser"
+      ]
+    },
+    "reaction-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "host-reaction"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "short-format"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "series-echo",
+        "catchphrase"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "positive-energy"
+      ]
+    },
+    "cold-open": {
+      "preference": "preferred",
+      "useWhen": [
+        "sting resolving into episode hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "cold-open-to-brand"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "preferred",
+      "useWhen": [
+        "teaser-acceleration",
+        "transition"
+      ],
+      "avoidWhen": [
+        "brand-hold"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "music-teaser",
+        "highlight-reel"
+      ],
+      "avoidWhen": [
+        "dialogue"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "neutral",
+      "useWhen": [
+        "brand-reveal"
+      ],
+      "avoidWhen": [
+        "fast-teaser"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-cta",
+        "brand-hold"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg",
+      "after-effects"
+    ],
+    "notes": "Consistent branding template. Sonic branding essential. Template-based for series consistency."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Stamp channel identity in under 5 seconds",
+      "Promise the episode's core value without spoiling it",
+      "Hand off cleanly into the cold open or main content"
+    ],
+    "audience": "Returning subscribers (recognition) and first-time viewers (instant comprehension)",
+    "storytellingApproach": "Cold-open-first structure: a 2–5s identity sting (logo/title/sound logo) that resolves directly into the episode hook; the intro never becomes a second cold open.",
+    "emotionalProgression": "Recognition → curiosity (episode promise) → momentum into content",
+    "visualReferences": [
+      "broadcast show title sequences",
+      "podcast video intro stings",
+      "creator channel cold-open patterns"
+    ],
+    "mistakesToAvoid": [
+      "Intro longer than the hook it precedes",
+      "Skippable slow fades that leak retention",
+      "Sound logo clipping or mismatching channel loudness"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Reusable Intro Composition (logo sting + episode title) parameterized by episode title/slug props; rendered once per episode variant.",
+    "sequenceOrganization": "Single intro Sequence with hard out-point into Episode Sequence 1; stored as a reusable asset in the project.",
+    "reusableComponents": [
+      "ChannelSting (logo animation + sound logo)",
+      "EpisodeTitleCard (slug + episode promise)",
+      "LowerThirdHost (name/title for first appearance)"
+    ],
+    "timingStrategy": "Fixed sting duration (≤5s); cut precision to frame for the handoff; beat-synced logo hit where music exists.",
+    "typography": "Channel type lockup at intro scale; episode title legible at thumbnail size.",
+    "transitions": "Hard cut on the sting hit; no dissolves that soften the handoff.",
+    "animation": "Spring logo reveal with overshoot settle; restraint over ornament.",
+    "audioIntegration": "Sound logo mixed to channel loudness target; intro ducks into host voice within 0.5s of handoff.",
+    "responsiveLayout": "Logo/title centered in title-safe; vertical derivative keeps sting centered.",
+    "renderingConsiderations": "Render intro once at max quality and reuse as media asset per episode (fast iteration)."
+  }
+}

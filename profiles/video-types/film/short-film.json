@@ -1,0 +1,851 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "film/short-film",
+  "displayName": "Short Films & Narrative Fiction",
+  "categoryId": "film",
+  "phase": 8,
+  "toneValues": [
+    "cinematic",
+    "immersive",
+    "character-driven",
+    "story-first",
+    "emotionally-resonant"
+  ],
+  "visualLanguage": {
+    "composition": "cinematic-rule-of-thirds",
+    "framing": "narrative-appropriate",
+    "colourPalette": "story-specific",
+    "lightingApproach": "cinematic-motivated"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "slow-build",
+    "hookTiming": {
+      "withinSeconds": 30,
+      "type": "narrative-hook"
+    },
+    "informationDensity": "low",
+    "credibilitySignals": [
+      "production-value",
+      "acting-quality",
+      "writing",
+      "direction",
+      "craft"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "21:9",
+      "2.39:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 5,
+      "bottomPercent": 5,
+      "leftPercent": 3,
+      "rightPercent": 3
+    },
+    "durationExpectations": {
+      "minSeconds": 300,
+      "maxSeconds": 2400,
+      "optimalSeconds": 900
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "cinematic",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.8,
+      "beats": [
+        {
+          "id": "opening-image",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 15,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "inciting-incident",
+          "purpose": "setup",
+          "targetShare": 0.1,
+          "minSeconds": 30,
+          "maxSeconds": 120,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut",
+            "j-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "rising-action",
+          "purpose": "demo",
+          "targetShare": 0.5,
+          "minSeconds": 180,
+          "maxSeconds": 1200,
+          "requiredTechniques": [
+            "continuity-editing",
+            "shot-reverse-shot",
+            "j-cut",
+            "l-cut",
+            "cross-cutting",
+            "parallel-editing"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp",
+            "montage"
+          ]
+        },
+        {
+          "id": "climax",
+          "purpose": "climax",
+          "targetShare": 0.15,
+          "minSeconds": 60,
+          "maxSeconds": 300,
+          "requiredTechniques": [
+            "continuity-editing",
+            "emotional-pause",
+            "callback",
+            "suspense-tension",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "resolution",
+          "purpose": "reinforce",
+          "targetShare": 0.15,
+          "minSeconds": 60,
+          "maxSeconds": 240,
+          "requiredTechniques": [
+            "continuity-editing",
+            "callback",
+            "emotional-pause",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "final-image",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "callback",
+            "emotional-pause",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "opening",
+    "hook",
+    "development",
+    "climax",
+    "resolution",
+    "close"
+  ],
+  "hookTypes": [
+    "narrative-hook",
+    "visual-poetry",
+    "character-intro",
+    "world-reveal",
+    "mystery-tease"
+  ],
+  "ctaStyles": [
+    "festival-submit",
+    "full-feature",
+    "director-statement",
+    "behind-scenes",
+    "screenplay",
+    "watch-next"
+  ],
+  "visualStyles": [
+    "master-shot",
+    "coverage",
+    "closeup-emotional",
+    "insert-detail",
+    "pov-subjective",
+    "wide-environmental",
+    "practical-lighting"
+  ],
+  "shotTypes": [
+    {
+      "type": "opening-image",
+      "purpose": "opening",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "master-scene",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "coverage-closeup",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "emotional-closeup",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "insert-detail",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "climax-wide",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "resolution-shot",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "final-image",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "motif-insert",
+      "purpose": "reinforce",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "reaction-closeup",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "closing-wide",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 240
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "character-detail",
+      "environment-story",
+      "props-significance",
+      "lighting-mood",
+      "performance-nuance"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": true
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "dissolve",
+      "cut",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 15,
+  "maximumSceneSeconds": 120,
+  "cutDensityRange": {
+    "minCutsPerMinute": 2,
+    "maxCutsPerMinute": 8
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "scene-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "emotional-beat",
+        "reason": "Performance"
+      },
+      {
+        "purpose": "subtext-moment",
+        "reason": "Nuance"
+      },
+      {
+        "purpose": "silence-between",
+        "reason": "Tension"
+      }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "scene-transition",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "emotional-landing",
+      "minDurationFrames": 60,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "final-moment",
+      "minDurationFrames": 90,
+      "placement": "ending"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 25,
+    "attackFrames": 15,
+    "releaseFrames": 30,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": false,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 6
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "minimal",
+    "animation": "fade",
+    "background": "none",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "cinematic-film",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "production-footage",
+      "description": "Complete principal photography (all scenes, coverage)",
+      "minCount": 1,
+      "tags": [
+        "principal",
+        "coverage",
+        "master",
+        "closeup",
+        "insert",
+        "complete"
+      ]
+    },
+    {
+      "type": "sound-design",
+      "description": "Production sound, ADR, foley, ambience, score",
+      "minCount": 1,
+      "tags": [
+        "sound",
+        "production",
+        "adr",
+        "foley",
+        "ambience",
+        "score",
+        "stems"
+      ]
+    },
+    {
+      "type": "color-grade",
+      "description": "Graded master or LUTs for DI",
+      "minCount": 1,
+      "tags": [
+        "grade",
+        "lut",
+        "di",
+        "master",
+        "cinematic"
+      ]
+    },
+    {
+      "type": "vfx-plates",
+      "description": "VFX elements, plates, track data (if applicable)",
+      "minCount": 5,
+      "tags": [
+        "vfx",
+        "plates",
+        "tracking",
+        "elements",
+        "compositing"
+      ]
+    },
+    {
+      "type": "delivery-specs",
+      "description": "Festival/DCP specs, aspect ratios, audio formats",
+      "minCount": 1,
+      "tags": [
+        "delivery",
+        "dcp",
+        "festival",
+        "specs",
+        "audio",
+        "stems"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "21:9",
+    "2.39:1"
+  ],
+  "platformOverrides": {
+    "festival-dcp": {
+      "aspectRatio": "2.39:1",
+      "maxDurationSeconds": 2400,
+      "captionStyle": "cinematic",
+      "safeZoneAdjustment": {
+        "topPercent": 3,
+        "bottomPercent": 3,
+        "leftPercent": 2,
+        "rightPercent": 2
+      }
+    },
+    "streaming": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 2400,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 8,
+        "leftPercent": 3,
+        "rightPercent": 3
+      }
+    },
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 2400,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-aspect-ratio",
+      "description": "Correct aspect ratio maintained throughout",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-audio-stems",
+      "description": "All audio stems delivered (dialogue, music, effects)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-color-space",
+      "description": "Correct color space for delivery target",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-continuity",
+      "description": "No continuity errors (props, wardrobe, positions)",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-legal-clearances",
+      "description": "Music, locations, talent releases secured",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-180-geography",
+      "description": "180° line and eyelines consistent within every dialogue scene",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-dialogue-integrity",
+      "description": "No mid-line cuts in vows/arguments/climax dialogue",
+      "severity": "error",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "dialogue",
+        "action",
+        "scene-transitions",
+        "coverage"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "motif-linked transitions"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "narrative-continuity",
+        "cinematic-language",
+        "performance"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "dialogue-overlap",
+        "scene-transition",
+        "audio-bridge",
+        "anticipation"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "reaction-hold",
+        "dialogue-continues",
+        "environment-linger",
+        "subtext"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "preferred",
+      "useWhen": [
+        "parallel-storylines",
+        "tension-build",
+        "contrast",
+        "time-pressure"
+      ],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "preferred",
+      "useWhen": [
+        "dual-narrative",
+        "past-present",
+        "intercut-sequences"
+      ],
+      "avoidWhen": [
+        "linear"
+      ]
+    },
+    "montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "emotional turning points"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "music-sequence",
+        "dance",
+        "action-choreography"
+      ],
+      "avoidWhen": [
+        "dialogue",
+        "drama",
+        "naturalistic"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "scene geography and dialogue"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "dialogue-listener",
+        "emotional-impact",
+        "subtext-reveal",
+        "off-screen-event"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "new-location",
+        "time-jump",
+        "scale",
+        "mood-setting",
+        "act-break"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "required",
+      "useWhen": [
+        "dialogue",
+        "two-character",
+        "conversation",
+        "interaction"
+      ],
+      "avoidWhen": [
+        "monologue",
+        "solo",
+        "action"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "visual-motif",
+        "dialogue-echo",
+        "opening-returns",
+        "theme-resolution"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "required",
+      "useWhen": [
+        "build",
+        "unknown",
+        "threat",
+        "stakes",
+        "climax-approach"
+      ],
+      "avoidWhen": [
+        "resolution",
+        "relief",
+        "comedy"
+      ]
+    },
+    "cold-open": {
+      "preference": "preferred",
+      "useWhen": [
+        "in-media-res",
+        "mystery",
+        "character-action",
+        "world-drop"
+      ],
+      "avoidWhen": [
+        "exposition",
+        "slow-build"
+      ]
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "setup-payoff",
+        "plant-payoff",
+        "promise-fulfillment"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "cinematic",
+        "performance",
+        "naturalistic",
+        "dialogue"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "narrative",
+        "dialogue",
+        "score-not-beats"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "revelation",
+        "loss",
+        "realization",
+        "connection",
+        "silence-speaks"
+      ],
+      "avoidWhen": [
+        "action",
+        "exposition",
+        "comedy-timing"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "subtext",
+        "tension",
+        "emotional-weight",
+        "final-moment",
+        "credits"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "preferred",
+      "useWhen": [
+        "dialogue-coverage",
+        "action-coverage",
+        "performance-angles",
+        "stunt-safety"
+      ],
+      "avoidWhen": [
+        "single-camera",
+        "intimate",
+        "pov"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": true,
+    "memoryIntensive": true,
+    "externalTools": [
+      "davinci-resolve",
+      "pro-tools",
+      "after-effects",
+      "nuke",
+      "dcp-tools",
+      "color-suite"
+    ],
+    "notes": "Professional post pipeline. DCP for festivals. Multiple aspect ratios. Audio stems (5.1 + stereo). Color managed workflow. VFX integration. Legal clearances. Archival masters. Subtitles/captions multiple languages. QC reports."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Deliver a complete dramatic arc with character change",
+      "Sustain visual motifs that pay off in the ending",
+      "Respect dialogue rhythm and silence as performance"
+    ],
+    "audience": "Festival/streaming viewers giving full attention to a self-contained story",
+    "storytellingApproach": "Three-act dramatic structure with motif bookending: ordinary world → disruption → escalation → climax choice → changed-world close. Scenes earn their place by changing something.",
+    "emotionalProgression": "Identification → tension escalation → catharsis/climax → reflective resolution",
+    "visualReferences": [
+      "festival short-film cinematography",
+      "neorealist dialogue scenes",
+      "visual-motif-driven shorts"
+    ],
+    "mistakesToAvoid": [
+      "Exposition dumps disguised as dialogue",
+      "Coverage that breaks scene geography (180° violations)",
+      "Montage substituting for acted turning points"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Cinematic 16:9 (or scoped 2.39:1 letterbox as a composition choice, never burned into masters unless intended) with scene Sequences from the EditorialPlan.",
+    "sequenceOrganization": "Scene Sequences with act/scene title discipline internally (not on screen); dialogue scenes keep shot-reverse-shot grammar.",
+    "reusableComponents": [
+      "SceneFade (act transition)",
+      "MotifInsert (recurring object close-up)",
+      "EndCard (title/credits minimal)"
+    ],
+    "timingStrategy": "Performance-paced: dialogue holds, reaction beats ≥1.5s; montage only for time passage, never for emotional turns.",
+    "typography": "Minimal: title/end cards only; subtitles accurate and speaker-labelled where dialogue overlaps.",
+    "transitions": "Match cuts and motivated dissolves; hard cuts on dramatic turns.",
+    "animation": "Cinematic restraint: slow push-ins, no whip zooms; grade consistency across scenes.",
+    "audioIntegration": "Production dialogue primary; score sparse and motivated; silence before climax used deliberately.",
+    "responsiveLayout": "Faces/dialogue axis preserved; vertical derivative is a reframe, not a crop of two-shots.",
+    "renderingConsiderations": "Render at festival projection specs (24p where shot); grain/dither preserved — avoid compression that banding destroys skies."
+  }
+}

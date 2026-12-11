@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "education/software-tutorial",
+  "displayName": "Software Tutorials & Walkthroughs",
+  "categoryId": "education",
+  "phase": 8,
+  "toneValues": ["precise", "step-by-step", "efficient", "developer-friendly", "result-oriented"],
+  "visualLanguage": {
+    "composition": "screen-centered",
+    "framing": "ui-focused",
+    "colourPalette": "ide-theme",
+    "lightingApproach": "screen-capture"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 3, "type": "result-preview" },
+    "informationDensity": "very-high",
+    "credibilitySignals": ["working-result", "clean-code", "best-practices", "version-specific", "error-handling"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9", "9:16"],
+    "safeZoneMargins": { "topPercent": 5, "bottomPercent": 8, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 120, "maxSeconds": 1800, "optimalSeconds": 600 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 1 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.9,
+      "beats": [
+        { "id": "result", "purpose": "hook", "targetShare": 0.05, "minSeconds": 3, "maxSeconds": 10, "requiredTechniques": ["cold-open", "hook-payoff"], "prohibitedTechniques": [] },
+        { "id": "prereqs", "purpose": "setup", "targetShare": 0.05, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["straight-cut", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "steps", "purpose": "demo", "targetShare": 0.7, "minSeconds": 60, "maxSeconds": 1200, "requiredTechniques": ["continuity-editing", "j-cut", "l-cut", "match-cut"], "prohibitedTechniques": ["jump-cut", "montage", "speed-ramp"] },
+        { "id": "verify", "purpose": "benefits", "targetShare": 0.1, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["emotional-pause", "straight-cut"], "prohibitedTechniques": [] },
+        { "id": "troubleshoot", "purpose": "reinforce", "targetShare": 0.05, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["straight-cut", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "cta", "purpose": "cta", "targetShare": 0.05, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["strategic-silence"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["result", "prereqs", "step", "verify", "troubleshoot", "cta"],
+  "hookTypes": ["result-preview", "problem-solved", "time-saved", "feature-enabled"],
+  "ctaStyles": ["clone-repo", "read-docs", "next-tutorial", "star-repo", "join-discord"],
+  "visualStyles": ["screen-capture", "code-editor", "terminal", "ui-highlight", "zoom-region", "keystroke-visualizer"],
+  "shotTypes": [
+    { "type": "result-demo", "purpose": "result", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "prereqs-list", "purpose": "prereqs", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "step-sequence", "purpose": "step", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "verification", "purpose": "verify", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "error-demo", "purpose": "troubleshoot", "required": false, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "repo-link", "purpose": "cta", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": ["config-file", "docs-reference", "alternative-method", "pro-tip", "shortcut"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["slide", "match", "j-cut", "l-cut"],
+    "avoid": ["wipe", "push", "zoom", "dissolve", "fade", "jump-cut", "speed-ramp"]
+  },
+  "averageSceneSeconds": 30,
+  "maximumSceneSeconds": 120,
+  "cutDensityRange": { "minCutsPerMinute": 2, "maxCutsPerMinute": 8 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "code-typing", "reason": "Real-time coding pace" },
+      { "purpose": "command-execution", "reason": "Output reading time" },
+      { "purpose": "config-explanation", "reason": "Comprehension" }
+    ]
+  },
+  "musicRole": "none",
+  "energyCurveShape": "flat",
+  "sfxDensity": "none",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 10, "placement": "pre-hook" },
+    { "purpose": "command-output", "minDurationFrames": 30, "placement": "transition" },
+    { "purpose": "code-reading", "minDurationFrames": 60, "placement": "post-reveal" }
+  ],
+  "duckingRules": { "enabled": false, "depthDb": 0, "attackFrames": 0, "releaseFrames": 0, "onlyDuringDialogue": false },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-line",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 12
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "ide-theme",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    { "type": "screen-recording", "description": "High-res screen capture (1080p+)", "minCount": 1, "tags": ["screen", "capture", "high-res"] },
+    { "type": "code-repository", "description": "Starter and final code repos", "minCount": 1, "tags": ["code", "repo", "github"] },
+    { "type": "config-files", "description": "Config files, env examples, scripts", "minCount": 3, "tags": ["config", "env", "scripts"] },
+    { "type": "doc-links", "description": "Official docs, API references", "minCount": 2, "tags": ["docs", "reference", "api"] },
+    { "type": "brand-assets", "description": "Channel/logo, social, course branding", "minCount": 1, "tags": ["brand", "channel", "social"] }
+  ],
+  "deliveryAspects": ["16:9", "9:16"],
+  "platformOverrides": {
+    "youtube": { "aspectRatio": "16:9", "maxDurationSeconds": 1800, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "udemy": { "aspectRatio": "16:9", "maxDurationSeconds": 1800, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 12, "leftPercent": 5, "rightPercent": 5 } },
+    "tiktok": { "aspectRatio": "9:16", "maxDurationSeconds": 180, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } },
+    "linkedin-learning": { "aspectRatio": "16:9", "maxDurationSeconds": 1800, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-code-runs", "description": "All code shown executes without errors", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-versions-current", "description": "Software versions stated and current", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-steps-reproducible", "description": "Steps are complete and reproducible", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-ui-readable", "description": "Code/UI readable at 720p minimum", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-result-shown", "description": "Final working result demonstrated", "severity": "error", "detector": "validate-production" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["step-transitions", "section-boundaries", "topic-shifts"], "avoidWhen": [] },
+    "match-cut": { "preference": "required", "useWhen": ["concept-to-code", "command-to-output", "ui-to-code"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["procedural-continuity", "learning-flow"] },
+    "j-cut": { "preference": "required", "useWhen": ["explanation-leads-action", "voiceover-over-typing"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["output-holds-under-explanation", "code-review", "ui-dwell"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-workflow"] },
+    "parallel-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-thread"] },
+    "montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["step-by-step", "procedural"] },
+    "rhythmic-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["procedural", "comprehension"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["workflow-continuity", "coding-session", "debug-process"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["screen-only"] },
+    "establishing-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["tutorial-format"] },
+    "shot-reverse-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["non-dialogue"] },
+    "callback": { "preference": "preferred", "useWhen": ["result-revisited", "prereq-echo", "error-prevention"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "avoid", "useWhen": [], "avoidWhen": ["technical-clarity"] },
+    "cold-open": { "preference": "required", "useWhen": ["result-hook", "problem-solved"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["result-to-steps", "problem-to-solution"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["coding-pace", "comprehension", "accuracy"] },
+    "beat-synced-montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["no-music", "procedural"] },
+    "emotional-pause": { "preference": "neutral", "useWhen": ["verification-success", "key-insight", "troubleshoot-resolution"], "avoidWhen": ["continuous-steps"] },
+    "strategic-silence": { "preference": "preferred", "useWhen": ["command-output", "code-reading", "pre-cta"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "neutral", "useWhen": ["screen-and-face", "multi-monitor"], "avoidWhen": ["screen-only"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": ["ffmpeg", "obs-studio", "screen-recorder", "keystroke-visualizer"],
+    "notes": "High-res screen capture essential (1440p/4K for code readability). Keystroke visualizer for shortcuts. Clean IDE theme. Version pins in description. Repo links in description/pinned comment."
+  }
+}

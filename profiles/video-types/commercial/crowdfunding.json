@@ -1,0 +1,737 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "commercial/crowdfunding",
+  "displayName": "Crowdfunding Videos (Kickstarter / Indiegogo)",
+  "categoryId": "commercial",
+  "phase": 8,
+  "toneValues": [
+    "passionate",
+    "transparent",
+    "visionary",
+    "community-focused",
+    "trustworthy"
+  ],
+  "visualLanguage": {
+    "composition": "founder-centric",
+    "framing": "mixed-talking-head-demo",
+    "colourPalette": "brand-driven",
+    "lightingApproach": "natural-warm"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 5,
+      "type": "story"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "founder-presence",
+      "prototype-demo",
+      "team-shots",
+      "timeline",
+      "budget-breakdown"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 10,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 60,
+      "maxSeconds": 300,
+      "optimalSeconds": 180
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.7,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "problem",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "continuity-editing",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "journey",
+          "purpose": "demo",
+          "targetShare": 0.2,
+          "minSeconds": 20,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "match-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "solution",
+          "purpose": "solution",
+          "targetShare": 0.2,
+          "minSeconds": 20,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "continuity-editing",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "team",
+          "purpose": "social-proof",
+          "targetShare": 0.1,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "straight-cut",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "ask",
+          "purpose": "cta",
+          "targetShare": 0.15,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "emotional-pause",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "gratitude",
+          "purpose": "brand-close",
+          "targetShare": 0.1,
+          "minSeconds": 10,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "problem",
+    "development",
+    "solution",
+    "social-proof",
+    "cta"
+  ],
+  "hookTypes": [
+    "story",
+    "problem-statement",
+    "vision",
+    "personal-why"
+  ],
+  "ctaStyles": [
+    "back-now",
+    "pledge",
+    "share",
+    "join-community",
+    "early-bird"
+  ],
+  "visualStyles": [
+    "founder-story",
+    "prototype-demo",
+    "team-candid",
+    "sketches-renders",
+    "timeline-graphics"
+  ],
+  "shotTypes": [
+    {
+      "type": "founder-intro",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "problem-illustration",
+      "purpose": "problem",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 240,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "prototype-demo",
+      "purpose": "solution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 240
+      }
+    },
+    {
+      "type": "team-shots",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "timeline-graphic",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "reward-tiers",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 240,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "gratitude-close",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "founder-workshop",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "prototype-test",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 300,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "reward-tableau",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 3,
+    "cutawayOpportunities": [
+      "sketch-to-reality",
+      "manufacturing",
+      "user-testing",
+      "community-comments"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "dissolve",
+      "fade",
+      "match"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 15,
+  "maximumSceneSeconds": 45,
+  "cutDensityRange": {
+    "minCutsPerMinute": 8,
+    "maxCutsPerMinute": 20
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "founder-story",
+        "reason": "Authentic pacing for personal story"
+      },
+      {
+        "purpose": "ask",
+        "reason": "Clear ask without rhythmic pressure"
+      }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "story-beats",
+      "minDurationFrames": 30,
+      "placement": "transition"
+    },
+    {
+      "purpose": "pre-ask",
+      "minDurationFrames": 30,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 20,
+    "attackFrames": 10,
+    "releaseFrames": 20,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "explainer-diagram",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "cross-dissolve",
+    "lutCategory": "crowdfunding-authentic",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "founder-footage",
+      "description": "Founder speaking authentically",
+      "minCount": 1,
+      "tags": [
+        "founder",
+        "authentic",
+        "talking-head"
+      ]
+    },
+    {
+      "type": "prototype-footage",
+      "description": "Working prototype demonstration",
+      "minCount": 5,
+      "tags": [
+        "prototype",
+        "demo",
+        "working"
+      ]
+    },
+    {
+      "type": "team-footage",
+      "description": "Team members in action",
+      "minCount": 3,
+      "tags": [
+        "team",
+        "candid",
+        "expertise"
+      ]
+    },
+    {
+      "type": "render-assets",
+      "description": "Product renders, sketches, CAD",
+      "minCount": 5,
+      "tags": [
+        "renders",
+        "sketches",
+        "design"
+      ]
+    },
+    {
+      "type": "timeline-graphics",
+      "description": "Production timeline, milestones",
+      "minCount": 1,
+      "tags": [
+        "timeline",
+        "milestones",
+        "graphics"
+      ]
+    },
+    {
+      "type": "reward-graphics",
+      "description": "Reward tier visuals",
+      "minCount": 3,
+      "tags": [
+        "rewards",
+        "tiers",
+        "graphics"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9"
+  ],
+  "platformOverrides": {
+    "kickstarter": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 300,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "indiegogo": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 300,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-founder-authentic",
+      "description": "Founder comes across as authentic and passionate",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-prototype-real",
+      "description": "Prototype shown is functional and real",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-timeline-clear",
+      "description": "Production timeline is clear and realistic",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-rewards-shown",
+      "description": "Reward tiers clearly presented",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-ask-specific",
+      "description": "Funding ask is specific with clear use of funds",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-prototype-truth",
+      "description": "Prototype shown is the actual current unit; test footage unmanipulated",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-reward-accuracy",
+      "description": "Tier names, prices and perks match the live campaign page",
+      "severity": "error",
+      "detector": "validate-claims"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "prototype proof continuity"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "sketch-to-prototype",
+        "problem-to-solution"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "prototype test footage"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "voiceover-over-broll"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "founder-continues-under-broll"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-narrative"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-story"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "development-journey",
+        "team-intro",
+        "prototype-evolution"
+      ],
+      "avoidWhen": [
+        "founder-monologue"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "timeline-graphics",
+        "milestone-cascade"
+      ],
+      "avoidWhen": [
+        "speech-led"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "founder-story",
+        "demo-flow"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "user-testing",
+        "team-reaction",
+        "community-feedback"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "workshop-lab",
+        "office-context",
+        "manufacturing-floor"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "opening-problem-echoed-in-solution",
+        "gratitude-echoes-ask"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "development-challenges"
+      ],
+      "avoidWhen": [
+        "solution-phase"
+      ]
+    },
+    "cold-open": {
+      "preference": "preferred",
+      "useWhen": [
+        "mission hook before titles"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "hook-to-problem"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "authentic-pacing",
+        "speech"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "dialogue-led",
+        "authentic"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "personal-why",
+        "ask",
+        "gratitude"
+      ],
+      "avoidWhen": []
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-ask",
+        "post-reveal"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-angle-founder"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg"
+    ],
+    "notes": "Authenticity over polish. Founder presence is critical. Prototype must be demonstrably real."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Make backers feel the mission before the product",
+      "Prove the prototype works on camera",
+      "Present rewards and milestones with complete transparency"
+    ],
+    "audience": "Early adopters and mission-aligned backers deciding in the first campaign weeks",
+    "storytellingApproach": "Mission-led arc: the problem in human terms → founder story → prototype proof → milestones/community → reward tiers → trust close (timeline, risks, updates promise).",
+    "emotionalProgression": "Empathy (problem) → admiration (founder/prototype) → trust (milestones) → belonging (rewards)",
+    "visualReferences": [
+      "Kickstarter flagship campaign films",
+      "founder workshop documentary shorts",
+      "prototype test-testimonial formats"
+    ],
+    "mistakesToAvoid": [
+      "Claims about production readiness the footage cannot support",
+      "Hiding reward-tier differences or timeline risks",
+      "Stock-footage problem scenes that break authenticity"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 master (campaign page embed) with 9:16/1:1 social derivatives; founder/prototype zones stacked above a persistent reward strip zone.",
+    "sequenceOrganization": "Sequences per campaign beat (mission/problem/prototype/milestones/rewards/trust); reward tier cards are data-driven components fed from one tier list.",
+    "reusableComponents": [
+      "FounderLowerThird",
+      "PrototypeProof (test sequence with counters)",
+      "RewardTierCard (tier/price/perks)",
+      "MilestoneTimeline (animated progress)"
+    ],
+    "timingStrategy": "Documentary pacing: prototype proof held at natural speed; milestone animation timed to narration beats.",
+    "typography": "Tier cards with strict hierarchy (tier name > price > perks); funding-status supers must match the live campaign state at render time.",
+    "transitions": "Soft dissolves between story chapters; hard cuts inside prototype proof.",
+    "animation": "Counter/timeline animations for milestones; founder sequences use restrained push-ins only.",
+    "audioIntegration": "Founder voiceover-forward; workshop ambience under prototype tests; music swells only at the trust close.",
+    "responsiveLayout": "Reward strip anchored bottom-safe; prototype action stays in the center 70% for vertical crops.",
+    "renderingConsiderations": "Render campaign-page (16:9) master first; derivatives reframe Sequences rather than cropping the reward strip."
+  }
+}

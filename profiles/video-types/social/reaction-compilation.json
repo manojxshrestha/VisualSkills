@@ -1,0 +1,790 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "social/reaction-compilation",
+  "displayName": "Reaction, Compilation & Clip Channels",
+  "categoryId": "social",
+  "phase": 8,
+  "toneValues": [
+    "entertaining",
+    "curated",
+    "relatable",
+    "community-focused",
+    "viral-aware"
+  ],
+  "visualLanguage": {
+    "composition": "reaction-centered",
+    "framing": "split-screen-commentary",
+    "colourPalette": "creator-branded",
+    "lightingApproach": "creator-setup"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 3,
+      "type": "best-clip-tease"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "fair-use-compliance",
+      "creator-credit",
+      "original-commentary",
+      "timestamped",
+      "consistent-quality"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 12,
+      "bottomPercent": 15,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 180,
+      "maxSeconds": 1200,
+      "optimalSeconds": 600
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "dynamic-kinetic",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "listicle",
+      "weight": 0.85,
+      "beats": [
+        {
+          "id": "tease",
+          "purpose": "hook",
+          "targetShare": 0.03,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "cold-open",
+            "hook-payoff",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "intro",
+          "purpose": "setup",
+          "targetShare": 0.05,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reactions",
+          "purpose": "demo",
+          "targetShare": 0.8,
+          "minSeconds": 120,
+          "maxSeconds": 960,
+          "requiredTechniques": [
+            "continuity-editing",
+            "shot-reverse-shot",
+            "j-cut",
+            "l-cut",
+            "reaction-shot",
+            "multicam-edit"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "best-reaction",
+          "purpose": "climax",
+          "targetShare": 0.05,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "outro",
+          "purpose": "cta",
+          "targetShare": 0.05,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "strategic-silence",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "credits",
+          "purpose": "brand-close",
+          "targetShare": 0.02,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "tease",
+    "intro",
+    "social-proof",
+    "close",
+    "brand-close"
+  ],
+  "hookTypes": [
+    "best-clip-tease",
+    "shocking-moment",
+    "funny-fail",
+    "wholesome-reaction",
+    "controversial-take"
+  ],
+  "ctaStyles": [
+    "subscribe",
+    "original-creator-links",
+    "submit-clips",
+    "join-community",
+    "watch-playlist",
+    "merch"
+  ],
+  "visualStyles": [
+    "picture-in-picture",
+    "split-screen",
+    "side-by-side",
+    "green-screen",
+    "overlay-commentary",
+    "timestamp-display"
+  ],
+  "shotTypes": [
+    {
+      "type": "tease-montage",
+      "purpose": "tease",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "creator-intro",
+      "purpose": "intro",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "reaction-segment",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "source-clip",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "commentary-overlay",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "best-moment",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "outro-screen",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "credits-screen",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "source-introduction",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 75
+      }
+    },
+    {
+      "type": "peak-reaction",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 150,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "verdict-address",
+      "purpose": "cta",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 120
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "timestamp",
+      "creator-handle",
+      "context-note",
+      "related-clip",
+      "community-comment"
+    ],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "cta",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "cut",
+      "slide"
+    ],
+    "avoid": [
+      "wipe",
+      "push",
+      "zoom",
+      "dissolve",
+      "fade",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 10,
+  "maximumSceneSeconds": 45,
+  "cutDensityRange": {
+    "minCutsPerMinute": 5,
+    "maxCutsPerMinute": 15
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "source-content",
+        "reason": "Respect original timing"
+      },
+      {
+        "purpose": "genuine-reaction",
+        "reason": "Authenticity"
+      },
+      {
+        "purpose": "complex-explanation",
+        "reason": "Clarity"
+      }
+    ]
+  },
+  "musicRole": "bed",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 10,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "clip-transition",
+      "minDurationFrames": 30,
+      "placement": "transition"
+    },
+    {
+      "purpose": "reaction-landing",
+      "minDurationFrames": 30,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "pre-outro",
+      "minDurationFrames": 20,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 25,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "social-vertical",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "creator-branded",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "creator-info",
+    "animation": "slide",
+    "background": "gradient",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "creator-branded",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "source-clips",
+      "description": "Clips to react to (fair use / licensed / submitted)",
+      "minCount": 10,
+      "tags": [
+        "source",
+        "clips",
+        "fair-use",
+        "licensed",
+        "submitted"
+      ]
+    },
+    {
+      "type": "reaction-footage",
+      "description": "Creator reaction recordings (face cam)",
+      "minCount": 10,
+      "tags": [
+        "reaction",
+        "facecam",
+        "commentary",
+        "genuine"
+      ]
+    },
+    {
+      "type": "commentary-audio",
+      "description": "Voiceover commentary track",
+      "minCount": 1,
+      "tags": [
+        "commentary",
+        "voiceover",
+        "analysis",
+        "humor"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Channel branding, overlays, lower thirds",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "overlay",
+        "lower-third",
+        "watermark"
+      ]
+    },
+    {
+      "type": "credit-assets",
+      "description": "Original creator credits, links, handles",
+      "minCount": 1,
+      "tags": [
+        "credits",
+        "attribution",
+        "links",
+        "handles",
+        "fair-use"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 1200,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 180,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 180,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-fair-use",
+      "description": "Transformative commentary; clips minimized; credit given",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-creator-credit",
+      "description": "All source creators credited with links",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-original-commentary",
+      "description": "Substantial original commentary added",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-timestamps",
+      "description": "Source timestamps displayed for verification",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-safe-zones",
+      "description": "UI elements in platform safe zones",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-source-credit",
+      "description": "Every clip shows creator/title credit for its full duration",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-clip-rights",
+      "description": "Each clip's provenance and usage basis recorded before publish",
+      "severity": "error",
+      "detector": "validate-rights"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "clip boundaries"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "visual-echo",
+        "callback-to-earlier"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "reaction-authenticity",
+        "professional"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "commentary-leads",
+        "source-audio-preview",
+        "transition-audio"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "reaction-holds",
+        "source-continues",
+        "analysis-overlay"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-source",
+        "comparison",
+        "then-now"
+      ],
+      "avoidWhen": [
+        "single-source"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-reaction"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "escalating clip compression"
+      ],
+      "avoidWhen": [
+        "verdict beats"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "music-sequence",
+        "fast-paced-compilation"
+      ],
+      "avoidWhen": [
+        "commentary",
+        "analysis"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "reaction-flow",
+        "segment-continuity",
+        "episode-arc"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "peak reaction holds"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "clip-focused"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "required",
+      "useWhen": [
+        "reaction-source-alternation",
+        "commentary-dialogue"
+      ],
+      "avoidWhen": []
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "opening-tease-paid",
+        "running-joke",
+        "theme-return"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "cliffhanger-clip",
+        "build-to-reveal"
+      ],
+      "avoidWhen": [
+        "light-hearted"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "best-clip-first",
+        "shock-value",
+        "curiosity-gap"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-resolved",
+        "expectation-subverted"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "source-content",
+        "commentary",
+        "fair-use"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "neutral",
+      "useWhen": [
+        "intro-montage",
+        "outro-montage"
+      ],
+      "avoidWhen": [
+        "reaction-segments"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "wholesome-moment",
+        "shock-landing",
+        "profound-realization",
+        "laughter-hold"
+      ],
+      "avoidWhen": [
+        "fast-paced"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "source-speaks",
+        "pre-commentary",
+        "impact-moment",
+        "credits"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "pip-layout",
+        "split-screen",
+        "side-by-side",
+        "green-screen"
+      ],
+      "avoidWhen": [
+        "single-layout"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "video-editor",
+      "pip-tools",
+      "fair-use-checker"
+    ],
+    "notes": "Fair use compliance critical. Transformative commentary required. Creator attribution mandatory. PIP/split-screen templates. Clip management system. Batch processing for multiple platforms. Community clip submissions workflow."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Contextualize every clip so viewers know what is being reacted to",
+      "Credit sources visibly and keep usage fair-use defensible",
+      "Build a watchable arc instead of random clip soup"
+    ],
+    "audience": "Viewers who want curated reactions plus the originating content's highlights",
+    "storytellingApproach": "Curated arc: premise hook → contextualized clips with reactions → escalation → verdict/recap. Each clip is introduced, reacted to, and closed before the next.",
+    "emotionalProgression": "Curiosity → shared surprise → escalating beats → communal verdict",
+    "visualReferences": [
+      "react-channel formats with picture-in-picture source",
+      "compilation formats with source credits",
+      "watch-party highlight edits"
+    ],
+    "mistakesToAvoid": [
+      "Uncredited clips or missing source context",
+      "Reaction faces covering the watched content",
+      "Clip order with no escalation logic"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Picture-in-picture Composition: source clip primary, reactor inset (corner-safe), persistent source credit super.",
+    "sequenceOrganization": "Per-clip Sequences (intro super → source clip → reaction hold → verdict beat) generated from the EditorialPlan; clip order is data-driven.",
+    "reusableComponents": [
+      "SourceCredit (title + creator + timestamp)",
+      "ReactionInset (corner reactor cam with border)",
+      "VerdictStamp (rank/score beat)"
+    ],
+    "timingStrategy": "Reaction holds follow source peaks (AudioAnalysis onsets in source audio); clip intros ≤2s.",
+    "typography": "Source credits legible and persistent while clip plays; verdict stamps high-contrast.",
+    "transitions": "Hard cuts between clips; no transitions inside source footage.",
+    "animation": "Inset scale pop on peak reactions only; source footage untouched (no filters over evidence).",
+    "audioIntegration": "Source audio primary during clips, reactor mic ducked under; reactor-only audio in verdict beats; music beds only between clips.",
+    "responsiveLayout": "Vertical derivative keeps source clip center-safe and reactor inset top-corner (clear of platform UI).",
+    "renderingConsiderations": "Store clip provenance metadata alongside media assets; render at source native fps to avoid judder on gaming clips."
+  }
+}

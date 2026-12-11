@@ -25,7 +25,8 @@ gates, and artefact flow — see [How VisualSkills Works](WORKFLOW.md).
 - [12. Reading QA reports and resolving failures](#12-reading-qa-reports-and-resolving-failures)
 - [13. Stage 9: Final report and delivery](#13-stage-9-final-report-and-delivery)
 - [14. Sample project walkthrough](#14-sample-project-walkthrough)
-- [15. Troubleshooting](#15-troubleshooting)
+- [15. CLI production pipeline (Phases 1–4.1)](#15-cli-production-pipeline-phases-14-1)
+- [16. Troubleshooting](#16-troubleshooting)
 
 ## 1. Terminology and responsibilities
 
@@ -505,7 +506,100 @@ loudness/true-peak because the bundled WAVs are silent placeholders
 additionally fail claims (sample claims forced off), visual sample assets,
 and `renderedSync` — by design.
 
-## 15. Troubleshooting
+## 15. CLI production pipeline (Phases 1–4.1)
+
+The deterministic CLI implements the production pipeline
+`IntakeBrief → Claims → MediaIndex → AudioAnalysis → Genre → EditorialPlan`.
+Run `node scripts/cli/index.mjs --help` (and `<subcommand> --help`) for the
+authoritative flags. A minimal end-to-end sequence:
+
+```bash
+VS="node scripts/cli/index.mjs --project-root=$PWD"
+$VS init
+$VS brief create --input=brief-input.json --brief-path=intake.json
+$VS claims create --input=claims-input.json --register-path=claims-register.json
+$VS analyze probe --input=probe-input.json --output=media-index.json   # paths are project-relative
+$VS analyze scenes --media-index=media-index.json --output=media-index.json
+$VS analyze audio --media-index=media-index.json --asset-id=src-01 --output=audio-analysis.json
+$VS genre list   # all 35 genres implemented (Phase 8)
+$VS genre validate --strict   # completeness-verified registry
+$VS editorial create --brief=intake.json --claims=claims-register.json \
+  --media-index=media-index.json --audio-analysis=audio-analysis.json \
+  --genre-id=commercial/app-saas --plan-path=editorial-plan.json
+$VS editorial resolve --plan-path=editorial-plan.json \
+  --media-index=media-index.json --audio-analysis=audio-analysis.json
+$VS genre recommend --genre-id=commercial/app-saas --plan-path=editorial-plan.json
+$VS qa run --plan-path=editorial-plan.json --media-index=media-index.json \
+  --audio-analysis=audio-analysis.json --brief=intake.json \
+  --claims=claims-register.json --output=qa-report.json   # exits 1 while blocked
+$VS manifest resolve --artifact=editorial-plan:main
+$VS inspect run --render=render.mp4 --plan-path=editorial-plan.json \
+  --media-index=media-index.json --audio-analysis=audio-analysis.json \
+  --output=render-inspection.json
+$VS revision plan --inspection=render-inspection.json --feedback=feedback.json
+$VS revision check --request=revision-request.json
+```
+
+Rules that matter:
+
+- **Genre is mandatory in artifact mode** (`--genre-id`, registered taxonomy
+  IDs only). The genre drives narrative beats, technique assignment, pacing
+  caps, transitions, motion identity and CTA treatment; the plan records a
+  `genreApplication` trace. Unknown/mismatched genres fail closed.
+- **Every input is validated with its production validator** (IntakeBrief
+  1.0, ClaimsRegister 1.0, MediaIndex, AudioAnalysis) before assembly, the
+  audio analysis must belong to a MediaIndex asset (assetId + SHA-256), and
+  the assembled plan must pass full cross-validation before it is written.
+- **Duration** comes from `--duration-seconds` or the brief's stated
+  `production.requestedDurationSeconds`, and must fit the genre range.
+  **Aspect** comes from the brief deliverables/`production.aspects`.
+- **Rights snapshots are honest:** probe sources carry no rights
+  evaluation, so assembled plans report `RIGHTS_BLOCKED` until rights QA
+  runs with provenance. Plans never claim `ready` on unknown rights.
+- **Rights need provenance, not booleans:** `rights.eligible:true` in a
+  MediaIndex is a self-declaration and blocks on its own. Readiness requires
+  an `asset-provenance.json` record per source with licence, covering
+  permitted uses, the original file hash (QA recomputes it from bytes), and
+  reviewed evidence naming a reviewer. Unknown remains blocked; VisualSkills
+  cannot cryptographically verify licences — reviewer attestation is the
+  trust anchor, documented as such.
+- **Hashes are recomputed, reports are fingerprinted:** QA streams each
+  source file and compares digests (containment-checked, symlink escapes
+  rejected); agreeing JSON files alone prove nothing. MediaIndex identity
+  is re-derived from its sources with the probe's algorithm. Every report
+  (schema 1.1) binds SHA-256 fingerprints of its inputs **including every
+  referenced media file's bytes** — run `qa freshness
+  --report=qa-report.json` after any change (exit 1 = stale, media bytes
+  included). Duplicate source registrations block. Expiry-bearing rights
+  need a brief production date to evaluate against, else they block.
+  `editorial resolve` runs the same QA: a ready-asserting plan only
+  registers when QA recomputes ready; registration alone is never approval.
+- **Execution profiles are honest about hardware:** `hardware detect`
+  reports what is present; `hardware verify` only marks a backend verified
+  after a real tiny encode/decode succeeds on this host (a listed encoder
+  or a detected GPU alone proves nothing — e.g. `vdpau` here is detected
+  but fails verification). `auto` records its fallback; `gpu` fails
+  instead of pretending. CPU-only machines are fully supported.
+- **Inspection is honest about its detectors:** `inspect run` reports only
+  what ffmpeg/ffprobe can measure (technical metadata, black/freeze/silence
+  segments, sampled flicker, cut boundaries vs the plan, beat anchors,
+  contact-sheet identity when sheets exist). Safe-area/text/composition
+  checks appear as explicitly unevaluated — never as passes. Revision items
+  name the owning stage (editorial/audio/visual/motion/technical) and a
+  verification method; error items must be verified, never accepted-risk.
+  Inspection and revision planning never modify the render or the plan.
+- **QA recomputes, never trusts:** `qa run` (Phase 5) re-derives readiness
+  from the artefacts themselves — genre taxonomy/trace accuracy, source
+  ranges, audio anchors, claims status, rights evidence, coverage, manifest
+  registration. A hand-written `ready` status, fabricated coverage flag, or
+  unregistered genre in a JSON-input plan is a blocking finding, not a pass.
+  Exit 1 iff readiness is `blocked`; the report is still printed/written.
+- Briefs/claims register in the manifest as `brief:<file-stem>` /
+  `claims-register:<file-stem>`; probe/scenes share `media-index:main`;
+  audio registers as `audio-analysis:<assetId>`; plans as
+  `editorial-plan:main`.
+
+## 16. Troubleshooting
 
 - **`schemaVersion … is not supported`** — the document's version isn't in
   the consumer's supported set (audio policy `1.9`; contracts `1.0`;

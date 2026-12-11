@@ -15,5 +15,6 @@
       "id": "external-library",
       "pathEnv": "VS_AUDIO_HOME"
     }
-  ]
+  ],
+  "executionProfile": "auto"
 }

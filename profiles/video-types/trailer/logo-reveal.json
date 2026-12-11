@@ -1,0 +1,651 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "trailer/logo-reveal",
+  "displayName": "Logo Reveals & Brand Stingers",
+  "categoryId": "trailer",
+  "phase": 8,
+  "toneValues": [
+    "premium",
+    "memorable",
+    "brand-aligned",
+    "impactful",
+    "clean"
+  ],
+  "visualLanguage": {
+    "composition": "centered-logo",
+    "framing": "full-frame-logo",
+    "colourPalette": "brand-exact",
+    "lightingApproach": "controlled-dramatic"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 0.5,
+      "type": "visual"
+    },
+    "informationDensity": "very-low",
+    "credibilitySignals": [
+      "production-quality",
+      "brand-consistency",
+      "sonic-branding",
+      "craft-detail"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "1:1",
+      "9:16"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 5,
+      "bottomPercent": 5,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 2,
+      "maxSeconds": 10,
+      "optimalSeconds": 4
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "none",
+      "syncToleranceFrames": 0
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "teaser-trailer",
+      "weight": 1.0,
+      "beats": [
+        {
+          "id": "buildup",
+          "purpose": "hook",
+          "targetShare": 0.3,
+          "minSeconds": 0.5,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "suspense-tension",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": [
+            "montage",
+            "jump-cut",
+            "rhythmic-editing"
+          ]
+        },
+        {
+          "id": "reveal",
+          "purpose": "solution",
+          "targetShare": 0.5,
+          "minSeconds": 1,
+          "maxSeconds": 5,
+          "requiredTechniques": [
+            "match-cut",
+            "emotional-pause",
+            "speed-ramp"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "cross-cutting"
+          ]
+        },
+        {
+          "id": "hold",
+          "purpose": "brand-close",
+          "targetShare": 0.2,
+          "minSeconds": 0.5,
+          "maxSeconds": 2,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "mark-geometry",
+          "purpose": "setup",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "sound-hit",
+          "purpose": "resolve",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "lockup",
+          "purpose": "brand-close",
+          "targetShare": 0.2,
+          "minSeconds": 1,
+          "maxSeconds": 3,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "setup",
+    "reveal",
+    "resolution"
+  ],
+  "hookTypes": [
+    "visual",
+    "sound-first",
+    "mystery",
+    "anticipation"
+  ],
+  "ctaStyles": [
+    "none",
+    "brand-recall"
+  ],
+  "visualStyles": [
+    "particle-simulation",
+    "3d-animation",
+    "light-play",
+    "material-reveal",
+    "minimal-motion",
+    "hand-drawn"
+  ],
+  "shotTypes": [
+    {
+      "type": "buildup-animation",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "logo-reveal",
+      "purpose": "reveal",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 60,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "logo-hold",
+      "purpose": "resolution",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 60,
+        "optimalFrames": 30
+      }
+    },
+    {
+      "type": "mark-assembly",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 150,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "light-sweep",
+      "purpose": "benefits",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "lockup-hold",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 0,
+    "cutawayOpportunities": [
+      "particle-detail",
+      "light-ray",
+      "material-closeup"
+    ],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "buildup",
+    "closingMustBe": "hold",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "match",
+    "secondary": [
+      "cut",
+      "fade"
+    ],
+    "avoid": [
+      "dissolve",
+      "wipe",
+      "slide",
+      "push",
+      "zoom"
+    ]
+  },
+  "averageSceneSeconds": 2,
+  "maximumSceneSeconds": 5,
+  "cutDensityRange": {
+    "minCutsPerMinute": 5,
+    "maxCutsPerMinute": 20
+  },
+  "rhythmProfile": {
+    "type": "music-led",
+    "beatSyncPreference": "downbeat",
+    "antiBeatMoments": [
+      {
+        "purpose": "logo-reveal",
+        "reason": "Reveal on downbeat or hold"
+      },
+      {
+        "purpose": "logo-hold",
+        "reason": "Brand hold without rhythm"
+      }
+    ]
+  },
+  "musicRole": "featured",
+  "energyCurveShape": "climax-release",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-reveal",
+      "minDurationFrames": 10,
+      "placement": "pre-cta"
+    },
+    {
+      "purpose": "post-reveal",
+      "minDurationFrames": 15,
+      "placement": "post-reveal"
+    }
+  ],
+  "duckingRules": {
+    "enabled": false,
+    "depthDb": 0,
+    "attackFrames": 0,
+    "releaseFrames": 0,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": false,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 0
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "minimal-text",
+    "animation": "none",
+    "background": "transparent",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "brand-exact",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "logo-vector",
+      "description": "Logo in vector format (SVG/AI)",
+      "minCount": 1,
+      "tags": [
+        "logo",
+        "vector",
+        "source"
+      ]
+    },
+    {
+      "type": "brand-guidelines",
+      "description": "Brand color, typography, spacing specs",
+      "minCount": 1,
+      "tags": [
+        "guidelines",
+        "colors",
+        "typography"
+      ]
+    },
+    {
+      "type": "sonic-branding",
+      "description": "Audio logo / sonic branding",
+      "minCount": 1,
+      "tags": [
+        "audio",
+        "sonic",
+        "brand"
+      ]
+    },
+    {
+      "type": "animation-reference",
+      "description": "Style references for animation approach",
+      "minCount": 0,
+      "tags": [
+        "reference",
+        "style",
+        "animation"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "1:1",
+    "9:16"
+  ],
+  "platformOverrides": {
+    "video-bumper": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 5,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "social-stinger": {
+      "aspectRatio": "1:1",
+      "maxDurationSeconds": 3,
+      "captionStyle": "none",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 5,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-logo-accuracy",
+      "description": "Logo matches brand guidelines exactly",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-colors-exact",
+      "description": "Brand colors match specifications (Pantone/HEX)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-sonic-sync",
+      "description": "Sonic branding synchronized to visual reveal",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-duration-compliance",
+      "description": "Duration within 2-10 second range",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-background-clean",
+      "description": "Background clean, no artifacts",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-lockup-hold",
+      "description": "Completed lockup held ≥1s, fully legible, clear-space respected",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-sound-logo-fit",
+      "description": "Sound logo duration/level match the brand sting spec",
+      "severity": "warning",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "sting in/out points"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "geometry transformations within the mark"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "inside the reveal — breaks the single gesture"
+      ]
+    },
+    "j-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "audio-leads-reveal"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "visual-holds-under-audio"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-logo"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-logo"
+      ]
+    },
+    "montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-continuous-reveal"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "particle-beats"
+      ],
+      "avoidWhen": [
+        "non-rhythmic"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "animation-flow"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-characters"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "logo-only"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "neutral",
+      "useWhen": [
+        "brand-element-echo"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "required",
+      "useWhen": [
+        "buildup-phase"
+      ],
+      "avoidWhen": [
+        "post-reveal"
+      ]
+    },
+    "cold-open": {
+      "preference": "neutral",
+      "useWhen": [
+        "immediate-immersion"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "buildup-to-logo"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "preferred",
+      "useWhen": [
+        "reveal-acceleration",
+        "particle-burst"
+      ],
+      "avoidWhen": [
+        "steady-build"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-moment"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "logo-reveal",
+        "logo-hold"
+      ],
+      "avoidWhen": []
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "pre-reveal-silence",
+        "post-reveal-hold"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-animation"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": true,
+    "memoryIntensive": true,
+    "externalTools": [
+      "after-effects",
+      "cinema-4d",
+      "blender",
+      "houdini"
+    ],
+    "notes": "Often requires 3D/particle simulation. Vector logo essential. GPU rendering for particles. High bitrate delivery for clean edges."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Reveal the mark with inevitability — every frame earns the final lockup",
+      "Pair the visual sting with a disciplined sound logo",
+      "Hold the completed lockup long enough to register"
+    ],
+    "audience": "Brand viewers at the moment of first or renewed brand contact",
+    "storytellingApproach": "Single-gesture arc: tension/setup (geometry, light, parts) → transformation → lockup hold. One idea, executed perfectly; restraint is the creative statement.",
+    "emotionalProgression": "Anticipation → resolution → confidence (stable lockup)",
+    "visualReferences": [
+      "studio logo sting reels",
+      "broadcast network ident animations",
+      "luxury brand reveal films"
+    ],
+    "mistakesToAvoid": [
+      "Over-animating beyond the one gesture the mark suggests",
+      "Lockup hold shorter than ~1s (unreadable)",
+      "Sound logo louder than the program it introduces"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Short standalone Composition (3–10s) at delivery aspect(s) with the mark as SVG/component geometry — never raster-stretched.",
+    "sequenceOrganization": "Three internal Sequences (setup/transformation/hold) with frame-exact handoffs; hold duration is a named prop.",
+    "reusableComponents": [
+      "MarkAssemble (part-to-whole logo build)",
+      "LightSweep (specular pass over the mark)",
+      "LockupHold (final static brand frame)"
+    ],
+    "timingStrategy": "Single easing curve family (easeOutExpo-style) across the reveal; sound hit locked to the transformation apex frame.",
+    "typography": "Brand wordmark is vector geometry, spaced per brand guidelines; no substitute fonts.",
+    "transitions": "None inside the sting; clean in/out points for editing into programs.",
+    "animation": "Spring/interpolate-driven assembly; overshoot only where the brand gesture implies it.",
+    "audioIntegration": "Sound logo (≤2s) mixed to program loudness; whoosh/riser only if the brand gesture earns it.",
+    "responsiveLayout": "Mark centered with generous clear space; safe for 9:16 crops (mark never touches edges).",
+    "renderingConsiderations": "Render at supersampled resolution then downscale for anti-aliased edges; keep alpha channel variant if used as overlay."
+  }
+}

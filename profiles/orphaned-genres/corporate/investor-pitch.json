@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/investor-pitch",
+  "displayName": "Investor Pitch & Fundraising Videos",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": ["confident", "data-driven", "visionary", "credible", "compelling"],
+  "visualLanguage": {
+    "composition": "structured-professional",
+    "framing": "mixed-speaker-data",
+    "colourPalette": "brand-sophisticated",
+    "lightingApproach": "studio-premium"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 5, "type": "value-proposition" },
+    "informationDensity": "very-high",
+    "credibilitySignals": ["traction-metrics", "market-data", "team-credentials", "product-demo", "financial-projections", "competitive-moat"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9"],
+    "safeZoneMargins": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 60, "maxSeconds": 600, "optimalSeconds": 180 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "problem-solution",
+      "weight": 0.9,
+      "beats": [
+        { "id": "hook", "purpose": "hook", "targetShare": 0.05, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["cold-open", "hook-payoff"], "prohibitedTechniques": [] },
+        { "id": "problem", "purpose": "problem", "targetShare": 0.1, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["continuity-editing", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "solution", "purpose": "solution", "targetShare": 0.15, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["match-cut", "continuity-editing"], "prohibitedTechniques": [] },
+        { "id": "market", "purpose": "demo", "targetShare": 0.15, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["montage", "rhythmic-editing", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "traction", "purpose": "social-proof", "targetShare": 0.2, "minSeconds": 20, "maxSeconds": 60, "requiredTechniques": ["straight-cut", "montage", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "business-model", "purpose": "benefits", "targetShare": 0.1, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["continuity-editing", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "team", "purpose": "reinforce", "targetShare": 0.1, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["straight-cut", "reaction-shot"], "prohibitedTechniques": [] },
+        { "id": "ask", "purpose": "cta", "targetShare": 0.1, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["emotional-pause", "strategic-silence"], "prohibitedTechniques": [] },
+        { "id": "vision", "purpose": "brand-close", "targetShare": 0.05, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["callback"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["hook", "problem", "solution", "market", "traction", "business-model", "team", "ask", "vision"],
+  "hookTypes": ["value-proposition", "traction-metric", "market-shift", "problem-statement", "bold-vision"],
+  "ctaStyles": ["schedule-meeting", "data-room-access", "term-sheet-discussion", "join-round", "advisor-intro"],
+  "visualStyles": ["data-heavy", "product-demo", "team-credentials", "market-visualization", "clean-professional"],
+  "shotTypes": [
+    { "type": "founder-intro", "purpose": "hook", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "problem-graphic", "purpose": "problem", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "product-demo", "purpose": "solution", "required": true, "durationGuidance": { "minFrames": 90, "maxFrames": 300, "optimalFrames": 180 } },
+    { "type": "market-data", "purpose": "market", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "traction-metrics", "purpose": "traction", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 240, "optimalFrames": 120 } },
+    { "type": "business-model-graphic", "purpose": "business-model", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "team-grid", "purpose": "team", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "ask-screen", "purpose": "ask", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "vision-close", "purpose": "vision", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": false,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": ["product-closeup", "user-testimonial", "press-logo", "advisor-photo", "patent-diagram"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["slide", "match", "fade"],
+    "avoid": ["wipe", "push", "zoom", "dissolve", "jump-cut"]
+  },
+  "averageSceneSeconds": 12,
+  "maximumSceneSeconds": 30,
+  "cutDensityRange": { "minCutsPerMinute": 6, "maxCutsPerMinute": 15 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "key-metric", "reason": "Data comprehension priority" },
+      { "purpose": "ask", "reason": "Clear terms without distraction" },
+      { "purpose": "technical-explanation", "reason": "Comprehension over rhythm" }
+    ]
+  },
+  "musicRole": "sparse-or-none",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 15, "placement": "pre-hook" },
+    { "purpose": "metric-absorption", "minDurationFrames": 30, "placement": "transition" },
+    { "purpose": "ask-clarity", "minDurationFrames": 30, "placement": "pre-cta" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 20, "attackFrames": 5, "releaseFrames": 10, "onlyDuringDialogue": true },
+  "motionIdentityRef": "explainer-diagram",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "corporate-premium",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    { "type": "founder-footage", "description": "Founder/CEO speaking confidently", "minCount": 1, "tags": ["founder", "ceo", "leadership"] },
+    { "type": "product-demo-footage", "description": "Working product demonstration", "minCount": 5, "tags": ["product", "demo", "working"] },
+    { "type": "data-assets", "description": "Market size, traction, financials, unit economics", "minCount": 10, "tags": ["data", "metrics", "financials", "market"] },
+    { "type": "team-assets", "description": "Team photos, bios, credentials", "minCount": 5, "tags": ["team", "credentials", "experience"] },
+    { "type": "brand-assets", "description": "Logo, brand guidelines, pitch deck template", "minCount": 1, "tags": ["brand", "guidelines", "deck"] }
+  ],
+  "deliveryAspects": ["16:9"],
+  "platformOverrides": {
+    "data-room": { "aspectRatio": "16:9", "maxDurationSeconds": 600, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "email-embed": { "aspectRatio": "16:9", "maxDurationSeconds": 180, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "live-pitch": { "aspectRatio": "16:9", "maxDurationSeconds": 300, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-metrics-verified", "description": "All traction and financial metrics verified and sourced", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-market-credible", "description": "Market size and TAM/SAM/SOM from credible sources", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-product-real", "description": "Product demo shows real working product", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-ask-specific", "description": "Funding ask, valuation, use of funds clearly stated", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-team-credible", "description": "Team credentials relevant and verifiable", "severity": "error", "detector": "validate-claims" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["founder-segments", "data-transitions", "section-boundaries"], "avoidWhen": [] },
+    "match-cut": { "preference": "preferred", "useWhen": ["problem-to-solution", "metric-to-visual", "founder-to-product"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["credibility", "continuous-argument"] },
+    "j-cut": { "preference": "required", "useWhen": ["voiceover-leads-data", "audio-explanation"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["data-visual-holds", "founder-continues"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "avoid", "useWhen": [], "avoidWhen": ["linear-pitch"] },
+    "parallel-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-narrative"] },
+    "montage": { "preference": "preferred", "useWhen": ["traction-cascade", "market-evidence", "team-highlights"], "avoidWhen": ["deep-dive"] },
+    "rhythmic-editing": { "preference": "neutral", "useWhen": ["metrics-cascade", "milestone-timeline"], "avoidWhen": ["explanation", "dialogue"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["argument-flow", "demo-continuity", "founder-narrative"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "neutral", "useWhen": ["user-testimonial", "advisor-endorsement"], "avoidWhen": ["founder-only"] },
+    "establishing-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["pitch-format", "time-constrained"] },
+    "shot-reverse-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["non-dialogue"] },
+    "callback": { "preference": "required", "useWhen": ["hook-revisited-in-ask", "vision-echoes-problem", "traction-validates-solution"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["competitive-reveal", "moat-unveiling"], "avoidWhen": ["solution-phase"] },
+    "cold-open": { "preference": "required", "useWhen": ["value-prop-hook", "traction-hook"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["hook-to-problem", "value-prop-to-solution"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["comprehension", "data-density"] },
+    "beat-synced-montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["dialogue-led", "data-heavy"] },
+    "emotional-pause": { "preference": "required", "useWhen": ["key-metric-reveal", "vision-statement", "ask", "traction-milestone"], "avoidWhen": ["data-cascade"] },
+    "strategic-silence": { "preference": "required", "useWhen": ["pre-ask", "post-vision", "metric-absorption"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "preferred", "useWhen": ["multi-angle-founder", "founder-and-whiteboard", "founder-and-product"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": ["ffmpeg", "teleprompter"],
+    "notes": "Data accuracy is paramount - every metric must be verifiable. Founder delivery must be confident and natural. Legal review often required. High-stakes production."
+  }
+}

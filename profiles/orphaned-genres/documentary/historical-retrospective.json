@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "documentary/historical-retrospective",
+  "displayName": "Historical Retrospectives & Archival Documentaries",
+  "categoryId": "documentary",
+  "phase": 8,
+  "toneValues": ["authoritative", "contextual", "evidence-based", "nuanced", "legacy-honoring"],
+  "visualLanguage": {
+    "composition": "archival-integrated",
+    "framing": "period-appropriate",
+    "colourPalette": "era-sensitive",
+    "lightingApproach": "archival-matched"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 15, "type": "historical-hook" },
+    "informationDensity": "high",
+    "credibilitySignals": ["primary-sources", "historian-experts", "archival-footage", "contextualization", "multiple-perspectives", "source-transparency"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9", "4:3"],
+    "safeZoneMargins": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 600, "maxSeconds": 7200, "optimalSeconds": 2700 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.6,
+      "beats": [
+        { "id": "era-establish", "purpose": "hook", "targetShare": 0.05, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["cold-open", "establishing-shot", "emotional-pause"], "prohibitedTechniques": [] },
+        { "id": "context", "purpose": "setup", "targetShare": 0.15, "minSeconds": 60, "maxSeconds": 180, "requiredTechniques": ["continuity-editing", "montage", "match-cut", "kinetic-text"], "prohibitedTechniques": ["jump-cut"] },
+        { "id": "key-figures", "purpose": "problem", "targetShare": 0.2, "minSeconds": 90, "maxSeconds": 300, "requiredTechniques": ["continuity-editing", "archival", "reaction-shot"], "prohibitedTechniques": [] },
+        { "id": "turning-points", "purpose": "demo", "targetShare": 0.3, "minSeconds": 120, "maxSeconds": 480, "requiredTechniques": ["continuity-editing", "cross-cutting", "montage", "j-cut", "l-cut"], "prohibitedTechniques": [] },
+        { "id": "consequences", "purpose": "solution", "targetShare": 0.15, "minSeconds": 60, "maxSeconds": 180, "requiredTechniques": ["match-cut", "emotional-pause", "callback"], "prohibitedTechniques": [] },
+        { "id": "legacy", "purpose": "reinforce", "targetShare": 0.1, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["continuity-editing", "strategic-silence", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "reflection", "purpose": "cta", "targetShare": 0.03, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["emotional-pause", "strategic-silence"], "prohibitedTechniques": [] },
+        { "id": "sources", "purpose": "brand-close", "targetShare": 0.02, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["straight-cut", "callback"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["era-establish", "context", "key-figures", "turning-points", "consequences", "legacy", "reflection", "sources"],
+  "hookTypes": ["historical-hook", "archival-discovery", "paradigm-shift", "forgotten-story", "anniversary"],
+  "ctaStyles": ["read-more", "visit-archive", "support-preservation", "educational-use", "discuss"],
+  "visualStyles": ["archival-footage", "photo-animation", "map-animation", "document-closeup", "reconstruction", "expert-interview", "location-then-now"],
+  "shotTypes": [
+    { "type": "era-establishing", "purpose": "era-establish", "required": true, "durationGuidance": { "minFrames": 180, "maxFrames": 540, "optimalFrames": 300 } },
+    { "type": "archival-footage", "purpose": "context", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "photo-animation", "purpose": "key-figures", "required": true, "durationGuidance": { "minFrames": 120, "maxFrames": 360, "optimalFrames": 180 } },
+    { "type": "map-animation", "purpose": "turning-points", "required": true, "durationGuidance": { "minFrames": 120, "maxFrames": 360, "optimalFrames": 180 } },
+    { "type": "document-closeup", "purpose": "context", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "expert-interview", "purpose": "key-figures", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "location-then-now", "purpose": "legacy", "required": false, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "reconstruction", "purpose": "turning-points", "required": false, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "sources-credits", "purpose": "sources", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 12,
+    "cutawayOpportunities": ["newspaper-headline", "artifact", "location", "map", "timeline", "quote", "statistic"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["match", "dissolve", "fade", "j-cut", "l-cut"],
+    "avoid": ["wipe", "slide", "push", "zoom", "jump-cut", "speed-ramp"]
+  },
+  "averageSceneSeconds": 20,
+  "maximumSceneSeconds": 60,
+  "cutDensityRange": { "minCutsPerMinute": 4, "maxCutsPerMinute": 12 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "archival-absorption", "reason": "Historical footage processing" },
+      { "purpose": "complex-causality", "reason": "Historical analysis" },
+      { "purpose": "primary-source", "reason": "Document reading" }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 30, "placement": "pre-hook" },
+    { "purpose": "section-transition", "minDurationFrames": 60, "placement": "transition" },
+    { "purpose": "archival-hold", "minDurationFrames": 90, "placement": "post-reveal" },
+    { "purpose": "closing-reflection", "minDurationFrames": 60, "placement": "ending" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 25, "attackFrames": 10, "releaseFrames": 20, "onlyDuringDialogue": true },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "historical-archival",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    { "type": "archival-footage", "description": "Period footage (rights cleared)", "minCount": 30, "tags": ["archival", "footage", "period", "rights-cleared"] },
+    { "type": "archival-photos", "description": "Historical photos, documents, artifacts", "minCount": 50, "tags": ["photos", "documents", "artifacts", "archival"] },
+    { "type": "expert-interviews", "description": "Historians, scholars, witnesses", "minCount": 5, "tags": ["expert", "historian", "scholar", "witness"] },
+    { "type": "map-assets", "description": "Historical maps, GIS data, boundaries", "minCount": 10, "tags": ["maps", "gis", "boundaries", "animation"] },
+    { "type": "primary-documents", "description": "Letters, diaries, government records, newspapers", "minCount": 20, "tags": ["primary", "documents", "letters", "newspapers"] },
+    { "type": "reconstruction-assets", "description": "CGI, reenactment, illustration (labeled)", "minCount": 5, "tags": ["reconstruction", "cgi", "reenactment", "labeled"] },
+    { "type": "source-list", "description": "Complete source bibliography", "minCount": 1, "tags": ["sources", "bibliography", "citations", "archive"] },
+    { "type": "brand-assets", "description": "Production credits, institution logos", "minCount": 1, "tags": ["brand", "credits", "institution"] }
+  ],
+  "deliveryAspects": ["16:9", "4:3"],
+  "platformOverrides": {
+    "broadcast": { "aspectRatio": "16:9", "maxDurationSeconds": 7200, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "streaming": { "aspectRatio": "16:9", "maxDurationSeconds": 7200, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "educational": { "aspectRatio": "16:9", "maxDurationSeconds": 7200, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "archive": { "aspectRatio": "4:3", "maxDurationSeconds": 7200, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-archival-rights", "description": "All archival footage/photos rights cleared for use", "severity": "error", "detector": "validate-rights" },
+    { "checkId": "qa-historical-accuracy", "description": "Facts, dates, names verified by historians", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-context-provided", "description": "Events contextualized; no presentism", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-multiple-perspectives", "description": "Relevant perspectives included (victors, victims, marginalized)", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-reconstruction-labeled", "description": "Reenactments/CGI clearly labeled as such", "severity": "error", "detector": "validate-production" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["expert-segments", "archival-sequence", "chronological-flow"], "avoidWhen": [] },
+    "match-cut": { "preference": "required", "useWhen": ["then-now", "photo-to-footage", "map-to-territory", "document-to-event", "generation-echo"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["historical-continuity", "archival-integrity", "scholarly-tone"] },
+    "j-cut": { "preference": "required", "useWhen": ["narration-leads-archival", "expert-voiceover", "quote-reading"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["archival-holds-under-narration", "photo-dwell", "map-scan", "document-read"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "required", "useWhen": ["parallel-fronts", "cause-effect", "perspective-contrast", "home-front-battlefront"], "avoidWhen": [] },
+    "parallel-editing": { "preference": "preferred", "useWhen": ["multi-theater", "simultaneous-events", "global-impact"], "avoidWhen": ["single-narrative"] },
+    "montage": { "preference": "required", "useWhen": ["evidence-cascade", "headline-sequence", "photo-series", "timeline-compression", "mobilization"], "avoidWhen": ["deep-analysis", "primary-source-focus"] },
+    "rhythmic-editing": { "preference": "neutral", "useWhen": ["period-music-sequence", "poetic-montage"], "avoidWhen": ["dialogue", "analysis", "archival"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["narrative-arc", "chronological-flow", "argument-build"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "preferred", "useWhen": ["witness-reaction", "descendant-reflection", "expert-insight", "contemporary-response"], "avoidWhen": [] },
+    "establishing-shot": { "preference": "required", "useWhen": ["era-establishing", "location-historical", "battlefield", "institution"], "avoidWhen": [] },
+    "shot-reverse-shot": { "preference": "preferred", "useWhen": ["expert-interview", "witness-dialogue", "historian-debate"], "avoidWhen": ["archival-only"] },
+    "callback": { "preference": "required", "useWhen": ["opening-echoed", "cause-returns-as-effect", "legacy-traced"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["turning-point-build", "decision-moment", "unknown-outcome"], "avoidWhen": ["known-history", "analysis"] },
+    "cold-open": { "preference": "required", "useWhen": ["immersive-era", "archival-hook", "forgotten-discovery"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["hook-to-context", "discovery-to-investigation"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["historical-pace", "archival-integrity", "scholarly"] },
+    "beat-synced-montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["period-music-only", "archival", "scholarly"] },
+    "emotional-pause": { "preference": "required", "useWhen": ["tragedy-acknowledgment", "turning-point", "legacy-moment", "silence-honors"], "avoidWhen": ["information-dense"] },
+    "strategic-silence": { "preference": "required", "useWhen": ["archival-speaks", "name-reading", "moment-honor", "ending"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "neutral", "useWhen": ["multi-cam-expert", "roundtable", "location-then-now"], "avoidWhen": ["single-expert", "archival-only"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": ["ffmpeg", "davinci-resolve", "photo-animation", "gis-tools", "archival-research"],
+    "notes": "Archival rights clearance complex - budget/time for clearance. Photo animation (Ken Burns/2.5D). Map animation/GIS. Color grading for mixed eras. Reconstruction labeling. Source bibliography. Historian consultants. Long-form storage."
+  }
+}

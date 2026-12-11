@@ -1,0 +1,969 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "education/explainer-2d3d",
+  "displayName": "2D/3D Explainer Videos",
+  "categoryId": "education",
+  "phase": 4,
+  "toneValues": [
+    "clear",
+    "educational",
+    "approachable",
+    "authoritative",
+    "engaging",
+    "structured"
+  ],
+  "visualLanguage": {
+    "composition": "centered-diagram",
+    "framing": "full-frame-graphic",
+    "colourPalette": "brand-driven",
+    "lightingApproach": "flat-even"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 3,
+      "type": "question"
+    },
+    "informationDensity": "high",
+    "credibilitySignals": [
+      "accurate-diagrams",
+      "source-citations",
+      "expert-voiceover",
+      "step-by-step-logic"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 10,
+      "bottomPercent": 10,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 30,
+      "maxSeconds": 300,
+      "optimalSeconds": 90
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.4,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "setup",
+          "purpose": "setup",
+          "targetShare": 0.15,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "establishing-shot",
+            "continuity-editing"
+          ],
+          "prohibitedTechniques": [
+            "montage"
+          ]
+        },
+        {
+          "id": "reveal",
+          "purpose": "reveal",
+          "targetShare": 0.2,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "match-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "demonstrate",
+          "purpose": "demonstrate",
+          "targetShare": 0.35,
+          "minSeconds": 15,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "cross-cutting"
+          ]
+        },
+        {
+          "id": "reinforce",
+          "purpose": "reinforce",
+          "targetShare": 0.15,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "close",
+          "targetShare": 0.05,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "problem-solution",
+      "weight": 0.35,
+      "beats": [
+        {
+          "id": "hook",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "problem",
+          "purpose": "problem",
+          "targetShare": 0.2,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "establishing-shot",
+            "continuity-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "solution",
+          "purpose": "solution",
+          "targetShare": 0.25,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "match-cut",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "demo",
+          "purpose": "demonstrate",
+          "targetShare": 0.25,
+          "minSeconds": 10,
+          "maxSeconds": 40,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "benefits",
+          "purpose": "reinforce",
+          "targetShare": 0.15,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "close",
+          "targetShare": 0.05,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    },
+    {
+      "structureId": "listicle",
+      "weight": 0.25,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "cold-open"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "point-1",
+          "purpose": "demonstrate",
+          "targetShare": 0.18,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "point-2",
+          "purpose": "demonstrate",
+          "targetShare": 0.18,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "point-3",
+          "purpose": "demonstrate",
+          "targetShare": 0.18,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "point-4",
+          "purpose": "demonstrate",
+          "targetShare": 0.18,
+          "minSeconds": 8,
+          "maxSeconds": 20,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "point-5",
+          "purpose": "demonstrate",
+          "targetShare": 0.13,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "continuity-editing",
+            "montage",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "close",
+          "targetShare": 0.05,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "setup",
+    "problem",
+    "solution",
+    "reveal",
+    "demonstrate",
+    "reinforce",
+    "close"
+  ],
+  "hookTypes": [
+    "question",
+    "problem-statement",
+    "visual",
+    "statistic",
+    "analogy",
+    "myth-busting"
+  ],
+  "ctaStyles": [
+    "learn-more",
+    "subscribe",
+    "course-link",
+    "download",
+    "next-video",
+    "reference-link"
+  ],
+  "visualStyles": [
+    "2d-animation",
+    "3d-animation",
+    "motion-graphics",
+    "diagram-animation",
+    "whiteboard",
+    "isometric",
+    "flat-design"
+  ],
+  "shotTypes": [
+    {
+      "type": "concept-diagram",
+      "purpose": "reveal",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "process-flow",
+      "purpose": "demonstrate",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 240,
+        "optimalFrames": 120
+      }
+    },
+    {
+      "type": "animated-metric",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "comparison-visual",
+      "purpose": "demonstrate",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 60
+      }
+    },
+    {
+      "type": "3d-model-rotation",
+      "purpose": "demonstrate",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "morph-transition",
+      "purpose": "demonstrate",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "text-callout",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 60,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "icon-animation",
+      "purpose": "reinforce",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 45,
+        "optimalFrames": 24
+      }
+    },
+    {
+      "type": "section-divider",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 15,
+        "maxFrames": 30,
+        "optimalFrames": 20
+      }
+    },
+    {
+      "type": "summary-graphic",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 120,
+        "optimalFrames": 90
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 3,
+    "cutawayOpportunities": [
+      "detail-zoom",
+      "alternate-angle",
+      "simplified-version",
+      "real-world-example"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "wipe",
+    "secondary": [
+      "wipe",
+      "fade",
+      "cut",
+      "match"
+    ],
+    "avoid": [
+      "slide",
+      "push",
+      "zoom",
+      "dissolve"
+    ]
+  },
+  "averageSceneSeconds": 8,
+  "maximumSceneSeconds": 20,
+  "cutDensityRange": {
+    "minCutsPerMinute": 5,
+    "maxCutsPerMinute": 20
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "complex-diagram",
+        "reason": "Diagram explanation follows cognitive pace, not music"
+      },
+      {
+        "purpose": "step-by-step",
+        "reason": "Process steps need natural timing"
+      },
+      {
+        "purpose": "key-definition",
+        "reason": "Definitions need dwell time for comprehension"
+      }
+    ]
+  },
+  "musicRole": "sparse-or-none",
+  "energyCurveShape": "flat",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "concept-absorption",
+      "minDurationFrames": 30,
+      "placement": "transition"
+    },
+    {
+      "purpose": "post-key-point",
+      "minDurationFrames": 20,
+      "placement": "transition"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 20,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "explainer-diagram",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "educational-clean",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "script",
+      "description": "Final approved voiceover script with timing marks",
+      "minCount": 1,
+      "tags": [
+        "script",
+        "voiceover",
+        "approved"
+      ]
+    },
+    {
+      "type": "diagram-assets",
+      "description": "Source files for diagrams (Figma, Illustrator, After Effects, Blender)",
+      "minCount": 5,
+      "tags": [
+        "diagram",
+        "source",
+        "editable"
+      ]
+    },
+    {
+      "type": "icon-library",
+      "description": "Consistent icon set for concepts",
+      "minCount": 1,
+      "tags": [
+        "icons",
+        "library",
+        "consistent"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Logo, color palette, typography specs",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "guidelines",
+        "assets"
+      ]
+    },
+    {
+      "type": "voiceover",
+      "description": "Professional voiceover recording",
+      "minCount": 1,
+      "tags": [
+        "voiceover",
+        "audio",
+        "professional"
+      ]
+    },
+    {
+      "type": "reference-visuals",
+      "description": "Real-world reference images/video for accuracy",
+      "minCount": 0,
+      "tags": [
+        "reference",
+        "accuracy",
+        "real-world"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "platformOverrides": {
+    "youtube-education": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "linkedin-learning": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 1800,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "tiktok-edu": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 25,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-script-accuracy",
+      "description": "Visuals match script content exactly",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-diagram-clarity",
+      "description": "Diagrams readable and unambiguous at target resolution",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-voiceover-sync",
+      "description": "Animation synchronized to voiceover timing",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-text-readability",
+      "description": "All on-screen text readable (min 24px at 1080p)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-color-accessibility",
+      "description": "Color palette meets WCAG AA contrast",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-pacing-comprehension",
+      "description": "Pacing allows comprehension (words per minute < 150)",
+      "severity": "warning",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-summary-completeness",
+      "description": "Summary graphic covers all key points",
+      "severity": "warning",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-source-attribution",
+      "description": "Sources cited for factual claims",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-brand-consistency",
+      "description": "Visual style consistent with brand guidelines",
+      "severity": "warning",
+      "detector": "validate-production"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "section-transition",
+        "clean-break"
+      ],
+      "avoidWhen": [
+        "concept-continuity"
+      ]
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "concept-to-visual",
+        "problem-to-solution-diagram",
+        "abstract-to-concrete"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "continuous-explanation",
+        "comprehension"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "voiceover-leads-visual",
+        "audio-explanation"
+      ],
+      "avoidWhen": [
+        "visual-leads"
+      ]
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "visual-continues-under-audio",
+        "diagram-hold"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-explanation"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "example-series",
+        "step-sequence",
+        "comparison-grid"
+      ],
+      "avoidWhen": [
+        "deep-dive"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "icon-sequence",
+        "metric-counters",
+        "music-bed"
+      ],
+      "avoidWhen": [
+        "voiceover-led"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "process-flow",
+        "step-by-step",
+        "build-up"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-character"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "concept-overview",
+        "system-architecture",
+        "big-picture"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "hook-revisited",
+        "summary-echoes-opening"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "clarity-focus"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "question-hook",
+        "problem-statement"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "question-to-answer",
+        "problem-to-solution"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "comprehension-pacing"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "dialogue-led",
+        "comprehension"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "key-concept",
+        "definition",
+        "summary-point"
+      ],
+      "avoidWhen": [
+        "continuous-flow"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "concept-absorption",
+        "transition-between-topics"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "animation-primary"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg",
+      "after-effects",
+      "blender",
+      "figma"
+    ],
+    "notes": "Vector source assets (SVG, AI) preferred for infinite scaling. After Effects + Bodymovin/Lottie for web delivery. Blender for 3D elements (pre-rendered). Consistent frame rate (30fps) across all assets."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Make one abstract concept visually obvious",
+      "Sequence visuals so each metaphor builds on the last",
+      "End with the concept restated simply enough to teach from"
+    ],
+    "audience": "Learners encountering the concept for the first time (students, customers, teams)",
+    "storytellingApproach": "Problem → metaphor/visualization → mechanism walkthrough → application → recap. Animation explains by building the idea stepwise; narration and picture advance together.",
+    "emotionalProgression": "Confusion (problem) → comprehension (mechanism clicks) → confidence (application)",
+    "visualReferences": [
+      "animated explainer films",
+      "diagram-driven educational shorts",
+      "3D concept visualizations"
+    ],
+    "mistakesToAvoid": [
+      "Metaphors that don't map back to the real mechanism",
+      "Text walls duplicating narration verbatim",
+      "Decorative motion during the core explanation"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Diagram-centered Composition: illustration/diagram Sequences with narration-synced builds; 16:9 master with stacked 9:16 variant.",
+    "sequenceOrganization": "Step Sequences per mechanism stage from the EditorialPlan; each stage is a self-contained animated component.",
+    "reusableComponents": [
+      "StepBuildDiagram (incremental reveal)",
+      "MetaphorScene (visual analogy intro)",
+      "RecapCard (one-line takeaway)"
+    ],
+    "timingStrategy": "Narration-locked builds: each visual element appears on its spoken cue (dialogue intervals); holds for comprehension at every stage.",
+    "typography": "Key terms labeled in-scene as they are introduced; final recap typography minimal and large.",
+    "transitions": "Morph/step transitions between stages; no hard cuts mid-mechanism.",
+    "animation": "Spring/interpolate-driven diagram builds (Remotion-native); 3D elements via pre-rendered assets or @remotion/three only where declared as a capability dependency.",
+    "audioIntegration": "Narration primary; music sparse under transitions only; sound accents on build steps kept subtle.",
+    "responsiveLayout": "Diagram occupies center 70%; labels never shrink below legibility in vertical derivatives (stacked variant).",
+    "renderingConsiderations": "Vector/shape-based animation renders crisply at any resolution; raster diagrams rendered at 2× and downscaled."
+  }
+}

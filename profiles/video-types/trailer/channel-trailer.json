@@ -1,0 +1,708 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "trailer/channel-trailer",
+  "displayName": "Channel Trailers",
+  "categoryId": "trailer",
+  "phase": 8,
+  "toneValues": [
+    "welcoming",
+    "representative",
+    "energetic",
+    "authentic",
+    "value-clear"
+  ],
+  "visualLanguage": {
+    "composition": "host-centered",
+    "framing": "mixed-host-content",
+    "colourPalette": "channel-branded",
+    "lightingApproach": "studio-welcoming"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 2,
+      "type": "host-intro"
+    },
+    "informationDensity": "moderate",
+    "credibilitySignals": [
+      "host-authenticity",
+      "content-variety",
+      "schedule-clarity",
+      "community-vibe"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 30,
+      "maxSeconds": 120,
+      "optimalSeconds": 60
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.6,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 10,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "who",
+          "purpose": "problem",
+          "targetShare": 0.15,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "continuity-editing",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "what",
+          "purpose": "solution",
+          "targetShare": 0.25,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "montage",
+            "match-cut",
+            "rhythmic-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "when",
+          "purpose": "demo",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "why",
+          "purpose": "benefits",
+          "targetShare": 0.15,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "strategic-silence",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.1,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "callback"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "setup",
+    "cta",
+    "close"
+  ],
+  "hookTypes": [
+    "host-intro",
+    "visual",
+    "question",
+    "best-moment"
+  ],
+  "ctaStyles": [
+    "subscribe",
+    "watch-playlist",
+    "join-community",
+    "hit-bell",
+    "connect-social"
+  ],
+  "visualStyles": [
+    "host-presenting",
+    "content-montage",
+    "b-roll",
+    "graphics-overlay",
+    "community-clips"
+  ],
+  "shotTypes": [
+    {
+      "type": "host-intro",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 150,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "content-montage",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "schedule-graphic",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "community-shots",
+      "purpose": "setup",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "subscribe-animation",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "channel-branding",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 30,
+        "maxFrames": 90,
+        "optimalFrames": 45
+      }
+    },
+    {
+      "type": "host-promise",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 240,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "best-moments",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 480,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "subscribe-lockup",
+      "purpose": "cta",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 150,
+        "optimalFrames": 105
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 2,
+    "cutawayOpportunities": [
+      "workspace",
+      "recording-process",
+      "fan-art",
+      "meetups",
+      "merch"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "slide",
+      "fade"
+    ],
+    "avoid": [
+      "wipe",
+      "push",
+      "zoom",
+      "dissolve"
+    ]
+  },
+  "averageSceneSeconds": 5,
+  "maximumSceneSeconds": 15,
+  "cutDensityRange": {
+    "minCutsPerMinute": 12,
+    "maxCutsPerMinute": 30
+  },
+  "rhythmProfile": {
+    "type": "hybrid",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "host-speech",
+        "reason": "Natural speech pacing"
+      },
+      {
+        "purpose": "cta",
+        "reason": "Clear subscription ask"
+      }
+    ]
+  },
+  "musicRole": "background-bed",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 10,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "cta-clarity",
+      "minDurationFrames": 15,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 15,
+    "attackFrames": 5,
+    "releaseFrames": 10,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "channel-branded",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "host-footage",
+      "description": "Host speaking to camera authentically",
+      "minCount": 1,
+      "tags": [
+        "host",
+        "authentic",
+        "talking-head"
+      ]
+    },
+    {
+      "type": "content-clips",
+      "description": "Best clips from channel videos",
+      "minCount": 10,
+      "tags": [
+        "content",
+        "highlights",
+        "variety"
+      ]
+    },
+    {
+      "type": "schedule-info",
+      "description": "Upload schedule, series info",
+      "minCount": 1,
+      "tags": [
+        "schedule",
+        "info",
+        "graphics"
+      ]
+    },
+    {
+      "type": "community-assets",
+      "description": "Comments, fan art, meetup photos",
+      "minCount": 0,
+      "tags": [
+        "community",
+        "social-proof",
+        "engagement"
+      ]
+    },
+    {
+      "type": "brand-assets",
+      "description": "Channel logo, banner, watermark",
+      "minCount": 1,
+      "tags": [
+        "brand",
+        "logo",
+        "graphics"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 120,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram-reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-host-authentic",
+      "description": "Host comes across as genuine and welcoming",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-content-representative",
+      "description": "Montage accurately represents channel content",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-schedule-clear",
+      "description": "Upload schedule clearly communicated",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-cta-prominent",
+      "description": "Subscribe CTA is prominent and clear",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-brand-consistency",
+      "description": "Visuals match channel branding",
+      "severity": "warning",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-channel-accuracy",
+      "description": "Clips shown are representative of current channel content",
+      "severity": "warning",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-cta-duration",
+      "description": "Subscribe CTA readable ≥2s at end",
+      "severity": "error",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "host-segments",
+        "schedule-info"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "content-to-host",
+        "visual-echo"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "content-montage-pace"
+      ],
+      "avoidWhen": [
+        "host-speaking"
+      ]
+    },
+    "j-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "host-voice-over-broll"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "host-visual-under-voice"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-narrative"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "best-moments proof"
+      ],
+      "avoidWhen": []
+    },
+    "rhythmic-editing": {
+      "preference": "preferred",
+      "useWhen": [
+        "music-bed-montage",
+        "beat-synced"
+      ],
+      "avoidWhen": [
+        "host-speech"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "host-sequence",
+        "walkthrough"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "community-reaction",
+        "fan-moment"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "studio-workspace",
+        "recording-space"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "non-dialogue"
+      ]
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "CTA echoes opening promise"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "welcoming-tone"
+      ]
+    },
+    "cold-open": {
+      "preference": "preferred",
+      "useWhen": [
+        "promise hook"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "hook-to-host-intro"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "neutral",
+      "useWhen": [
+        "montage-energy"
+      ],
+      "avoidWhen": [
+        "host-segments"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "preferred",
+      "useWhen": [
+        "content-montage",
+        "music-bed"
+      ],
+      "avoidWhen": [
+        "host-speech"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "why-statement",
+        "community-moment",
+        "cta"
+      ],
+      "avoidWhen": [
+        "fast-montage"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "pre-cta",
+        "schedule-display"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-angle-host"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": [
+      "ffmpeg"
+    ],
+    "notes": "Host authenticity is paramount. Content clips should be best-of. Schedule graphics need to be easily updatable."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Promise a clear content lane within 10 seconds",
+      "Sample the channel's best representative moments",
+      "Convert viewers to subscribers with one clean CTA"
+    ],
+    "audience": "First-time channel visitors deciding subscribe-or-leave from the channel page",
+    "storytellingApproach": "Promise → proof montage → payoff invitation: host promise, rapid best-of evidence across the channel's pillars, then subscribe CTA over the strongest moment.",
+    "emotionalProgression": "Curiosity → recognition of value → excitement (best moments) → commitment (subscribe)",
+    "visualReferences": [
+      "creator channel trailer formats",
+      "showreel-style subscribe pitches",
+      "network promo sizzle reels"
+    ],
+    "mistakesToAvoid": [
+      "Feature-film-length runtime (attention dies before CTA)",
+      "Clips that misrepresent the channel's actual content",
+      "More than one CTA action"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 master matching the channel page player, 9:16 derivative for Shorts/profile surfaces; subscribe CTA persistent-safe in lower third.",
+    "sequenceOrganization": "Sequences per content pillar (promise/proof pillars/payoff/CTA); clips are interchangeable media assets so the trailer refreshes without re-editing structure.",
+    "reusableComponents": [
+      "PromiseSuper (one-line channel claim)",
+      "PillarMontage (clip grid with beat cuts)",
+      "SubscribeCta (animated subscribe lockup)"
+    ],
+    "timingStrategy": "Hook in first 3s; montage cuts on music beats; CTA hold ≥2s at the end.",
+    "typography": "Channel wordmark + one promise line; pillar labels only where they aid comprehension.",
+    "transitions": "Beat cuts in montage; hard cut into CTA lockup.",
+    "animation": "Restrained: kinetic pillar labels and subscribe-state animation only.",
+    "audioIntegration": "Energetic music bed with host voice-over promise up front; duck under CTA voice line.",
+    "responsiveLayout": "CTA and wordmark in bottom-safe; montage faces center-safe for crops.",
+    "renderingConsiderations": "Render once per channel refresh; keep clip pool as separate media assets for cheap updates."
+  }
+}

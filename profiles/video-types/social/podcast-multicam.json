@@ -1,0 +1,772 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "social/podcast-multicam",
+  "displayName": "Podcast Video Episodes (Multi-Cam)",
+  "categoryId": "social",
+  "phase": 8,
+  "toneValues": [
+    "conversational",
+    "authentic",
+    "intimate",
+    "informative",
+    "relaxed"
+  ],
+  "visualLanguage": {
+    "composition": "dialogue-centered",
+    "framing": "multi-angle-conversation",
+    "colourPalette": "studio-warm",
+    "lightingApproach": "three-point-studio"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 15,
+      "type": "topic-tease"
+    },
+    "informationDensity": "moderate",
+    "credibilitySignals": [
+      "expert-guests",
+      "natural-conversation",
+      "clear-audio",
+      "chapter-markers",
+      "consistent-schedule"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 10,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 1800,
+      "maxSeconds": 10800,
+      "optimalSeconds": 3600
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.9,
+      "beats": [
+        {
+          "id": "cold-open",
+          "purpose": "hook",
+          "targetShare": 0.02,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "cold-open",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "intro",
+          "purpose": "setup",
+          "targetShare": 0.05,
+          "minSeconds": 30,
+          "maxSeconds": 120,
+          "requiredTechniques": [
+            "continuity-editing",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "segments",
+          "purpose": "demo",
+          "targetShare": 0.8,
+          "minSeconds": 1200,
+          "maxSeconds": 9000,
+          "requiredTechniques": [
+            "continuity-editing",
+            "shot-reverse-shot",
+            "j-cut",
+            "l-cut",
+            "multicam-edit"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp",
+            "montage"
+          ]
+        },
+        {
+          "id": "wrap-up",
+          "purpose": "reinforce",
+          "targetShare": 0.08,
+          "minSeconds": 60,
+          "maxSeconds": 300,
+          "requiredTechniques": [
+            "callback",
+            "emotional-pause",
+            "continuity-editing"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "cta",
+          "purpose": "cta",
+          "targetShare": 0.03,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "outro",
+          "purpose": "brand-close",
+          "targetShare": 0.02,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "callback",
+            "straight-cut"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "hook",
+    "intro",
+    "development",
+    "close",
+    "cta"
+  ],
+  "hookTypes": [
+    "topic-tease",
+    "guest-reveal",
+    "controversial-take",
+    "listener-question",
+    "behind-scenes"
+  ],
+  "ctaStyles": [
+    "subscribe-youtube",
+    "follow-spotify",
+    "join-patreon",
+    "leave-review",
+    "submit-question",
+    "check-links"
+  ],
+  "visualStyles": [
+    "wide-establishing",
+    "host-closeup",
+    "guest-closeup",
+    "two-shot",
+    "over-shoulder",
+    "broll-insert",
+    "graphics-overlay"
+  ],
+  "shotTypes": [
+    {
+      "type": "cold-open-clip",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 300,
+        "maxFrames": 900,
+        "optimalFrames": 600
+      }
+    },
+    {
+      "type": "wide-establishing",
+      "purpose": "intro",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "host-closeup",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "guest-closeup",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "two-shot",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "broll-insert",
+      "purpose": "development",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "graphics-overlay",
+      "purpose": "development",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "outro-wide",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "two-shot-wide",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 150,
+        "maxFrames": 600,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "reaction-cutaway",
+      "purpose": "social-proof",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 150,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "chapter-title",
+      "purpose": "intro",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 45,
+        "maxFrames": 120,
+        "optimalFrames": 75
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 3,
+    "cutawayOpportunities": [
+      "guest-reaction",
+      "host-listening",
+      "reference-visual",
+      "data-graphic",
+      "product-demo"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "cut",
+      "dissolve"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 8,
+  "maximumSceneSeconds": 30,
+  "cutDensityRange": {
+    "minCutsPerMinute": 3,
+    "maxCutsPerMinute": 10
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "guest-speaking",
+        "reason": "Respect dialogue flow"
+      },
+      {
+        "purpose": "complex-topic",
+        "reason": "Comprehension"
+      },
+      {
+        "purpose": "emotional-moment",
+        "reason": "Authenticity"
+      }
+    ]
+  },
+  "musicRole": "bed",
+  "energyCurveShape": "flat",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "topic-transition",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "pre-outro",
+      "minDurationFrames": 30,
+      "placement": "pre-cta"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 35,
+    "attackFrames": 10,
+    "releaseFrames": 20,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "corporate-brand",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "podcast-branded",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "cross-dissolve",
+    "lutCategory": "podcast-warm",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "multi-cam-footage",
+      "description": "3+ camera angles (wide, host, guest(s))",
+      "minCount": 3,
+      "tags": [
+        "multicam",
+        "wide",
+        "closeup",
+        "4k"
+      ]
+    },
+    {
+      "type": "audio-stems",
+      "description": "Separate audio tracks per person + master",
+      "minCount": 4,
+      "tags": [
+        "audio",
+        "stems",
+        "lav",
+        "master",
+        "clean"
+      ]
+    },
+    {
+      "type": "graphics-pack",
+      "description": "Lower thirds, chapter markers, social handles",
+      "minCount": 1,
+      "tags": [
+        "graphics",
+        "lower-thirds",
+        "chapters",
+        "branding"
+      ]
+    },
+    {
+      "type": "intro-outro-assets",
+      "description": "Podcast intro/outro animation, music",
+      "minCount": 1,
+      "tags": [
+        "intro",
+        "outro",
+        "music",
+        "animation"
+      ]
+    },
+    {
+      "type": "broll-footage",
+      "description": "Reference footage for topics discussed",
+      "minCount": 10,
+      "tags": [
+        "broll",
+        "reference",
+        "visual-aid",
+        "supplemental"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 10800,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "spotify-video": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 10800,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "clips": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 180,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-audio-sync",
+      "description": "All camera angles perfectly synced to master audio",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-multicam-coverage",
+      "description": "All speakers have dedicated camera coverage",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-chapter-markers",
+      "description": "Chapter markers accurate and styled",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-lower-third-accuracy",
+      "description": "Guest names/titles correct throughout",
+      "severity": "error",
+      "detector": "validate-claims"
+    },
+    {
+      "checkId": "qa-audio-quality",
+      "description": "Broadcast-quality audio (LUFS, noise floor)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-speaker-sync",
+      "description": "Audio speaker matches framed speaker at every cut",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-camera-sync",
+      "description": "Multi-cam angles lip-sync within 1 frame throughout",
+      "severity": "error",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "speaker-changes",
+        "camera-switches",
+        "segment-transitions"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "visual-callback",
+        "topic-return"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "mid-conversation — breaks continuity"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "next-speaker-audio-leads",
+        "topic-transition",
+        "broll-audio"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "current-speaker-holds",
+        "reaction-shot",
+        "visual-reference"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "linear-conversation"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-conversation"
+      ]
+    },
+    "montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "long-form-dialogue"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "dialogue-led",
+        "natural-pacing"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "conversation-flow",
+        "segment-continuity",
+        "episode-arc"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "guest-reaction",
+        "host-listening",
+        "audience-perspective",
+        "laughter-moment"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "episode-start",
+        "segment-start",
+        "guest-intro",
+        "location-change"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "required",
+      "useWhen": [
+        "two-person dialogue coverage"
+      ],
+      "avoidWhen": []
+    },
+    "callback": {
+      "preference": "preferred",
+      "useWhen": [
+        "opening-topic-returns",
+        "running-theme",
+        "earlier-reference"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "conversational",
+        "informative"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "best-moment-tease",
+        "controversial-clip",
+        "guest-highlight"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-resolved",
+        "question-answered"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "natural-dialogue",
+        "professional"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-music-bed",
+        "dialogue"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "vulnerable-share",
+        "profound-insight",
+        "emotional-story",
+        "wrap-up"
+      ],
+      "avoidWhen": [
+        "rapid-fire"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "pre-cta",
+        "topic-weight",
+        "guest-pause",
+        "outro"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "active-speaker switching"
+      ],
+      "avoidWhen": [
+        "single-speaker monologues (locked shot is stronger)"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "davinci-resolve",
+      "multicam-sync",
+      "audio-editor"
+    ],
+    "notes": "Multi-cam sync essential (timecode or audio waveform). Long render times. Audio quality is paramount. Chapter markers for YouTube/Spotify. Clip extraction for shorts. Consistent color across cameras. Large storage needs."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Make conversational turn-taking effortless to follow for hours",
+      "Keep every speaker framed and lit consistently across cameras",
+      "Let the clips system (shorts) pull clean segments from the master"
+    ],
+    "audience": "Long-form listeners who also watch — face visibility drives trust and retention",
+    "storytellingApproach": "Conversation-led multicam: active speaker is framed, reactions are cutaways, topic shifts get gentle chapter markers. The edit disappears; the talk is the content.",
+    "emotionalProgression": "Comfort (stable framing) → engagement (reaction cuts) → intimacy (close two-shots at key moments)",
+    "visualReferences": [
+      "video podcast studio formats",
+      "broadcast interview multicam editing",
+      "creator podcast clip systems"
+    ],
+    "mistakesToAvoid": [
+      "Cutting to a non-speaker during a key line",
+      "Camera sync drift between angles",
+      "Audio/video speaker mismatch after edits"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "Multi-camera Composition: full-width master switching angle Sequences, with lower-third name supers and chapter markers as components.",
+    "sequenceOrganization": "Camera-switch Sequences generated from the EditorialPlan shot list (active-speaker segments); clip extraction reuses the same Sequences at 9:16.",
+    "reusableComponents": [
+      "SpeakerLowerThird",
+      "ChapterMarker",
+      "ClipSafeCenterCrop (9:16 reframe per speaker)",
+      "ReactionCut (listener two-shot)"
+    ],
+    "timingStrategy": "Cuts on speaker-change boundaries from AudioAnalysis dialogue intervals; reaction holds ≥1s; no mid-word switches.",
+    "typography": "Name supers on first appearance per chapter; chapter titles minimal.",
+    "transitions": "Straight cuts only (multi-cam continuity); occasional J-cut into reaction audio.",
+    "animation": "Static cameras (stability); subtle push-in only for monologue emphasis segments.",
+    "audioIntegration": "Dialogue-first mix per microphone, room tone consistent across angles; music only in intro/outro stings.",
+    "responsiveLayout": "Each speaker framed center-safe for vertical clip extraction; two-shot kept wide enough to crop either speaker.",
+    "renderingConsiderations": "Sync cameras by timestamp/clapper in MediaIndex; long runtimes render in chapter segments first."
+  }
+}

@@ -1,0 +1,868 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "film/music-video",
+  "displayName": "Music Videos",
+  "categoryId": "film",
+  "phase": 8,
+  "toneValues": [
+    "artistic",
+    "rhythmic",
+    "visual-music",
+    "concept-driven",
+    "performance-energy"
+  ],
+  "visualLanguage": {
+    "composition": "frame-as-canvas",
+    "framing": "dynamic-expressive",
+    "colourPalette": "artist-branded",
+    "lightingApproach": "creative-stylized"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "front-loaded",
+    "hookTiming": {
+      "withinSeconds": 3,
+      "type": "visual-hook"
+    },
+    "informationDensity": "low",
+    "credibilitySignals": [
+      "artist-authentic",
+      "concept-coherent",
+      "production-value",
+      "sync-tight",
+      "replay-value"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "1:1",
+      "4:3"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 12,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 120,
+      "maxSeconds": 480,
+      "optimalSeconds": 210
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "lyric-sync",
+      "syncToleranceFrames": 1
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "listicle",
+      "weight": 0.7,
+      "beats": [
+        {
+          "id": "intro",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 5,
+          "maxSeconds": 15,
+          "requiredTechniques": [
+            "cold-open",
+            "speed-ramp",
+            "emotional-pause",
+            "beat-synced-montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "verse1",
+          "purpose": "setup",
+          "targetShare": 0.2,
+          "minSeconds": 20,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "continuity-editing",
+            "rhythmic-editing",
+            "match-cut",
+            "j-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut"
+          ]
+        },
+        {
+          "id": "chorus1",
+          "purpose": "demo",
+          "targetShare": 0.2,
+          "minSeconds": 20,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "beat-synced-montage",
+            "speed-ramp",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "verse2",
+          "purpose": "demo",
+          "targetShare": 0.15,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "continuity-editing",
+            "rhythmic-editing",
+            "match-cut"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "chorus2",
+          "purpose": "climax",
+          "targetShare": 0.2,
+          "minSeconds": 20,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "beat-synced-montage",
+            "speed-ramp",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "bridge",
+          "purpose": "reinforce",
+          "targetShare": 0.1,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "emotional-pause",
+            "speed-ramp",
+            "callback",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "final-chorus",
+          "purpose": "benefits",
+          "targetShare": 0.05,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "rhythmic-editing",
+            "beat-synced-montage",
+            "callback",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "intro",
+    "demo",
+    "development",
+    "close"
+  ],
+  "hookTypes": [
+    "visual-hook",
+    "performance-hook",
+    "concept-tease",
+    "lyric-visual",
+    "artist-reveal"
+  ],
+  "ctaStyles": [
+    "stream-song",
+    "album-preorder",
+    "tour-dates",
+    "merch",
+    "subscribe",
+    "behind-scenes"
+  ],
+  "visualStyles": [
+    "performance",
+    "narrative",
+    "abstract",
+    "choreography",
+    "vfx-heavy",
+    "one-take",
+    "split-screen",
+    "animation"
+  ],
+  "shotTypes": [
+    {
+      "type": "performance-wide",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "performance-closeup",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "concept-shot",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "choreography",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "vfx-sequence",
+      "purpose": "development",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "artist-portrait",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 90
+      }
+    },
+    {
+      "type": "chorus-spectacle",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "bridge-intimacy",
+      "purpose": "development",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 180
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 5,
+    "cutawayOpportunities": [
+      "instrument-detail",
+      "lyric-visual",
+      "artist-expression",
+      "crowd-energy",
+      "location-mood",
+      "lighting-play"
+    ],
+    "missingCoverageWarning": false
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "benefits",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "cut",
+      "wipe",
+      "slide",
+      "push"
+    ],
+    "avoid": [
+      "dissolve",
+      "fade",
+      "wipe",
+      "zoom",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 2,
+  "maximumSceneSeconds": 5,
+  "cutDensityRange": {
+    "minCutsPerMinute": 30,
+    "maxCutsPerMinute": 120
+  },
+  "rhythmProfile": {
+    "type": "music-driven",
+    "beatSyncPreference": "every-cut",
+    "antiBeatMoments": [
+      {
+        "purpose": "bridge",
+        "reason": "Dynamic contrast"
+      },
+      {
+        "purpose": "emotional-peak",
+        "reason": "Lyric impact"
+      },
+      {
+        "purpose": "breakdown",
+        "reason": "Space"
+      }
+    ]
+  },
+  "musicRole": "driver",
+  "energyCurveShape": "ramp-up",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 5,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "breakdown",
+      "minDurationFrames": 30,
+      "placement": "transition"
+    },
+    {
+      "purpose": "bridge-entry",
+      "minDurationFrames": 15,
+      "placement": "transition"
+    },
+    {
+      "purpose": "final-hold",
+      "minDurationFrames": 30,
+      "placement": "ending"
+    }
+  ],
+  "duckingRules": {
+    "enabled": false,
+    "depthDb": 0,
+    "attackFrames": 0,
+    "releaseFrames": 0,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "social-vertical",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-word",
+    "animationStyle": "scale-pop",
+    "maxWordsPerFrame": 4
+  },
+  "titleStyle": {
+    "style": "artist-branded",
+    "animation": "glitch-reveal",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "lyric-sync",
+    "animation": "fade-slide",
+    "background": "none",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "creative-shift",
+    "lutCategory": "music-video-stylized",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "performance-footage",
+      "description": "Artist/band performance (multi-cam, multiple takes)",
+      "minCount": 1,
+      "tags": [
+        "performance",
+        "multicam",
+        "multiple-takes",
+        "lip-sync",
+        "4k"
+      ]
+    },
+    {
+      "type": "concept-footage",
+      "description": "Narrative/abstract/concept visuals per treatment",
+      "minCount": 20,
+      "tags": [
+        "concept",
+        "narrative",
+        "abstract",
+        "treatment",
+        "styled",
+        "cinematic"
+      ]
+    },
+    {
+      "type": "choreography-footage",
+      "description": "Dance/choreography rehearsals and takes",
+      "minCount": 10,
+      "tags": [
+        "choreography",
+        "dance",
+        "rehearsal",
+        "takes",
+        "formation"
+      ]
+    },
+    {
+      "type": "vfx-plates",
+      "description": "VFX elements, green screen, tracking data",
+      "minCount": 10,
+      "tags": [
+        "vfx",
+        "green-screen",
+        "tracking",
+        "plates",
+        "elements"
+      ]
+    },
+    {
+      "type": "audio-master",
+      "description": "Final mastered track + stems (vocals, instrumental)",
+      "minCount": 1,
+      "tags": [
+        "audio",
+        "master",
+        "stems",
+        "vocals",
+        "instrumental",
+        "click"
+      ]
+    },
+    {
+      "type": "lyrics-timed",
+      "description": "Time-coded lyrics for sync",
+      "minCount": 1,
+      "tags": [
+        "lyrics",
+        "timecoded",
+        "sync",
+        "lrc",
+        "srt"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:3"
+  ],
+  "platformOverrides": {
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 480,
+      "captionStyle": "lyric-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "vevo": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 480,
+      "captionStyle": "lyric-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 5,
+        "bottomPercent": 8,
+        "leftPercent": 3,
+        "rightPercent": 3
+      }
+    },
+    "tiktok": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "reels": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram": {
+      "aspectRatio": "1:1",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 10,
+        "bottomPercent": 15,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-lip-sync",
+      "description": "Performance lip-sync accurate throughout",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-beat-sync",
+      "description": "Cuts/edit points sync to musical beats",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-lyric-sync",
+      "description": "Lyric captions frame-accurate to vocals",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-master-audio",
+      "description": "Final master used (not demo/rough mix)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-aspect-deliverables",
+      "description": "All required aspect ratios delivered",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-beat-anchors",
+      "description": "Section boundaries land on AudioAnalysis downbeats within tolerance",
+      "severity": "error",
+      "detector": "validate-inspection"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "neutral",
+      "useWhen": [
+        "performance continuity"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "preferred",
+      "useWhen": [
+        "visual-rhyme",
+        "lyric-visual",
+        "concept-echo",
+        "performance-to-concept"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "performance phrases — breaks lip-sync and musical phrasing"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "audio-leads-visual",
+        "vocal-entry",
+        "instrument-drop",
+        "section-transition"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-holds",
+        "tail-ring",
+        "performance-continues",
+        "concept-linger"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "preferred",
+      "useWhen": [
+        "performance-narrative",
+        "band-members",
+        "past-present",
+        "dual-story"
+      ],
+      "avoidWhen": [
+        "single-thread"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "split-screen",
+        "multi-location",
+        "dual-narrative"
+      ],
+      "avoidWhen": [
+        "single-story"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "chorus-energy",
+        "bridge-build",
+        "concept-cascade",
+        "broll-sequence"
+      ],
+      "avoidWhen": [
+        "verse-intimacy",
+        "bridge-space"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "all-sections",
+        "beat-grid",
+        "subdivision",
+        "polyrhythm"
+      ],
+      "avoidWhen": []
+    },
+    "continuity-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "narrative-sequence",
+        "performance-flow",
+        "one-take-feel"
+      ],
+      "avoidWhen": [
+        "abstract",
+        "non-linear",
+        "montage-heavy"
+      ]
+    },
+    "reaction-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "band-interaction",
+        "crowd-reaction",
+        "artist-emotion",
+        "duet"
+      ],
+      "avoidWhen": [
+        "solo-artist",
+        "abstract"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "location-reveal",
+        "concept-world",
+        "scale",
+        "intro"
+      ],
+      "avoidWhen": [
+        "immediate-performance",
+        "abstract"
+      ]
+    },
+    "shot-reverse-shot": {
+      "preference": "neutral",
+      "useWhen": [
+        "duet",
+        "band-interaction",
+        "call-response",
+        "artist-crowd"
+      ],
+      "avoidWhen": [
+        "solo",
+        "abstract",
+        "narrative"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "hook-returns",
+        "visual-motif",
+        "lyric-echo",
+        "intro-outro"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "bridge-build",
+        "drop-anticipation",
+        "narrative-cliffhanger"
+      ],
+      "avoidWhen": [
+        "release",
+        "chorus",
+        "celebration"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "immediate-hook",
+        "chorus-first",
+        "visual-statement",
+        "artist-reveal"
+      ],
+      "avoidWhen": [
+        "slow-build",
+        "narrative-setup"
+      ]
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-to-chorus",
+        "visual-promise",
+        "concept-delivery"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "required",
+      "useWhen": [
+        "into drops and choreography peaks"
+      ],
+      "avoidWhen": [
+        "lip-sync phrases"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "chorus spectacle cutting"
+      ],
+      "avoidWhen": []
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "bridge",
+        "breakdown",
+        "final-lyric",
+        "vulnerable-moment",
+        "strip-back"
+      ],
+      "avoidWhen": [
+        "high-energy",
+        "chorus",
+        "dance"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "preferred",
+      "useWhen": [
+        "breakdown",
+        "pre-drop",
+        "bridge",
+        "final-note",
+        "artist-breath"
+      ],
+      "avoidWhen": [
+        "continuous-energy"
+      ]
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "performance-angles",
+        "band-coverage",
+        "wide-tight",
+        "instrument-focus"
+      ],
+      "avoidWhen": [
+        "single-camera",
+        "one-take-concept"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": true,
+    "memoryIntensive": true,
+    "externalTools": [
+      "davinci-resolve",
+      "after-effects",
+      "vfx-pipeline",
+      "choreography-rehearsal",
+      "multi-cam-sync"
+    ],
+    "notes": "Beat-accurate editing essential. Multi-cam performance sync. Lip-sync QC. VFX pipeline integration. Multiple aspect ratio deliverables. Lyric sync (LRC/SRT). Master audio only. Artist approval. Label delivery specs. Fast turnaround common. Color grade per artist brand."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Make the song watchable: performance + concept in lockstep",
+      "Cut on musical structure so every section feels intentional",
+      "Leave indelible visual motifs tied to lyrical hooks"
+    ],
+    "audience": "Fans and discovery viewers arriving via the track",
+    "storytellingApproach": "Song-structure-driven: intro world → verse performance/concept → chorus spectacle → bridge variation → final chorus payoff. The edit map is the song map.",
+    "emotionalProgression": "Groove establishment → build → chorus release → breakdown intimacy → final payoff",
+    "visualReferences": [
+      "performance-led pop videos",
+      "conceptual one-take music films",
+      "choreography-driven vanguard videos"
+    ],
+    "mistakesToAvoid": [
+      "Lip-sync drift that breaks performance believability",
+      "Cutting lyrical keywords off-beat",
+      "Concept imagery that ignores the song's actual sections"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 master cut to AudioAnalysis sections/beats; performance and concept Sequences interleaved per song section from the EditorialPlan.",
+    "sequenceOrganization": "Section Sequences (intro/verse/pre-chorus/chorus/bridge/final-chorus) with downbeat-locked boundaries; repeated chorus visuals vary by escalation.",
+    "reusableComponents": [
+      "BeatZoom (punch-in on downbeat)",
+      "LyricSuper (hook-line type in rhythm)",
+      "MotifReturn (recurring visual motif shots)"
+    ],
+    "timingStrategy": "Downbeat-locked cuts (tolerance ≤2 frames at anchors); intentional off-beat cuts reserved for bridge tension and documented in rationale.",
+    "typography": "Lyric supers only on hook lines, rhythm-synced; artist/title end card.",
+    "transitions": "Match cuts on visual rhymes at section boundaries; hard cuts on drops.",
+    "animation": "Speed ramps into drops, whip transitions on section changes — movement serves musical accents.",
+    "audioIntegration": "Master track is the timeline authority; performance audio replaced by master (lip-sync verified), loudness to delivery profile.",
+    "responsiveLayout": "Performer face center-safe; vertical derivative recenters choreography, never crops feet/head blindly.",
+    "renderingConsiderations": "Render at song-native fps (24/25/30 as shot); preserve motion blur on choreography — no frame blending."
+  }
+}

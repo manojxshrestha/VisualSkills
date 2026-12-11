@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/internal-comms",
+  "displayName": "Internal Communications & Leadership Updates",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": ["transparent", "direct", "inclusive", "motivating", "trust-building"],
+  "visualLanguage": {
+    "composition": "speaker-centered",
+    "framing": "medium-closeup-direct",
+    "colourPalette": "brand-professional",
+    "lightingApproach": "studio-even"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 3, "type": "direct-address" },
+    "informationDensity": "high",
+    "credibilitySignals": ["leadership-presence", "data-transparency", "specifics-over-generics", "follow-through"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9", "9:16"],
+    "safeZoneMargins": { "topPercent": 8, "bottomPercent": 12, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 30, "maxSeconds": 600, "optimalSeconds": 180 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "feature-benefit",
+      "weight": 0.8,
+      "beats": [
+        { "id": "opening", "purpose": "hook", "targetShare": 0.05, "minSeconds": 3, "maxSeconds": 10, "requiredTechniques": ["cold-open"], "prohibitedTechniques": [] },
+        { "id": "context", "purpose": "setup", "targetShare": 0.15, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["continuity-editing", "establishing-shot"], "prohibitedTechniques": [] },
+        { "id": "updates", "purpose": "demo", "targetShare": 0.5, "minSeconds": 30, "maxSeconds": 240, "requiredTechniques": ["continuity-editing", "j-cut", "l-cut", "montage"], "prohibitedTechniques": ["jump-cut"] },
+        { "id": "implications", "purpose": "benefits", "targetShare": 0.15, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["emotional-pause", "callback"], "prohibitedTechniques": [] },
+        { "id": "next-steps", "purpose": "cta", "targetShare": 0.1, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["strategic-silence", "kinetic-text"], "prohibitedTechniques": [] },
+        { "id": "close", "purpose": "brand-close", "targetShare": 0.05, "minSeconds": 3, "maxSeconds": 10, "requiredTechniques": ["emotional-pause"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["hook", "context", "update", "implications", "next-steps", "close"],
+  "hookTypes": ["direct-address", "key-metric", "milestone", "challenge-acknowledged"],
+  "ctaStyles": ["read-memo", "attend-session", "provide-feedback", "take-action", "ask-questions"],
+  "visualStyles": ["direct-to-camera", "data-visualization", "screen-share", "whiteboard", "team-shots"],
+  "shotTypes": [
+    { "type": "leader-direct", "purpose": "hook", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 300, "optimalFrames": 180 } },
+    { "type": "data-graphic", "purpose": "update", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "screen-recording", "purpose": "update", "required": false, "durationGuidance": { "minFrames": 60, "maxFrames": 300, "optimalFrames": 120 } },
+    { "type": "team-broll", "purpose": "context", "required": false, "durationGuidance": { "minFrames": 30, "maxFrames": 120, "optimalFrames": 60 } },
+    { "type": "next-steps-graphic", "purpose": "next-steps", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "brand-close", "purpose": "close", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 45 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": false,
+    "heroShotRequired": true,
+    "detailCoverageMin": 3,
+    "cutawayOpportunities": ["dashboard", "document", "workspace", "team-meeting", "customer-feedback"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["slide", "fade", "match"],
+    "avoid": ["wipe", "push", "zoom", "dissolve", "jump-cut"]
+  },
+  "averageSceneSeconds": 15,
+  "maximumSceneSeconds": 45,
+  "cutDensityRange": { "minCutsPerMinute": 4, "maxCutsPerMinute": 12 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "key-announcement", "reason": "Let important news land" },
+      { "purpose": "data-point", "reason": "Comprehension over rhythm" },
+      { "purpose": "cta", "reason": "Clear action items" }
+    ]
+  },
+  "musicRole": "sparse-or-none",
+  "energyCurveShape": "flat",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 15, "placement": "pre-hook" },
+    { "purpose": "absorption", "minDurationFrames": 30, "placement": "transition" },
+    { "purpose": "pre-cta", "minDurationFrames": 15, "placement": "pre-cta" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 20, "attackFrames": 5, "releaseFrames": 10, "onlyDuringDialogue": true },
+  "motionIdentityRef": "ui-clean",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 10
+  },
+  "titleStyle": {
+    "style": "branded-lockup",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "corporate-clean",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    { "type": "leader-footage", "description": "Leadership speaking to camera", "minCount": 1, "tags": ["leader", "executive", "direct-address"] },
+    { "type": "data-assets", "description": "Charts, metrics, KPIs, dashboards", "minCount": 5, "tags": ["data", "metrics", "charts"] },
+    { "type": "screen-recordings", "description": "Tool demos, process walkthroughs (optional)", "minCount": 0, "tags": ["screen", "demo", "walkthrough"] },
+    { "type": "brand-assets", "description": "Logo, lower thirds, templates", "minCount": 1, "tags": ["brand", "graphics", "templates"] }
+  ],
+  "deliveryAspects": ["16:9", "9:16"],
+  "platformOverrides": {
+    "intranet": { "aspectRatio": "16:9", "maxDurationSeconds": 600, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "slack-teams": { "aspectRatio": "16:9", "maxDurationSeconds": 300, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 12, "leftPercent": 5, "rightPercent": 5 } },
+    "mobile-app": { "aspectRatio": "9:16", "maxDurationSeconds": 180, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-leader-authentic", "description": "Leadership comes across as genuine and accessible", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-data-accurate", "description": "All metrics and data points verified", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-action-items-clear", "description": "Next steps are specific and actionable", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-tone-appropriate", "description": "Tone matches message gravity (celebration vs challenge)", "severity": "warning", "detector": "manual-review" },
+    { "checkId": "qa-accessibility", "description": "Captions accurate, visuals described", "severity": "error", "detector": "validate-production" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["leader-segments", "topic-transitions"], "avoidWhen": [] },
+    "match-cut": { "preference": "preferred", "useWhen": ["data-to-speaker", "visual-echo"], "avoidWhen": [] },
+    "jump-cut": { "preference": "avoid", "useWhen": [], "avoidWhen": ["trust-building", "continuous-thought"] },
+    "j-cut": { "preference": "required", "useWhen": ["voiceover-leads-visual", "data-explanation"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["visual-holds-under-audio", "graphic-dwell"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-speaker"] },
+    "parallel-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-thread"] },
+    "montage": { "preference": "preferred", "useWhen": ["initiative-cascade", "team-highlights", "milestone-review"], "avoidWhen": ["deep-dive"] },
+    "rhythmic-editing": { "preference": "avoid", "useWhen": [], "avoidWhen": ["dialogue-led", "comprehension"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["speaker-continuity", "argument-flow"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["single-speaker-format"] },
+    "establishing-shot": { "preference": "neutral", "useWhen": ["office-context", "team-environment"], "avoidWhen": ["remote-leader"] },
+    "shot-reverse-shot": { "preference": "avoid", "useWhen": [], "avoidWhen": ["non-dialogue"] },
+    "callback": { "preference": "preferred", "useWhen": ["opening-theme-return", "priority-echo"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "avoid", "useWhen": [], "avoidWhen": ["transparent-comms"] },
+    "cold-open": { "preference": "required", "useWhen": ["direct-address-hook"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["hook-to-context"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "avoid", "useWhen": [], "avoidWhen": ["comprehension-pacing"] },
+    "beat-synced-montage": { "preference": "avoid", "useWhen": [], "avoidWhen": ["dialogue-led"] },
+    "emotional-pause": { "preference": "preferred", "useWhen": ["key-announcement", "recognition", "challenge-acknowledged", "cta"], "avoidWhen": ["continuous-update"] },
+    "strategic-silence": { "preference": "preferred", "useWhen": ["pre-key-point", "post-announcement", "transition"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "preferred", "useWhen": ["multi-angle-leader", "leader-and-slides"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": false,
+    "externalTools": ["ffmpeg", "teleprompter"],
+    "notes": "Teleprompter essential for scripted leadership messages. Quick turnaround often needed. Data accuracy paramount. Accessibility compliance required."
+  }
+}

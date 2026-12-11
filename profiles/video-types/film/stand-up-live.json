@@ -1,0 +1,793 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "film/stand-up-live",
+  "displayName": "Stand-Up Comedy & Live Performance Specials",
+  "categoryId": "film",
+  "phase": 8,
+  "toneValues": [
+    "authentic",
+    "intimate",
+    "comedic-timing",
+    "audience-connection",
+    "raw-energy"
+  ],
+  "visualLanguage": {
+    "composition": "performer-centered",
+    "framing": "comedy-club-classic",
+    "colourPalette": "warm-venue",
+    "lightingApproach": "spotlight-motivated"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 10,
+      "type": "joke-hook"
+    },
+    "informationDensity": "low",
+    "credibilitySignals": [
+      "live-audience",
+      "uninterrupted-sets",
+      "crowd-work",
+      "genuine-reactions",
+      "venue-atmosphere"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "4:3"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 10,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 1800,
+      "maxSeconds": 7200,
+      "optimalSeconds": 3600
+    },
+    "captionRequirements": {
+      "required": true,
+      "style": "caption-sync",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.95,
+      "beats": [
+        {
+          "id": "opening",
+          "purpose": "hook",
+          "targetShare": 0.05,
+          "minSeconds": 15,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "cold-open",
+            "establishing-shot",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "set",
+          "purpose": "demo",
+          "targetShare": 0.85,
+          "minSeconds": 1500,
+          "maxSeconds": 6000,
+          "requiredTechniques": [
+            "continuity-editing",
+            "shot-reverse-shot",
+            "j-cut",
+            "l-cut",
+            "reaction-shot",
+            "multicam-edit"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp",
+            "montage",
+            "cross-cutting"
+          ]
+        },
+        {
+          "id": "closer",
+          "purpose": "climax",
+          "targetShare": 0.05,
+          "minSeconds": 60,
+          "maxSeconds": 180,
+          "requiredTechniques": [
+            "continuity-editing",
+            "emotional-pause",
+            "callback",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "credits",
+          "purpose": "brand-close",
+          "targetShare": 0.05,
+          "minSeconds": 30,
+          "maxSeconds": 90,
+          "requiredTechniques": [
+            "straight-cut",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "callback-peak",
+          "purpose": "climax",
+          "targetShare": 0.15,
+          "minSeconds": 3,
+          "maxSeconds": 8,
+          "requiredTechniques": [
+            "callback",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "opening",
+    "demo",
+    "close",
+    "brand-close"
+  ],
+  "hookTypes": [
+    "joke-hook",
+    "crowd-work",
+    "observational",
+    "personal-story",
+    "topical"
+  ],
+  "ctaStyles": [
+    "tour-dates",
+    "special-streaming",
+    "merch",
+    "subscribe",
+    "patreon",
+    "album"
+  ],
+  "visualStyles": [
+    "wide-venue",
+    "performer-closeup",
+    "audience-reaction",
+    "two-shot-crowd-work",
+    "pov-stage",
+    "venue-atmosphere"
+  ],
+  "shotTypes": [
+    {
+      "type": "venue-establishing",
+      "purpose": "opening",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "performer-wide",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "performer-closeup",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "audience-reaction",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "crowd-work-two-shot",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "closer-wide",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "credits-sequence",
+      "purpose": "brand-close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "performer-single",
+      "purpose": "demo",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 300,
+        "maxFrames": 1200,
+        "optimalFrames": 600
+      }
+    },
+    {
+      "type": "crowd-reaction",
+      "purpose": "benefits",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 60,
+        "maxFrames": 180,
+        "optimalFrames": 105
+      }
+    },
+    {
+      "type": "callback-wide",
+      "purpose": "climax",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 180
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 3,
+    "cutawayOpportunities": [
+      "audience-laugh",
+      "performer-timing",
+      "venue-detail",
+      "lighting-cue",
+      "mic-technique"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "cut",
+      "dissolve"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom",
+      "cut",
+      "match",
+      "dissolve",
+      "fade"
+    ]
+  },
+  "averageSceneSeconds": 30,
+  "maximumSceneSeconds": 120,
+  "cutDensityRange": {
+    "minCutsPerMinute": 1,
+    "maxCutsPerMinute": 4
+  },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "joke-boundary",
+    "antiBeatMoments": [
+      {
+        "purpose": "punchline",
+        "reason": "Timing"
+      },
+      {
+        "purpose": "crowd-work",
+        "reason": "Interaction"
+      },
+      {
+        "purpose": "silence-for-laugh",
+        "reason": "Space"
+      }
+    ]
+  },
+  "musicRole": "none",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 30,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "punchline-space",
+      "minDurationFrames": 30,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "crowd-work-listen",
+      "minDurationFrames": 60,
+      "placement": "transition"
+    },
+    {
+      "purpose": "closer-landing",
+      "minDurationFrames": 60,
+      "placement": "ending"
+    }
+  ],
+  "duckingRules": {
+    "enabled": false,
+    "depthDb": 0,
+    "attackFrames": 0,
+    "releaseFrames": 0,
+    "onlyDuringDialogue": false
+  },
+  "motionIdentityRef": "corporate-brand",
+  "kineticTypographyRules": {
+    "enabled": false,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "special-branded",
+    "animation": "fade",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "minimal",
+    "animation": "fade",
+    "background": "none",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "cross-dissolve",
+    "lutCategory": "comedy-warm",
+    "allowCreativeShift": false
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "multicam-footage",
+      "description": "3+ cameras (wide, performer closeup, audience, crowd-work)",
+      "minCount": 3,
+      "tags": [
+        "multicam",
+        "wide",
+        "closeup",
+        "audience",
+        "crowd-work",
+        "4k"
+      ]
+    },
+    {
+      "type": "audio-stems",
+      "description": "Performer mic, audience mics, board mix, ambient",
+      "minCount": 4,
+      "tags": [
+        "audio",
+        "mic",
+        "audience",
+        "board",
+        "ambient",
+        "clean"
+      ]
+    },
+    {
+      "type": "venue-assets",
+      "description": "Venue branding, signage, marquee, step-and-repeat",
+      "minCount": 5,
+      "tags": [
+        "venue",
+        "branding",
+        "signage",
+        "marquee",
+        "step-repeat"
+      ]
+    },
+    {
+      "type": "intro-outro-assets",
+      "description": "Opening animation, credits, bumper music",
+      "minCount": 1,
+      "tags": [
+        "intro",
+        "outro",
+        "credits",
+        "music",
+        "animation",
+        "branded"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "4:3"
+  ],
+  "platformOverrides": {
+    "netflix": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 7200,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "hbo": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 7200,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "youtube": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 7200,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 12,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "comedy-central": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 3600,
+      "captionStyle": "caption-sync",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-audio-sync",
+      "description": "All cameras perfectly synced to board mix",
+      "severity": "error",
+      "detector": "validate-sync"
+    },
+    {
+      "checkId": "qa-laugh-track",
+      "description": "No artificial laugh track; genuine audience only",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-timing-preserved",
+      "description": "Comedic timing preserved (no jump cuts in bits)",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-crowd-audio",
+      "description": "Audience reactions captured clearly",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-uncut-sets",
+      "description": "Full sets available as bonus/uninterrupted",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-punchline-integrity",
+      "description": "No cut lands inside a setup; punchline + laugh tail intact",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-camera-sync",
+      "description": "Multicam angles lip-sync throughout the set",
+      "severity": "error",
+      "detector": "validate-sync"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "camera-switches",
+        "performer-audience",
+        "crowd-work",
+        "bit-transitions"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "live-continuity",
+        "no-metaphor",
+        "real-time"
+      ]
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "timing-critical",
+        "live-feel",
+        "audience-trust"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "audience-audio-leads",
+        "next-bit-audio",
+        "laughter-bridge",
+        "crowd-work-audio"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "performer-holds",
+        "laughter-continues",
+        "reaction-linger",
+        "bit-lands"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-performer",
+        "linear-set",
+        "real-time"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "single-narrative",
+        "live-event"
+      ]
+    },
+    "montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "stand-up",
+        "timing",
+        "live-flow"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "comedic-timing",
+        "variable",
+        "no-beat"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "required",
+      "useWhen": [
+        "set-flow",
+        "bit-sequence",
+        "arc-progression",
+        "venue-continuity"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "punchline laugh peaks"
+      ],
+      "avoidWhen": [
+        "during setups"
+      ]
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "venue-reveal",
+        "top-of-set",
+        "return-from-break",
+        "closer"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "required",
+      "useWhen": [
+        "crowd-work",
+        "performer-audience",
+        "two-person-bit",
+        "heckler"
+      ],
+      "avoidWhen": [
+        "monologue",
+        "solo-bit"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "running-gag",
+        "opener-returns",
+        "closer-echo",
+        "theme-resolution"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "comedy",
+        "release",
+        "laughter"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "strongest-bit-first",
+        "crowd-work-open",
+        "topical-hook",
+        "venue-energy"
+      ],
+      "avoidWhen": [
+        "slow-build",
+        "storyteller"
+      ]
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "setup-payoff",
+        "callback-landing",
+        "theme-resolution"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "performed material — timing is sacred"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "no-music",
+        "live-comedy",
+        "variable-timing"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "preferred",
+      "useWhen": [
+        "vulnerable-moment",
+        "serious-turn",
+        "crowd-connection",
+        "closer"
+      ],
+      "avoidWhen": [
+        "rapid-fire",
+        "one-liners"
+      ]
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "punchline-space",
+        "crowd-work-listen",
+        "tension-build",
+        "closer-landing"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "live performance coverage"
+      ],
+      "avoidWhen": []
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "davinci-resolve",
+      "multi-cam-sync",
+      "audio-post",
+      "caption-editor"
+    ],
+    "notes": "Multi-cam sync critical (timecode + audio). Audience mic placement. Performer mic isolation. No laugh track. Long duration. Minimal cuts - let bits breathe. Captions for accessibility. Venue contracts. Performer approval. Tour branding."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Preserve joke timing exactly as performed — pauses are content",
+      "Keep the performer readable from every seat in frame",
+      "Let audience laughter breathe without stepping on punchlines"
+    ],
+    "audience": "Live room and streaming viewers judging timing and presence",
+    "storytellingApproach": "Performance-led capture: wide establishing → performer singles → reaction two-shots at punchlines → crowd wide at peaks. The set's rhythm (setup/pause/punch/laugh) is the edit rhythm.",
+    "emotionalProgression": "Warm-up recognition → escalating laughs → callback peak → appreciative close",
+    "visualReferences": [
+      "broadcast stand-up specials",
+      "club performance multicam edits",
+      "arena comedy capture formats"
+    ],
+    "mistakesToAvoid": [
+      "Cutting away before the laugh lands",
+      "Zooming during punchlines (steals the beat)",
+      "Crowd reaction shots that mock or expose audience members"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 multicam Composition (wide/single/reaction angles) switched by the EditorialPlan's performance segments; titles minimal.",
+    "sequenceOrganization": "Bit Sequences aligned to joke boundaries from AudioAnalysis laughter/dialogue segments; reaction cuts scheduled after punchlines, never during setups.",
+    "reusableComponents": [
+      "PerformerSingle (slow push-in)",
+      "CrowdReaction (laugh peak wide)",
+      "BitTitle (segment name card)",
+      "CallbackEcho (visual rhyme to earlier bit)"
+    ],
+    "timingStrategy": "Laugh-peak holds ≥1.5s after punchlines; no cut may land inside a setup beat; applause tails preserved.",
+    "typography": "Minimal: show title + performer name only; no supers over the performer's face.",
+    "transitions": "Straight cuts on laugh peaks; applause-baked transitions between bits.",
+    "animation": "Static singles with imperceptible push-ins only; crowd shots locked or slow drift.",
+    "audioIntegration": "Live room mix primary (performer mic + crowd); laughter never ducked under music; music only in/out.",
+    "responsiveLayout": "Performer face upper-third safe; reaction wides survive 9:16 derivative center crops.",
+    "renderingConsiderations": "Multicam sync by timecode/clap in MediaIndex; render at capture fps to preserve performance cadence."
+  }
+}

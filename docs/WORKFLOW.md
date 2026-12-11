@@ -157,6 +157,23 @@ flowchart TD
     S2 -.->|"blocked"| STOP
 ```
 
+## Deterministic CLI pipeline (Phases 1–4.1)
+
+Alongside the nine prompt stages, the deterministic CLI
+(`node scripts/cli/index.mjs`) implements the machine-checked core:
+`brief create` → `claims create` → `analyze probe/scenes/audio` →
+`genre list/validate/resolve` → genre-driven `editorial create` →
+`editorial resolve` → `qa run` (evidence-based readiness gate, Phase 5; `qa freshness` detects stale reports (media bytes included, schema 1.1) → render `inspect run` (Stage 08 three-level inspection) → `revision plan/feedback/check` (bounded revision loop, default pass limit 2); `hardware detect|verify|profile|benchmark` reports verified acceleration backends with recorded CPU fallback (Phase 7); all 35 genre profiles are production-complete and strict-validated (Phase 8)), with every artefact registered in
+`production-manifest.json`. Editorial assembly consumes the production
+IntakeBrief/ClaimsRegister schemas, requires an explicit registered
+`--genre-id` (which shapes narrative beats, techniques, pacing,
+transitions, motion and CTA), joins audio analysis to its MediaIndex asset
+by ID + SHA-256, and cross-validates the plan before writing it. See
+`docs/USAGE.md` §15 for the command sequence and Phase 4.1 completion report
+for the integration remediation record. Phase 5 (QA aggregation) is not
+yet implemented; QA validators currently run via `scripts/qa/index.mjs`
+against the prompt-workflow artefacts.
+
 ## The nine stages, in plain words
 
 Before stage 1, the assistant checks what tools, files, and skills are

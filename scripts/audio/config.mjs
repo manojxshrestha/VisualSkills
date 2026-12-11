@@ -328,6 +328,27 @@ function resolveDeliveryProfile(value) {
 }
 
 /**
+ * Validate the optional executionProfile field (Phase 7 hardware-aware
+ * execution). Absent/null means "auto" downstream; the loader never
+ * invents a value beyond recording absence as null.
+ * @param {unknown} value config.executionProfile (may be undefined).
+ * @returns {string|null} "auto" | "cpu" | "gpu" | null
+ */
+export const VALID_EXECUTION_PROFILES = ["auto", "cpu", "gpu"];
+function resolveExecutionProfile(value) {
+  if (value === undefined || value === null) {
+    return null;
+  }
+  if (!VALID_EXECUTION_PROFILES.includes(value)) {
+    throw new VisualSkillsConfigError(
+      "CONFIG_FIELD_INVALID",
+      `"executionProfile" must be one of ${VALID_EXECUTION_PROFILES.join(", ")} when present in ${CONFIG_FILENAME}; got ${JSON.stringify(value)}.`
+    );
+  }
+  return value;
+}
+
+/**
  * Load, validate and resolve the VisualSkills configuration for a consumer project.
  *
  * Reads `<projectRoot>/visualskills.config.json`, resolves its directory and
@@ -384,6 +405,7 @@ export function loadVisualSkillsConfig(projectRoot = process.cwd()) {
   const publicAssetsDir = resolveRequiredDir(config, "publicAssetsDir", absoluteRoot);
 
   const deliveryProfile = resolveDeliveryProfile(config.deliveryProfile);
+  const executionProfile = resolveExecutionProfile(config.executionProfile);
 
   const { available, unavailable } = resolveAudioSources(config, absoluteRoot);
 
@@ -397,6 +419,7 @@ export function loadVisualSkillsConfig(projectRoot = process.cwd()) {
     catalogDir,
     publicAssetsDir,
     deliveryProfile,
+    executionProfile,
     audioSources: available,
     unavailableAudioSources: unavailable,
     raw: config

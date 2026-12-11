@@ -13,7 +13,7 @@ import { readFile } from "node:fs/promises";
 
 export const FFMPEG_UTILS_VERSION = "1.0";
 
-const DEFAULT_TIMEOUT_MS = 30000;
+export const DEFAULT_TIMEOUT_MS = 30000;
 
 /**
  * Run a command with timeout and capture stdout/stderr.
@@ -22,7 +22,7 @@ const DEFAULT_TIMEOUT_MS = 30000;
  * @param {Object} options
  * @returns {Promise<{ stdout: string, stderr: string, exitCode: number }>}
  */
-function runCommand(command, args, { timeout = DEFAULT_TIMEOUT_MS } = {}) {
+export function runCommand(command, args, { timeout = DEFAULT_TIMEOUT_MS } = {}) {
   return new Promise((resolve, reject) => {
     let stdout = "";
     let stderr = "";

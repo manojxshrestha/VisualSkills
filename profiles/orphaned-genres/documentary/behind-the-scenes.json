@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "documentary/behind-the-scenes",
+  "displayName": "Behind-the-Scenes & Making-Of",
+  "categoryId": "documentary",
+  "phase": 8,
+  "toneValues": ["revealing", "craft-focused", "collaborative", "authentic", "appreciation-building"],
+  "visualLanguage": {
+    "composition": "process-revealing",
+    "framing": "fly-on-wall",
+    "colourPalette": "production-authentic",
+    "lightingApproach": "practical-mixed"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": { "withinSeconds": 5, "type": "process-tease" },
+    "informationDensity": "moderate",
+    "credibilitySignals": ["real-crew", "real-challenges", "technical-detail", "creative-decisions", "final-result-context"]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": ["16:9", "9:16", "1:1"],
+    "safeZoneMargins": { "topPercent": 10, "bottomPercent": 12, "leftPercent": 5, "rightPercent": 5 },
+    "durationExpectations": { "minSeconds": 120, "maxSeconds": 1800, "optimalSeconds": 600 },
+    "captionRequirements": { "required": true, "style": "caption-sync", "syncToleranceFrames": 2 }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.6,
+      "beats": [
+        { "id": "tease", "purpose": "hook", "targetShare": 0.05, "minSeconds": 5, "maxSeconds": 15, "requiredTechniques": ["cold-open", "hook-payoff"], "prohibitedTechniques": [] },
+        { "id": "concept", "purpose": "setup", "targetShare": 0.1, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["continuity-editing", "montage", "match-cut"], "prohibitedTechniques": [] },
+        { "id": "prep", "purpose": "problem", "targetShare": 0.15, "minSeconds": 30, "maxSeconds": 90, "requiredTechniques": ["continuity-editing", "verite", "reaction-shot"], "prohibitedTechniques": [] },
+        { "id": "production", "purpose": "demo", "targetShare": 0.35, "minSeconds": 60, "maxSeconds": 300, "requiredTechniques": ["continuity-editing", "j-cut", "l-cut", "montage", "cross-cutting"], "prohibitedTechniques": ["jump-cut"] },
+        { "id": "challenges", "purpose": "climax", "targetShare": 0.15, "minSeconds": 20, "maxSeconds": 60, "requiredTechniques": ["emotional-pause", "verite", "callback"], "prohibitedTechniques": [] },
+        { "id": "result", "purpose": "solution", "targetShare": 0.1, "minSeconds": 15, "maxSeconds": 45, "requiredTechniques": ["match-cut", "emotional-pause", "straight-cut"], "prohibitedTechniques": [] },
+        { "id": "reflection", "purpose": "reinforce", "targetShare": 0.05, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["callback", "strategic-silence"], "prohibitedTechniques": [] },
+        { "id": "credits", "purpose": "brand-close", "targetShare": 0.05, "minSeconds": 10, "maxSeconds": 30, "requiredTechniques": ["straight-cut", "callback"], "prohibitedTechniques": [] }
+      ]
+    }
+  ],
+  "scenePurposeValues": ["tease", "concept", "prep", "production", "challenges", "result", "reflection", "credits"],
+  "hookTypes": ["process-tease", "final-result-glimpse", "challenge-preview", "scale-reveal", "craft-detail"],
+  "ctaStyles": ["watch-final", "read-interview", "support-creators", "behind-scenes-series", "technical-breakdown"],
+  "visualStyles": ["fly-on-wall", "technical-closeup", "crew-interaction", "gear-focus", "timelapse", "split-screen-process-result"],
+  "shotTypes": [
+    { "type": "final-result-tease", "purpose": "tease", "required": true, "durationGuidance": { "minFrames": 30, "maxFrames": 90, "optimalFrames": 60 } },
+    { "type": "concept-art", "purpose": "concept", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "prep-footage", "purpose": "prep", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "production-verite", "purpose": "production", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "crew-interview", "purpose": "production", "required": true, "durationGuidance": { "minFrames": 0, "maxFrames": 0, "optimalFrames": 0 } },
+    { "type": "technical-detail", "purpose": "production", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "challenge-moment", "purpose": "challenges", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "process-result-split", "purpose": "result", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } },
+    { "type": "crew-reflection", "purpose": "reflection", "required": true, "durationGuidance": { "minFrames": 60, "maxFrames": 180, "optimalFrames": 90 } }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": false,
+    "detailCoverageMin": 8,
+    "cutawayOpportunities": ["gear-detail", "software-screen", "sketch-to-final", "lighting-setup", "sound-capture", "direction-moment"],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": ["match", "dissolve", "j-cut", "l-cut", "slide"],
+    "avoid": ["wipe", "push", "zoom", "fade", "jump-cut", "speed-ramp"]
+  },
+  "averageSceneSeconds": 10,
+  "maximumSceneSeconds": 30,
+  "cutDensityRange": { "minCutsPerMinute": 8, "maxCutsPerMinute": 20 },
+  "rhythmProfile": {
+    "type": "dialogue-led",
+    "beatSyncPreference": "section-boundary",
+    "antiBeatMoments": [
+      { "purpose": "creative-decision", "reason": "Decision process clarity" },
+      { "purpose": "technical-explanation", "reason": "Comprehension" },
+      { "purpose": "verite-observation", "reason": "Natural pacing" }
+    ]
+  },
+  "musicRole": "atmospheric",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "moderate",
+  "silenceWindows": [
+    { "purpose": "pre-hook", "minDurationFrames": 15, "placement": "pre-hook" },
+    { "purpose": "creative-breath", "minDurationFrames": 30, "placement": "transition" },
+    { "purpose": "result-reveal", "minDurationFrames": 60, "placement": "post-reveal" },
+    { "purpose": "closing-reflection", "minDurationFrames": 30, "placement": "ending" }
+  ],
+  "duckingRules": { "enabled": true, "depthDb": 20, "attackFrames": 5, "releaseFrames": 10, "onlyDuringDialogue": true },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": true,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 8
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "clean-bar",
+    "animation": "slide",
+    "background": "solid",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": false,
+    "transitionMethod": "hard-cut",
+    "lutCategory": "bts-authentic",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    { "type": "production-footage", "description": "Fly-on-wall production coverage", "minCount": 30, "tags": ["production", "verite", "crew", "set"] },
+    { "type": "crew-interviews", "description": "Key crew/department heads", "minCount": 5, "tags": ["interview", "crew", "department-head", "craft"] },
+    { "type": "concept-assets", "description": "Concept art, storyboards, previs, moodboards", "minCount": 10, "tags": ["concept", "storyboard", "previs", "design"] },
+    { "type": "technical-assets", "description": "Gear, software, rigs, workflows", "minCount": 8, "tags": ["technical", "gear", "software", "workflow"] },
+    { "type": "final-clips", "description": "Final production clips for comparison", "minCount": 5, "tags": ["final", "result", "comparison", "split-screen"] },
+    { "type": "brand-assets", "description": "Production title, credits, studio logos", "minCount": 1, "tags": ["brand", "credits", "studio", "title"] }
+  ],
+  "deliveryAspects": ["16:9", "9:16", "1:1"],
+  "platformOverrides": {
+    "youtube": { "aspectRatio": "16:9", "maxDurationSeconds": 1800, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "streaming-bonus": { "aspectRatio": "16:9", "maxDurationSeconds": 1800, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } },
+    "social-clips": { "aspectRatio": "9:16", "maxDurationSeconds": 180, "captionStyle": "dynamic-kinetic", "safeZoneAdjustment": { "topPercent": 15, "bottomPercent": 20, "leftPercent": 5, "rightPercent": 5 } },
+    "bluray-bonus": { "aspectRatio": "16:9", "maxDurationSeconds": 1800, "captionStyle": "caption-sync", "safeZoneAdjustment": { "topPercent": 8, "bottomPercent": 10, "leftPercent": 5, "rightPercent": 5 } }
+  },
+  "genreSpecificQA": [
+    { "checkId": "qa-spoiler-free", "description": "No major plot spoilers without warning", "severity": "error", "detector": "manual-review" },
+    { "checkId": "qa-crew-consent", "description": "Crew consent for behind-scenes footage", "severity": "error", "detector": "validate-rights" },
+    { "checkId": "qa-technical-accurate", "description": "Technical explanations are accurate", "severity": "error", "detector": "validate-claims" },
+    { "checkId": "qa-final-result-shown", "description": "Final result context provided", "severity": "error", "detector": "validate-production" },
+    { "checkId": "qa-credit-accuracy", "description": "All crew credited correctly", "severity": "error", "detector": "validate-claims" }
+  ],
+  "techniquePreferences": {
+    "straight-cut": { "preference": "required", "useWhen": ["verite-sequence", "interview-segments", "process-steps"], "avoidWhen": [] },
+    "match-cut": { "preference": "required", "useWhen": ["sketch-to-final", "previs-to-production", "concept-to-execution", "process-to-result"], "avoidWhen": [] },
+    "jump-cut": { "preference": "neutral", "useWhen": ["timelapse", "setup-compression", "energy"], "avoidWhen": ["verite", "creative-process", "craft-detail"] },
+    "j-cut": { "preference": "required", "useWhen": ["interview-leads-broll", "audio-bridge", "direction-audio"], "avoidWhen": [] },
+    "l-cut": { "preference": "required", "useWhen": ["visual-holds-under-interview", "process-dwell", "gear-detail"], "avoidWhen": [] },
+    "cross-cutting": { "preference": "preferred", "useWhen": ["parallel-departments", "process-vs-result", "problem-solution"], "avoidWhen": ["single-thread"] },
+    "parallel-editing": { "preference": "neutral", "useWhen": ["multi-unit", "simultaneous-scenes"], "avoidWhen": ["single-production"] },
+    "montage": { "preference": "required", "useWhen": ["setup-sequence", "gear-prep", "dailies", "timelapse-build"], "avoidWhen": ["intimate-creative-moment"] },
+    "rhythmic-editing": { "preference": "neutral", "useWhen": ["music-montage", "action-sequence"], "avoidWhen": ["dialogue", "technical", "verite"] },
+    "continuity-editing": { "preference": "required", "useWhen": ["production-flow", "day-continuity", "scene-build"], "avoidWhen": [] },
+    "reaction-shot": { "preference": "required", "useWhen": ["crew-reaction", "director-approval", "problem-solved", "creative-breakthrough"], "avoidWhen": [] },
+    "establishing-shot": { "preference": "required", "useWhen": ["set-reveal", "location", "stage", "new-day"], "avoidWhen": [] },
+    "shot-reverse-shot": { "preference": "preferred", "useWhen": ["crew-conversation", "direction-actor", "collaboration"], "avoidWhen": ["verite-observation"] },
+    "callback": { "preference": "required", "useWhen": ["tease-paid-off", "concept-realized", "challenge-overcome"], "avoidWhen": [] },
+    "suspense-tension": { "preference": "neutral", "useWhen": ["technical-challenge", "time-pressure", "creative-risk"], "avoidWhen": ["resolution", "reflection"] },
+    "cold-open": { "preference": "required", "useWhen": ["result-tease", "process-hook"], "avoidWhen": [] },
+    "hook-payoff": { "preference": "required", "useWhen": ["tease-to-process", "result-to-how"], "avoidWhen": [] },
+    "speed-ramp": { "preference": "neutral", "useWhen": ["timelapse-ramp", "action-sequence", "energy-shift"], "avoidWhen": ["dialogue", "craft-detail", "verite"] },
+    "beat-synced-montage": { "preference": "neutral", "useWhen": ["music-montage", "action-rhythm"], "avoidWhen": ["dialogue", "verite", "technical"] },
+    "emotional-pause": { "preference": "preferred", "useWhen": ["creative-breakthrough", "challenge-overcome", "result-reveal", "crew-pride"], "avoidWhen": ["process-dense"] },
+    "strategic-silence": { "preference": "preferred", "useWhen": ["creative-decision", "result-landing", "reflection", "ending"], "avoidWhen": [] },
+    "multicam-edit": { "preference": "required", "useWhen": ["multi-cam-production", "crew-angles", "set-coverage"], "avoidWhen": ["single-camera"] }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": ["ffmpeg", "davinci-resolve", "multi-cam-setup"],
+    "notes": "NDA compliance critical. Spoiler management. Crew consent forms. Access to all departments. Final production assets for split-screen. Color match between BTS and final. Multi-cam for production days."
+  }
+}

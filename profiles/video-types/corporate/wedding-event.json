@@ -1,0 +1,838 @@
+{
+  "schemaVersion": "1.0",
+  "genreId": "corporate/wedding-event",
+  "displayName": "Wedding & Event Highlights",
+  "categoryId": "corporate",
+  "phase": 8,
+  "toneValues": [
+    "romantic",
+    "joyful",
+    "cinematic",
+    "timeless",
+    "emotional"
+  ],
+  "visualLanguage": {
+    "composition": "moment-centered",
+    "framing": "cinematic-intimate",
+    "colourPalette": "film-romantic",
+    "lightingApproach": "natural-available"
+  },
+  "audienceExpectations": {
+    "retentionCurve": "steady",
+    "hookTiming": {
+      "withinSeconds": 5,
+      "type": "emotional-moment"
+    },
+    "informationDensity": "low",
+    "credibilitySignals": [
+      "genuine-moments",
+      "cinematic-quality",
+      "storytelling",
+      "music-sync",
+      "complete-day"
+    ]
+  },
+  "platformNorms": {
+    "primaryAspectRatios": [
+      "16:9",
+      "9:16",
+      "4:3"
+    ],
+    "safeZoneMargins": {
+      "topPercent": 8,
+      "bottomPercent": 10,
+      "leftPercent": 5,
+      "rightPercent": 5
+    },
+    "durationExpectations": {
+      "minSeconds": 180,
+      "maxSeconds": 600,
+      "optimalSeconds": 300
+    },
+    "captionRequirements": {
+      "required": false,
+      "style": "cinematic",
+      "syncToleranceFrames": 2
+    }
+  },
+  "narrativeStructures": [
+    {
+      "structureId": "hero-journey",
+      "weight": 0.9,
+      "beats": [
+        {
+          "id": "preparation",
+          "purpose": "hook",
+          "targetShare": 0.1,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "cold-open",
+            "montage",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "ceremony",
+          "purpose": "setup",
+          "targetShare": 0.25,
+          "minSeconds": 45,
+          "maxSeconds": 120,
+          "requiredTechniques": [
+            "continuity-editing",
+            "match-cut",
+            "j-cut",
+            "l-cut"
+          ],
+          "prohibitedTechniques": [
+            "jump-cut",
+            "speed-ramp"
+          ]
+        },
+        {
+          "id": "portraits",
+          "purpose": "demo",
+          "targetShare": 0.15,
+          "minSeconds": 20,
+          "maxSeconds": 60,
+          "requiredTechniques": [
+            "emotional-pause",
+            "match-cut",
+            "establishing-shot",
+            "montage"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "reception",
+          "purpose": "solution",
+          "targetShare": 0.3,
+          "minSeconds": 45,
+          "maxSeconds": 180,
+          "requiredTechniques": [
+            "continuity-editing",
+            "rhythmic-editing",
+            "beat-synced-montage",
+            "reaction-shot"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "send-off",
+          "purpose": "reinforce",
+          "targetShare": 0.1,
+          "minSeconds": 15,
+          "maxSeconds": 45,
+          "requiredTechniques": [
+            "emotional-pause",
+            "callback",
+            "strategic-silence"
+          ],
+          "prohibitedTechniques": []
+        },
+        {
+          "id": "close",
+          "purpose": "brand-close",
+          "targetShare": 0.1,
+          "minSeconds": 10,
+          "maxSeconds": 30,
+          "requiredTechniques": [
+            "callback",
+            "emotional-pause"
+          ],
+          "prohibitedTechniques": []
+        }
+      ]
+    }
+  ],
+  "scenePurposeValues": [
+    "setup",
+    "climax",
+    "social-proof",
+    "close"
+  ],
+  "hookTypes": [
+    "emotional-moment",
+    "first-look",
+    "detail-reveal",
+    "anticipation",
+    "venue-grandeur"
+  ],
+  "ctaStyles": [
+    "full-film",
+    "raw-footage",
+    "anniversary-film",
+    "referral",
+    "review",
+    "follow"
+  ],
+  "visualStyles": [
+    "getting-ready",
+    "first-look",
+    "ceremony-wide",
+    "detail-ring",
+    "portrait-session",
+    "reception-energy",
+    "detail-decor",
+    "send-off-sparkler"
+  ],
+  "shotTypes": [
+    {
+      "type": "detail-montage",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 120,
+        "maxFrames": 360,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "first-look",
+      "purpose": "setup",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 180,
+        "maxFrames": 540,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "ceremony-wide",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "ceremony-closeup",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "portrait-session",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "reception-dance",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "reception-speech",
+      "purpose": "social-proof",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 0,
+        "maxFrames": 0,
+        "optimalFrames": 0
+      }
+    },
+    {
+      "type": "send-off",
+      "purpose": "close",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 150
+      }
+    },
+    {
+      "type": "morning-anticipation",
+      "purpose": "hook",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 180
+      }
+    },
+    {
+      "type": "vow-exchange",
+      "purpose": "climax",
+      "required": true,
+      "durationGuidance": {
+        "minFrames": 150,
+        "maxFrames": 450,
+        "optimalFrames": 300
+      }
+    },
+    {
+      "type": "closing-light",
+      "purpose": "resolution",
+      "required": false,
+      "durationGuidance": {
+        "minFrames": 90,
+        "maxFrames": 270,
+        "optimalFrames": 180
+      }
+    }
+  ],
+  "coverageRules": {
+    "establishingRequired": true,
+    "heroShotRequired": true,
+    "detailCoverageMin": 10,
+    "cutawayOpportunities": [
+      "rings",
+      "dress-detail",
+      "florals",
+      "table-settings",
+      "cake",
+      "signage",
+      "guests",
+      "venue-details"
+    ],
+    "missingCoverageWarning": true
+  },
+  "sequencingConstraints": {
+    "openingMustBe": "hook",
+    "closingMustBe": "brand-close",
+    "beatOrderFixed": true,
+    "allowInterleaving": false
+  },
+  "transitionStyle": {
+    "primary": "cut",
+    "secondary": [
+      "match",
+      "dissolve",
+      "fade",
+      "cut"
+    ],
+    "avoid": [
+      "wipe",
+      "slide",
+      "push",
+      "zoom",
+      "cut"
+    ]
+  },
+  "averageSceneSeconds": 8,
+  "maximumSceneSeconds": 25,
+  "cutDensityRange": {
+    "minCutsPerMinute": 6,
+    "maxCutsPerMinute": 18
+  },
+  "rhythmProfile": {
+    "type": "music-driven",
+    "beatSyncPreference": "every-cut",
+    "antiBeatMoments": [
+      {
+        "purpose": "vows",
+        "reason": "Sacred moment"
+      },
+      {
+        "purpose": "first-look-reaction",
+        "reason": "Raw emotion"
+      },
+      {
+        "purpose": "parent-dance",
+        "reason": "Sentimental"
+      }
+    ]
+  },
+  "musicRole": "driver",
+  "energyCurveShape": "oscillating",
+  "sfxDensity": "sparse",
+  "silenceWindows": [
+    {
+      "purpose": "pre-hook",
+      "minDurationFrames": 15,
+      "placement": "pre-hook"
+    },
+    {
+      "purpose": "vows",
+      "minDurationFrames": 120,
+      "placement": "transition"
+    },
+    {
+      "purpose": "first-kiss",
+      "minDurationFrames": 60,
+      "placement": "post-reveal"
+    },
+    {
+      "purpose": "final-moment",
+      "minDurationFrames": 60,
+      "placement": "ending"
+    }
+  ],
+  "duckingRules": {
+    "enabled": true,
+    "depthDb": 25,
+    "attackFrames": 10,
+    "releaseFrames": 20,
+    "onlyDuringDialogue": true
+  },
+  "motionIdentityRef": "cinematic-luxury",
+  "kineticTypographyRules": {
+    "enabled": false,
+    "granularity": "per-phrase",
+    "animationStyle": "fade-slide",
+    "maxWordsPerFrame": 6
+  },
+  "titleStyle": {
+    "style": "cinematic-title-card",
+    "animation": "reveal-mask",
+    "safeZoneCompliant": true
+  },
+  "lowerThirdStyle": {
+    "style": "minimal",
+    "animation": "fade",
+    "background": "none",
+    "safeZoneCompliant": true
+  },
+  "colorContinuity": {
+    "enforcePalette": true,
+    "transitionMethod": "color-match-cut",
+    "lutCategory": "wedding-film",
+    "allowCreativeShift": true
+  },
+  "requiredSourceAssets": [
+    {
+      "type": "full-day-footage",
+      "description": "Complete day coverage (prep to send-off)",
+      "minCount": 1,
+      "tags": [
+        "full-day",
+        "coverage",
+        "prep",
+        "ceremony",
+        "reception",
+        "send-off"
+      ]
+    },
+    {
+      "type": "audio-recording",
+      "description": "Ceremony audio, vows, speeches, toasts",
+      "minCount": 1,
+      "tags": [
+        "audio",
+        "vows",
+        "speeches",
+        "toasts",
+        "ceremony",
+        "clean"
+      ]
+    },
+    {
+      "type": "music-selections",
+      "description": "Licensed music tracks (client choices + curated)",
+      "minCount": 5,
+      "tags": [
+        "music",
+        "licensed",
+        "client-choice",
+        "curated",
+        "emotional"
+      ]
+    },
+    {
+      "type": "detail-shots",
+      "description": "Rings, dress, florals, decor, details",
+      "minCount": 30,
+      "tags": [
+        "detail",
+        "rings",
+        "dress",
+        "florals",
+        "decor",
+        "macro"
+      ]
+    }
+  ],
+  "deliveryAspects": [
+    "16:9",
+    "9:16",
+    "4:3"
+  ],
+  "platformOverrides": {
+    "full-film": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 600,
+      "captionStyle": "cinematic",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "highlight-reel": {
+      "aspectRatio": "16:9",
+      "maxDurationSeconds": 300,
+      "captionStyle": "cinematic",
+      "safeZoneAdjustment": {
+        "topPercent": 8,
+        "bottomPercent": 10,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "social-teaser": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 60,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    },
+    "instagram-reel": {
+      "aspectRatio": "9:16",
+      "maxDurationSeconds": 90,
+      "captionStyle": "dynamic-kinetic",
+      "safeZoneAdjustment": {
+        "topPercent": 15,
+        "bottomPercent": 20,
+        "leftPercent": 5,
+        "rightPercent": 5
+      }
+    }
+  },
+  "genreSpecificQA": [
+    {
+      "checkId": "qa-music-licensed",
+      "description": "All music properly licensed for commercial use",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-key-moments",
+      "description": "Vows, first kiss, first dance, speeches all included",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-color-consistency",
+      "description": "Consistent color grade across all lighting conditions",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-audio-clarity",
+      "description": "Vows and speeches clearly audible",
+      "severity": "error",
+      "detector": "validate-production"
+    },
+    {
+      "checkId": "qa-client-approval",
+      "description": "Client review and approval before delivery",
+      "severity": "error",
+      "detector": "validate-rights"
+    },
+    {
+      "checkId": "qa-speech-integrity",
+      "description": "Vows/speeches complete and verbatim; no mid-sentence cuts",
+      "severity": "error",
+      "detector": "manual-review"
+    },
+    {
+      "checkId": "qa-key-reactions",
+      "description": "Key reactions (parents/partners) present at vow and toast peaks",
+      "severity": "warning",
+      "detector": "manual-review"
+    }
+  ],
+  "techniquePreferences": {
+    "straight-cut": {
+      "preference": "required",
+      "useWhen": [
+        "ceremony-flow",
+        "reception-sequence",
+        "moment-to-moment"
+      ],
+      "avoidWhen": []
+    },
+    "match-cut": {
+      "preference": "required",
+      "useWhen": [
+        "detail-to-wide",
+        "prep-to-reveal",
+        "emotion-echo",
+        "ring-to-finger",
+        "venue-to-detail"
+      ],
+      "avoidWhen": []
+    },
+    "jump-cut": {
+      "preference": "avoid",
+      "useWhen": [],
+      "avoidWhen": [
+        "vows and speeches"
+      ]
+    },
+    "j-cut": {
+      "preference": "required",
+      "useWhen": [
+        "music-leads",
+        "speech-audio-leads",
+        "ambient-transition",
+        "vows-audio"
+      ],
+      "avoidWhen": []
+    },
+    "l-cut": {
+      "preference": "required",
+      "useWhen": [
+        "visual-holds",
+        "emotion-linger",
+        "reaction-dwell",
+        "detail-study"
+      ],
+      "avoidWhen": []
+    },
+    "cross-cutting": {
+      "preference": "preferred",
+      "useWhen": [
+        "bride-groom-prep",
+        "parallel-moments",
+        "then-now",
+        "detail-overview"
+      ],
+      "avoidWhen": [
+        "linear-ceremony"
+      ]
+    },
+    "parallel-editing": {
+      "preference": "neutral",
+      "useWhen": [
+        "multi-camera",
+        "dual-perspective"
+      ],
+      "avoidWhen": [
+        "single-story"
+      ]
+    },
+    "montage": {
+      "preference": "required",
+      "useWhen": [
+        "prep-sequence",
+        "detail-cascade",
+        "reception-energy",
+        "portrait-series",
+        "guest-reactions"
+      ],
+      "avoidWhen": [
+        "ceremony",
+        "vows",
+        "speeches"
+      ]
+    },
+    "rhythmic-editing": {
+      "preference": "required",
+      "useWhen": [
+        "dance-sequence",
+        "music-driven",
+        "beat-sync-reception"
+      ],
+      "avoidWhen": [
+        "ceremony",
+        "vows",
+        "emotional"
+      ]
+    },
+    "continuity-editing": {
+      "preference": "preferred",
+      "useWhen": [
+        "ceremony geography"
+      ],
+      "avoidWhen": []
+    },
+    "reaction-shot": {
+      "preference": "required",
+      "useWhen": [
+        "guest-reactions",
+        "parent-emotion",
+        "couple-reaction",
+        "laughter-tears"
+      ],
+      "avoidWhen": []
+    },
+    "establishing-shot": {
+      "preference": "required",
+      "useWhen": [
+        "venue-reveal",
+        "ceremony-space",
+        "reception-hall",
+        "outdoor-setting"
+      ],
+      "avoidWhen": []
+    },
+    "shot-reverse-shot": {
+      "preference": "preferred",
+      "useWhen": [
+        "couple-interaction",
+        "vows-exchange",
+        "first-dance",
+        "parent-dances"
+      ],
+      "avoidWhen": [
+        "solo-moments"
+      ]
+    },
+    "callback": {
+      "preference": "required",
+      "useWhen": [
+        "first-look-paid-off",
+        "detail-returns",
+        "theme-full-circle",
+        "ring-motif"
+      ],
+      "avoidWhen": []
+    },
+    "suspense-tension": {
+      "preference": "neutral",
+      "useWhen": [
+        "first-look-build",
+        "ceremony-anticipation"
+      ],
+      "avoidWhen": [
+        "joyful",
+        "celebration"
+      ]
+    },
+    "cold-open": {
+      "preference": "required",
+      "useWhen": [
+        "emotional-peak",
+        "first-look",
+        "detail-tease"
+      ],
+      "avoidWhen": []
+    },
+    "hook-payoff": {
+      "preference": "required",
+      "useWhen": [
+        "tease-to-moment",
+        "anticipation-to-reveal"
+      ],
+      "avoidWhen": []
+    },
+    "speed-ramp": {
+      "preference": "neutral",
+      "useWhen": [
+        "dance-energy",
+        "send-off",
+        "transition"
+      ],
+      "avoidWhen": [
+        "ceremony",
+        "vows",
+        "emotional",
+        "speeches"
+      ]
+    },
+    "beat-synced-montage": {
+      "preference": "required",
+      "useWhen": [
+        "reception-dance",
+        "music-montage",
+        "energy-sequence"
+      ],
+      "avoidWhen": [
+        "ceremony",
+        "vows",
+        "speeches"
+      ]
+    },
+    "emotional-pause": {
+      "preference": "required",
+      "useWhen": [
+        "vow/toast peaks"
+      ],
+      "avoidWhen": []
+    },
+    "strategic-silence": {
+      "preference": "required",
+      "useWhen": [
+        "vows-hold",
+        "kiss-moment",
+        "emotional-peak",
+        "ending"
+      ],
+      "avoidWhen": []
+    },
+    "multicam-edit": {
+      "preference": "required",
+      "useWhen": [
+        "ceremony-angles",
+        "reception-coverage",
+        "parallel-prep",
+        "speech-reactions"
+      ],
+      "avoidWhen": [
+        "single-camera"
+      ]
+    }
+  },
+  "hardwareConstraints": {
+    "gpuRequired": false,
+    "memoryIntensive": true,
+    "externalTools": [
+      "ffmpeg",
+      "davinci-resolve",
+      "multi-cam-setup",
+      "audio-recorder"
+    ],
+    "notes": "Music licensing critical (client songs + curated). Dual audio recording (camera + external). Multi-cam for ceremony/reception. Low-light capability essential. Fast turnaround often expected. Client preview before final. Backup everything. Emotional storytelling over effects."
+  },
+  "creativeDirection": {
+    "objectives": [
+      "Retell the day as an emotional arc, not a chronology dump",
+      "Protect candid authenticity over staged perfection",
+      "Deliver a keepsake film the couple will rewatch for years"
+    ],
+    "audience": "The couple and family — emotional accuracy outranks spectacle",
+    "storytellingApproach": "Emotional progression over clock time: anticipation (morning) → ceremony gravity → celebration release → quiet closing promise. Vows/speeches are narrative anchors; montage serves emotion, not coverage.",
+    "emotionalProgression": "Hope/anticipation → solemnity → joy → tenderness (closing)",
+    "visualReferences": [
+      "cinematic wedding highlight films",
+      "documentary wedding storytelling",
+      "multi-day event recap films"
+    ],
+    "mistakesToAvoid": [
+      "Cutting speeches mid-sentence for pace",
+      "Missing reactions of key people during vows/toasts",
+      "Over-filtered looks that falsify skin tones and venue colour"
+    ]
+  },
+  "remotionGuidance": {
+    "compositionStructure": "16:9 keepsake master (24p-friendly) with a vertical social cut; name/date title design consistent across both.",
+    "sequenceOrganization": "Sequences by emotional chapter (anticipation/ceremony/celebration/closing) from the EditorialPlan — explicitly not strict chronology where the plan reorders for emotion.",
+    "reusableComponents": [
+      "NamesTitle (couple/event title card)",
+      "VowCaption (verbatim speech captions)",
+      "ChapterCard (ceremony/reception markers)",
+      "ClosingPromise (final line over last light)"
+    ],
+    "timingStrategy": "Speech-led: vows/toasts held at natural pace; montage sections follow music structure; reaction holds ≥2s at emotional peaks.",
+    "typography": "Elegant serif for titles; verbatim speech captions accurate to the audio (no paraphrasing vows).",
+    "transitions": "Soft dissolves between emotional chapters; hard cuts only inside montage energy.",
+    "animation": "Slow push-ins and gentle drifts only — stillness respected; no zooms that cheapen solemn moments.",
+    "audioIntegration": "Original vows/speeches/ambience are primary; licensed music bed ducked under speech and out at vows; loudness to keepsake delivery profile.",
+    "responsiveLayout": "Faces center-safe; title cards clear of platform UI in vertical cut.",
+    "renderingConsiderations": "Preserve skin-tone accuracy (no aggressive LUTs); render keepsake at highest quality, social cut as derivative."
+  }
+}
