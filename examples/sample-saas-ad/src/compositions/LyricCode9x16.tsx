@@ -4,6 +4,7 @@ import {
   Audio,
   Composition,
   interpolate,
+  staticFile,
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
@@ -21,13 +22,17 @@ import songAudio from "../../public/audio/lyric-song.mp3";
  * active line is highlighted karaoke-style.
  *
  * Props (set via --props at render time):
- * - audioSrc: "lyric-song" uses public/audio/lyric-song.mp3 (imported
- *   below); a full http(s):// URL also works. To use a song from anywhere
- *   on disk, symlink it there first, e.g.:
- *     ln -sfn ~/remotion/audio-library/song.mp3 public/audio/lyric-song.mp3
- *     --props '{"audioSrc":"lyric-song","durationSeconds":239.9}'
- *   (file:// URLs are rejected by the Remotion renderer; the symlink name
- *   is gitignored so user audio is never committed.)
+ * - audioSrc: ANY of —
+ *     "audio/<file>.mp3"  any real file copied into public/audio/
+ *                         (e.g. cp ~/remotion/audio-library/song.mp3 public/audio/mysong.mp3
+ *                          then --props '{"audioSrc":"audio/mysong.mp3","durationSeconds":239.9}')
+ *     "lyric-song"        the imported public/audio/lyric-song.mp3 slot
+ *                         (symlink that name to your song; imports follow it)
+ *     "https://…"         a hosted URL
+ *   file:// URLs are rejected by the Remotion renderer, and symlinks are
+ *   not followed by staticFile's bundle copy — use a real copy (or hardlink)
+ *   under public/audio/. That folder is gitignored, so user audio is
+ *   never committed. Different songs per render = different file each time.
  * - durationSeconds: total duration (defaults to the short test clip).
  */
 
@@ -135,7 +140,9 @@ const LyricCodeScene: React.FC<LyricCodeProps> = ({ audioSrc, lines, title }) =>
           src={
             audioSrc.startsWith("http://") || audioSrc.startsWith("https://")
               ? audioSrc
-              : songAudio
+              : audioSrc.startsWith("audio/")
+                ? staticFile(audioSrc)
+                : songAudio
           }
         />
       ) : null}

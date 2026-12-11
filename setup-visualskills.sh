@@ -81,6 +81,12 @@ mkdir -p "$PROJECT_DIR/.agents/skills"
 ln -sfn "$VS_DIR/.agents/skills/visualskills" "$PROJECT_DIR/.agents/skills/visualskills"
 ln -sfn "$VS_DIR/prompts" "$PROJECT_DIR/prompts"
 
+echo "==> Linking VisualSkills skill globally for OpenCode (all projects)..."
+mkdir -p "$HOME/.config/opencode/skills"
+ln -sfn "$VS_DIR/.agents/skills/visualskills" "$HOME/.config/opencode/skills/visualskills"
+echo "    ~/.config/opencode/skills/visualskills -> $VS_DIR/.agents/skills/visualskills"
+echo "    (restart OpenCode to pick it up; you never need to mention the skill path in prompts)"
+
 echo "==> Building audio catalogue (read-only inventory of the library)..."
 node --input-type=module -e "
 import { writeAudioCatalog } from 'file://$VS_DIR/scripts/audio/write-catalog.mjs';
