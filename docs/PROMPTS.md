@@ -301,4 +301,6 @@ upstream stage output instead.
   policy at `1.9`).
 - **Implementation stays delegated:** prompts describe *what* to build and
   *when*; the official Remotion Agent Skills own all Remotion code,
-  animation, captions rendering, and rendering commands.
+  animation, captions rendering, and rendering commands. For community
+  examples and additional Remotion prompts built with coding agents, see
+  Remotion's [Prompt Showcase](https://www.remotion.dev/prompts).

@@ -1,0 +1,45 @@
+[
+  {
+    "start": 0.5,
+    "segments": [
+      ["const ", "#c586c0"],
+      ["heart", "#9cdcfe"],
+      [" = ", "#d4d4d4"],
+      ["compile", "#dcdcaa"],
+      ["(", "#d4d4d4"],
+      ["\"you\"", "#ce9178"],
+      ["); ", "#d4d4d4"],
+      ["// no warnings", "#6a9955"]
+    ]
+  },
+  {
+    "start": 2.1,
+    "segments": [
+      ["if ", "#c586c0"],
+      ["(you.smiled) { ", "#d4d4d4"],
+      ["run", "#dcdcaa"],
+      ["(allNight); } ", "#d4d4d4"],
+      ["// infinite loop", "#6a9955"]
+    ]
+  },
+  {
+    "start": 3.7,
+    "segments": [
+      ["promise", "#9cdcfe"],
+      [".", "#d4d4d4"],
+      ["resolve", "#dcdcaa"],
+      ["(futureWithYou); ", "#d4d4d4"],
+      ["// never rejects", "#6a9955"]
+    ]
+  },
+  {
+    "start": 5.3,
+    "segments": [
+      ["deploy", "#dcdcaa"],
+      ["(myLove, { env: ", "#d4d4d4"],
+      ["\"forever\"", "#ce9178"],
+      [" }); ", "#d4d4d4"],
+      ["// no rollback", "#6a9955"]
+    ]
+  }
+]

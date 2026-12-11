@@ -26,3 +26,6 @@ out/
 *.log
 .DS_Store
 .tmp/
+
+# User audio linked into the sample project for lyric renders (never commit songs)
+/examples/sample-saas-ad/public/audio/
